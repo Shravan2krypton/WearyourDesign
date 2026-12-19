@@ -7,42 +7,49 @@ export { innerRadius, radius } from "./radius";
 // Spacing steps in pt; the same names as the Tailwind spacing tokens.
 export const space = { inline: 4, stack: 8, item: 12, inset: 16, margin: 20, group: 32, pause: 48, hero: 96 } as const;
 
+export const brandDirection = {
+  idea: "Textile-led discovery makes room for personal authorship.",
+  motion: "unhurried reveal",
+  editorialTypeface: "serif",
+  interfaceTypeface: "sans-serif",
+} as const;
+
 // One device pixel: the width of every separator line (`border-hairline`, `h-hairline` in classes).
 export const hairline = StyleSheet.hairlineWidth;
 
 // Hex mirror of the RGB channels in global.css — change a token in both places.
 export const palette = {
   light: {
-    background: "#f2f2f7",
-    foreground: "#000000",
+    background: "#f6f1e9",
+    foreground: "#22201e",
     card: "#ffffff",
-    cardForeground: "#000000",
-    primary: "#0040dd",
-    primaryForeground: "#ffffff",
-    secondary: "#e5e5ea",
-    secondaryForeground: "#000000",
-    muted: "#e5e5ea",
-    mutedForeground: "#5c5c61",
-    destructive: "#d70015",
+    cardForeground: "#22201e",
+    primary: "#b58b62",
+    primaryForeground: "#22201e",
+    secondary: "#e9dfd0",
+    secondaryForeground: "#22201e",
+    muted: "#e9dfd0",
+    mutedForeground: "#736d66",
+    destructive: "#9f302b",
     destructiveForeground: "#ffffff",
-    border: "#e7e7e8",
-    input: "#e5e5ea",
+    border: "#e8e2d9",
+    input: "#e8e2d9",
   },
   dark: {
-    background: "#000000",
-    foreground: "#ffffff",
-    card: "#1c1c1e",
-    cardForeground: "#ffffff",
-    primary: "#409cff",
-    primaryForeground: "#000000",
-    secondary: "#2c2c2e",
-    secondaryForeground: "#ffffff",
-    muted: "#2c2c2e",
-    mutedForeground: "#98989d",
-    destructive: "#ff453a",
-    destructiveForeground: "#000000",
-    border: "#38383a",
-    input: "#2c2c2e",
+    background: "#22201e",
+    foreground: "#f6f1e9",
+    card: "#282725",
+    cardForeground: "#f6f1e9",
+    primary: "#c09a73",
+    primaryForeground: "#22201e",
+    secondary: "#403b35",
+    secondaryForeground: "#f6f1e9",
+    muted: "#403b35",
+    mutedForeground: "#c5b9ac",
+    destructive: "#f18475",
+    destructiveForeground: "#22201e",
+    border: "#47423c",
+    input: "#403b35",
   },
 } as const;
 
