@@ -278,6 +278,33 @@ export const invitations = pgTable(
   ],
 );
 
+/**
+ * Legal consent records — one row per user per accepted document version.
+ * Written only by POST /api/consent after an authenticated session exists;
+ * login alone never implies consent.
+ */
+export const userConsents = pgTable(
+  "user_consents",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    userId: text("userId")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    termsAccepted: boolean("termsAccepted").notNull().default(false),
+    privacyAccepted: boolean("privacyAccepted").notNull().default(false),
+    termsVersion: text("termsVersion").notNull(),
+    privacyVersion: text("privacyVersion").notNull(),
+    acceptedAt: timestamp("acceptedAt", { mode: "date" }).notNull().defaultNow(),
+    consentMethod: text("consentMethod").notNull().default("google"),
+  },
+  (table) => [
+    index("user_consents_user_idx").on(table.userId),
+    index("user_consents_versions_idx").on(table.termsVersion, table.privacyVersion),
+  ],
+);
+
 /** Append-only audit trail for privileged actions. */
 export const auditLogs = pgTable(
   "audit_logs",
@@ -308,4 +335,5 @@ export type AddressRow = typeof addresses.$inferSelect;
 export type UserProfileRow = typeof userProfiles.$inferSelect;
 export type EmployeeProfileRow = typeof employeeProfiles.$inferSelect;
 export type InvitationRow = typeof invitations.$inferSelect;
+export type UserConsentRow = typeof userConsents.$inferSelect;
 export type AuditLogRow = typeof auditLogs.$inferSelect;

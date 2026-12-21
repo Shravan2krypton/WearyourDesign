@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 
 import { db } from "@/lib/db";
 import { employeeProfiles, invitations, users } from "@/lib/db/schema";
-import { jsonError, requireUser } from "@/lib/api";
+import { jsonError, requireActiveUser } from "@/lib/api";
 import {
   auditLog,
   hashToken,
@@ -16,7 +16,9 @@ import {
  * The authenticated Google account's email must match the invited email.
  */
 export async function POST(request: Request) {
-  const user = await requireUser();
+  // Pre-consent auth: invited employees must be able to redeem an invite
+  // before they have any consent record.
+  const user = await requireActiveUser();
   if (user instanceof NextResponse) return user;
 
   if (!rateLimit(`accept:${user.id}`, 10, 60_000)) {

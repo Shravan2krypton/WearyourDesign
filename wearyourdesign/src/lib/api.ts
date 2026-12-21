@@ -13,9 +13,11 @@ export interface ApiUser {
   email?: string | null;
   role: UserRole;
   status: "active" | "deactivated";
+  /** Whether the user accepted the current Terms/Privacy versions. */
+  consented: boolean;
 }
 
-/** Returns the authenticated user (any status) or null when signed out. */
+/** Returns the authenticated user (any status/consent) or null when signed out. */
 export async function getApiUser(): Promise<ApiUser | null> {
   const session = await auth();
   const u = session?.user;
@@ -27,10 +29,16 @@ export async function getApiUser(): Promise<ApiUser | null> {
     email: u.email,
     role,
     status: u.status === "deactivated" ? "deactivated" : "active",
+    consented: u.consented === true,
   };
 }
 
-export async function requireUser(): Promise<ApiUser | NextResponse> {
+/**
+ * Authenticated + active account, regardless of legal consent. Use for the
+ * endpoints that must work before consent is recorded (/api/consent,
+ * invitation acceptance).
+ */
+export async function requireActiveUser(): Promise<ApiUser | NextResponse> {
   const user = await getApiUser();
   if (!user) return jsonError("Authentication required", 401);
   if (user.status === "deactivated") {
@@ -39,9 +47,24 @@ export async function requireUser(): Promise<ApiUser | NextResponse> {
   return user;
 }
 
+function consentRequired(): NextResponse {
+  return jsonError(
+    "Please accept the Terms & Conditions and Privacy Policy to continue",
+    403,
+  );
+}
+
+export async function requireUser(): Promise<ApiUser | NextResponse> {
+  const user = await requireActiveUser();
+  if (user instanceof NextResponse) return user;
+  if (!user.consented) return consentRequired();
+  return user;
+}
+
 export async function requireRole(...roles: UserRole[]): Promise<ApiUser | NextResponse> {
-  const user = await getApiUser();
-  if (!user) return jsonError("Authentication required", 401);
+  const user = await requireActiveUser();
+  if (user instanceof NextResponse) return user;
   if (!roles.includes(user.role)) return jsonError("Forbidden", 403);
+  if (!user.consented) return consentRequired();
   return user;
 }

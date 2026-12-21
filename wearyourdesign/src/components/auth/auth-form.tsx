@@ -8,6 +8,7 @@ import { Suspense, useState } from "react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
+import { PRIVACY_VERSION, TERMS_VERSION } from "@/lib/legal";
 
 function GoogleMark() {
   return (
@@ -46,11 +47,22 @@ function AuthForm({ mode }: { mode: "login" | "register" }) {
   const next = searchParams.get("next") ?? "/";
   const errorCode = searchParams.get("error");
   const [pending, setPending] = useState(false);
+  const [consented, setConsented] = useState(false);
+  const [consentError, setConsentError] = useState<string | null>(null);
 
   const isLogin = mode === "login";
   const error = errorCode ? (AUTH_ERRORS[errorCode] ?? AUTH_ERRORS.Default) : null;
 
   const onGoogle = () => {
+    // Registration requires explicit consent before OAuth starts. Login is
+    // exempt — returning users only see the consent screen if they have no
+    // consent record for the current document versions.
+    if (!isLogin && !consented) {
+      setConsentError(
+        "Please read and accept the Terms & Conditions and Privacy Policy to create your account.",
+      );
+      return;
+    }
     setPending(true);
     void signIn("google", {
       callbackUrl: next.startsWith("/") ? next : "/",
@@ -80,7 +92,47 @@ function AuthForm({ mode }: { mode: "login" | "register" }) {
             </p>
           ) : null}
 
-          <div className="mt-10">
+          {!isLogin ? (
+            <div className="mt-6">
+              <label className="flex cursor-pointer items-start gap-3 text-sm text-espresso">
+                <input
+                  type="checkbox"
+                  checked={consented}
+                  onChange={(e) => {
+                    setConsented(e.target.checked);
+                    if (e.target.checked) setConsentError(null);
+                  }}
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-[#B58B62]"
+                />
+                <span>
+                  I have read and agree to the{" "}
+                  <Link
+                    href="/terms"
+                    target="_blank"
+                    className="underline underline-offset-4 hover:text-sand"
+                  >
+                    Terms &amp; Conditions
+                  </Link>{" "}
+                  <span className="text-warm-grey/70">(v{TERMS_VERSION})</span> and the{" "}
+                  <Link
+                    href="/privacy"
+                    target="_blank"
+                    className="underline underline-offset-4 hover:text-sand"
+                  >
+                    Privacy Policy
+                  </Link>{" "}
+                  <span className="text-warm-grey/70">(v{PRIVACY_VERSION})</span>.
+                </span>
+              </label>
+              {consentError ? (
+                <p role="alert" className="mt-2 text-sm text-red-800">
+                  {consentError}
+                </p>
+              ) : null}
+            </div>
+          ) : null}
+
+          <div className="mt-6">
             <Button
               type="button"
               onClick={onGoogle}

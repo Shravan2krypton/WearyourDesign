@@ -3,8 +3,9 @@ import NextAuth from "next-auth";
 import Google from "next-auth/providers/google";
 
 import { db } from "@/lib/db";
-import { users } from "@/lib/db/schema";
-import { eq } from "drizzle-orm";
+import { userConsents, users } from "@/lib/db/schema";
+import { PRIVACY_VERSION, TERMS_VERSION } from "@/lib/legal";
+import { and, desc, eq } from "drizzle-orm";
 
 /**
  * Auth.js (NextAuth v5) configuration — Google OAuth + Neon PostgreSQL via the
@@ -49,6 +50,22 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
           role === "employee" || role === "admin" ? role : "customer";
         session.user.status = row?.status === "deactivated" ? "deactivated" : "active";
         session.user.phone = row?.phone ?? undefined;
+
+        // Legal consent for the current document versions — gates account
+        // features until the user explicitly accepts.
+        const [consent] = await db
+          .select({ id: userConsents.id })
+          .from(userConsents)
+          .where(
+            and(
+              eq(userConsents.userId, user.id),
+              eq(userConsents.termsVersion, TERMS_VERSION),
+              eq(userConsents.privacyVersion, PRIVACY_VERSION),
+            ),
+          )
+          .orderBy(desc(userConsents.acceptedAt))
+          .limit(1);
+        session.user.consented = Boolean(consent);
       }
       return session;
     },

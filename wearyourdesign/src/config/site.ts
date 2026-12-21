@@ -43,6 +43,8 @@ export const siteConfig = {
       { label: "Sustainability", href: "/#brand-story" },
       { label: "Careers", href: "/employee" },
       { label: "Press", href: "/#newsletter" },
+      { label: "Privacy Policy", href: "/privacy" },
+      { label: "Terms & Conditions", href: "/terms" },
     ] satisfies NavItem[],
     support: [
       { label: "Track Order", href: "/orders" },
