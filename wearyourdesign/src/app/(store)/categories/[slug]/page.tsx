@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 
 import { CategoryPage } from "@/components/products/category-page";
 import { categories } from "@/data/products";
+import { getProducts } from "@/lib/catalog";
 import type { ProductCategory } from "@/types";
 
 interface CategorySlugPageProps {
@@ -20,8 +21,11 @@ export async function generateMetadata({ params }: CategorySlugPageProps): Promi
   return { title: category.name, description: category.description };
 }
 
+export const revalidate = 60;
+
 export default async function CategorySlugPage({ params }: CategorySlugPageProps) {
   const { slug } = await params;
   if (!categories.some((c) => c.slug === slug)) notFound();
-  return <CategoryPage category={slug as ProductCategory} />;
+  const items = await getProducts(slug);
+  return <CategoryPage category={slug as ProductCategory} items={items} />;
 }

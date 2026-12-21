@@ -482,10 +482,10 @@ export function getProductById(id: string): Product | undefined {
   return products.find((product) => product.id === id);
 }
 
-export function searchProducts(query: string): Product[] {
+export function searchProducts(query: string, list: Product[] = products): Product[] {
   const q = query.trim().toLowerCase();
-  if (!q) return products;
-  return products.filter(
+  if (!q) return list;
+  return list.filter(
     (product) =>
       product.name.toLowerCase().includes(q) ||
       product.description.toLowerCase().includes(q) ||

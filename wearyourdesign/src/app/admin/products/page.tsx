@@ -6,13 +6,46 @@ import { DashboardTable } from "@/components/dashboards/dashboard-table";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/shared/reveal";
-import { products } from "@/data/products";
+import { getProducts } from "@/lib/catalog";
 import { formatPriceINR } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Products · Admin",
   description: "Product catalogue overview for WYD administrators.",
 };
+
+export const revalidate = 60;
+
+async function ProductsTable() {
+  const items = await getProducts();
+  return (
+    <>
+      <DashboardTable caption="Products" head={["Product", "Category", "Price", "Badge", ""]}>
+        {items.map((product) => (
+          <tr key={product.id} className="hover:bg-soft/30">
+            <td className="px-5 py-4">
+              <Link href={`/product/${product.slug}`} className="font-medium text-espresso hover:text-sand">
+                {product.name}
+              </Link>
+              <span className="block text-xs text-warm-grey">/{product.slug}</span>
+            </td>
+            <td className="px-5 py-4 text-warm-grey">{product.category}</td>
+            <td className="px-5 py-4 text-espresso">{formatPriceINR(product.price)}</td>
+            <td className="px-5 py-4 text-warm-grey">{product.badge ?? "—"}</td>
+            <td className="px-5 py-4 text-right">
+              <Link href={`/product/${product.slug}`} className="text-sm font-medium text-espresso hover:text-sand">
+                View
+              </Link>
+            </td>
+          </tr>
+        ))}
+      </DashboardTable>
+      <p className="mt-4 text-xs text-warm-grey">
+        {items.length} products · sourced from Neon PostgreSQL
+      </p>
+    </>
+  );
+}
 
 export default function AdminProductsPage() {
   return (
@@ -27,7 +60,7 @@ export default function AdminProductsPage() {
                   Product <span className="italic text-sand">catalogue</span>
                 </>
               }
-              description={`${products.length} products across clothing, accessories and jewellery.`}
+              description="Live catalog from the database across clothing, accessories and jewellery."
             />
           </Reveal>
         </Container>
@@ -35,26 +68,7 @@ export default function AdminProductsPage() {
 
       <section className="py-12 sm:py-16">
         <Container>
-          <DashboardTable caption="Products" head={["Product", "Category", "Price", "Badge", ""]}>
-            {products.map((product) => (
-              <tr key={product.id} className="hover:bg-soft/30">
-                <td className="px-5 py-4">
-                  <Link href={`/product/${product.slug}`} className="font-medium text-espresso hover:text-sand">
-                    {product.name}
-                  </Link>
-                  <span className="block text-xs text-warm-grey">/{product.slug}</span>
-                </td>
-                <td className="px-5 py-4 text-warm-grey">{product.category}</td>
-                <td className="px-5 py-4 text-espresso">{formatPriceINR(product.price)}</td>
-                <td className="px-5 py-4 text-warm-grey">{product.badge ?? "—"}</td>
-                <td className="px-5 py-4 text-right">
-                  <Link href={`/product/${product.slug}`} className="text-sm font-medium text-espresso hover:text-sand">
-                    View
-                  </Link>
-                </td>
-              </tr>
-            ))}
-          </DashboardTable>
+          <ProductsTable />
         </Container>
       </section>
     </AuthGate>

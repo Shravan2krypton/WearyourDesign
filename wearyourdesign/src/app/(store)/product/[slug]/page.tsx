@@ -9,20 +9,28 @@ import { Reveal } from "@/components/shared/reveal";
 import { Badge } from "@/components/ui/badge";
 import { Container } from "@/components/ui/container";
 import { ImagePlaceholder } from "@/components/ui/image-placeholder";
-import { categoryBySlug, getProductBySlug, products } from "@/data/products";
+import { categoryBySlug } from "@/data/products";
+import { getProductBySlug, getProductSlugs, getProducts } from "@/lib/catalog";
 import { formatPriceINR } from "@/lib/utils";
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
 }
 
-export function generateStaticParams() {
-  return products.map((product) => ({ slug: product.slug }));
+export const revalidate = 60;
+
+export async function generateStaticParams() {
+  try {
+    const slugs = await getProductSlugs();
+    return slugs.map((slug) => ({ slug }));
+  } catch {
+    return [];
+  }
 }
 
 export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
   if (!product) return { title: "Product not found" };
   return {
     title: product.name,
@@ -32,12 +40,12 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
 
 export default async function ProductPage({ params }: ProductPageProps) {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
   if (!product) notFound();
 
   const category = categoryBySlug.get(product.category);
-  const related = products
-    .filter((p) => p.category === product.category && p.id !== product.id)
+  const related = (await getProducts(product.category))
+    .filter((p) => p.id !== product.id)
     .slice(0, 4);
 
   return (

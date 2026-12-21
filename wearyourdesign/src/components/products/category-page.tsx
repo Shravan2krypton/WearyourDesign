@@ -1,21 +1,20 @@
-import type { ProductCategory } from "@/types";
+import type { Product, ProductCategory } from "@/types";
 
 import { Reveal } from "@/components/shared/reveal";
 import { ProductGrid } from "@/components/products/product-grid";
 import { Container } from "@/components/ui/container";
 import { ImagePlaceholder } from "@/components/ui/image-placeholder";
-import { categoryBySlug, productsByCategory } from "@/data/products";
+import { categoryBySlug } from "@/data/products";
 import { notFound } from "next/navigation";
 
 interface CategoryPageProps {
   category: ProductCategory;
+  items: Product[];
 }
 
-export function CategoryPage({ category }: CategoryPageProps) {
+export function CategoryPage({ category, items }: CategoryPageProps) {
   const meta = categoryBySlug.get(category);
   if (!meta) notFound();
-
-  const items = productsByCategory(category);
 
   return (
     <>

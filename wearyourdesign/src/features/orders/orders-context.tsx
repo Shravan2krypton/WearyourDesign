@@ -10,25 +10,33 @@ import {
   type ReactNode,
 } from "react";
 
-import { sampleOrders } from "@/data/orders";
+import { useAuth } from "@/features/auth/auth-context";
 import type { Address, Order, OrderItem } from "@/types";
 
 /**
- * Phase 1 order store. `sampleOrders` are read-only fixtures; orders placed
- * through /checkout persist in localStorage and merge ahead of samples.
+ * Order store backed by Neon PostgreSQL via /api/orders. Customers see their
+ * own orders; employee/admin sessions also receive the full order list
+ * (scope=all is enforced server-side by role).
  */
 
 interface OrdersContextValue {
-  /** Orders placed in this browser session (newest first). */
+  /** Orders for the signed-in user (staff additionally get all orders). */
   placedOrders: Order[];
-  /** placedOrders + sample fixtures, newest first. */
   allOrders: Order[];
   hydrated: boolean;
-  placeOrder: (input: { items: OrderItem[]; total: number; address: Address }) => Order;
+  placeOrder: (input: {
+    items: (OrderItem & {
+      size?: string;
+      colorHex?: string;
+      colorLabel?: string;
+      customizationFee?: number;
+      designPreview?: string;
+    })[];
+    address: Address;
+  }) => Promise<Order>;
 }
 
 const OrdersContext = createContext<OrdersContextValue | null>(null);
-const STORAGE_KEY = "wyd-orders-v1";
 
 export function useOrders(): OrdersContextValue {
   const ctx = useContext(OrdersContext);
@@ -37,57 +45,71 @@ export function useOrders(): OrdersContextValue {
 }
 
 export function OrdersProvider({ children }: { children: ReactNode }) {
-  const [placedOrders, setPlacedOrders] = useState<Order[]>([]);
+  const { user, hydrated: authHydrated } = useAuth();
+  const [orders, setOrders] = useState<Order[]>([]);
   const [hydrated, setHydrated] = useState(false);
 
-  useEffect(() => {
+  const isStaff = user?.role === "admin" || user?.role === "employee";
+
+  const refresh = useCallback(async () => {
+    if (!user) {
+      setOrders([]);
+      setHydrated(true);
+      return;
+    }
     try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as Order[];
-        if (Array.isArray(parsed)) setPlacedOrders(parsed);
+      const res = await fetch(`/api/orders${isStaff ? "?scope=all" : ""}`, {
+        cache: "no-store",
+      });
+      if (res.ok) {
+        const data = (await res.json()) as { orders?: Order[] };
+        setOrders(data.orders ?? []);
       }
     } catch {
-      /* corrupted storage */
+      /* offline — keep previous list */
+    } finally {
+      setHydrated(true);
     }
-    setHydrated(true);
-  }, []);
+  }, [user, isStaff]);
 
   useEffect(() => {
-    if (!hydrated) return;
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(placedOrders));
-    } catch {
-      /* quota — keep in memory */
-    }
-  }, [placedOrders, hydrated]);
+    if (!authHydrated) return;
+    void refresh();
+  }, [authHydrated, refresh]);
 
   const placeOrder = useCallback(
-    (input: { items: OrderItem[]; total: number; address: Address }): Order => {
-      const count = placedOrders.length + sampleOrders.length + 1;
-      const order: Order = {
-        id: `o-local-${Date.now().toString(36)}`,
-        number: `WYD-${1000 + count}`,
-        placedAt: new Date().toISOString().slice(0, 10),
-        status: "placed",
-        items: input.items,
-        total: input.total,
-        address: input.address,
+    async (input: {
+      items: (OrderItem & {
+        size?: string;
+        colorHex?: string;
+        colorLabel?: string;
+        customizationFee?: number;
+        designPreview?: string;
+      })[];
+      address: Address;
+    }): Promise<Order> => {
+      const res = await fetch("/api/orders", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ items: input.items, address: input.address }),
+      });
+      const data = (await res.json().catch(() => ({}))) as {
+        ok?: boolean;
+        order?: Order;
+        error?: string;
       };
-      setPlacedOrders((prev) => [order, ...prev]);
-      return order;
+      if (!res.ok || !data.order) {
+        throw new Error(data.error ?? "Could not place order");
+      }
+      await refresh();
+      return data.order;
     },
-    [placedOrders.length],
-  );
-
-  const allOrders = useMemo(
-    () => [...placedOrders, ...sampleOrders],
-    [placedOrders],
+    [refresh],
   );
 
   const value = useMemo(
-    () => ({ placedOrders, allOrders, hydrated, placeOrder }),
-    [placedOrders, allOrders, hydrated, placeOrder],
+    () => ({ placedOrders: orders, allOrders: orders, hydrated, placeOrder }),
+    [orders, hydrated, placeOrder],
   );
 
   return <OrdersContext.Provider value={value}>{children}</OrdersContext.Provider>;

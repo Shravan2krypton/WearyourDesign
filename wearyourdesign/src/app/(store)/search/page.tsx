@@ -2,20 +2,39 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { Search, SearchX } from "lucide-react";
-import { useState, type FormEvent, Suspense } from "react";
+import { useEffect, useState, type FormEvent, Suspense } from "react";
 
 import { ProductGrid } from "@/components/products/product-grid";
 import { Container } from "@/components/ui/container";
 import { EmptyState } from "@/components/ui/empty-state";
-import { products, searchProducts } from "@/data/products";
+import { searchProducts } from "@/data/products";
+import type { Product } from "@/types";
 
 function SearchBrowser() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const query = searchParams.get("q") ?? "";
   const [input, setInput] = useState(query);
+  const [catalog, setCatalog] = useState<Product[]>([]);
+  const [loading, setLoading] = useState(true);
 
-  const results = query ? searchProducts(query) : [];
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/products", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : { products: [] }))
+      .then((data: { products?: Product[] }) => {
+        if (!cancelled) setCatalog(data.products ?? []);
+      })
+      .catch(() => undefined)
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const results = query ? searchProducts(query, catalog) : [];
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -81,13 +100,15 @@ function SearchBrowser() {
                 }
               />
             )
+          ) : loading ? (
+            <p className="text-sm text-warm-grey">Loading catalog…</p>
           ) : (
             <>
               <p className="mb-8 text-sm text-warm-grey">
-                Start typing to search {products.length} pieces across clothing,
+                Start typing to search {catalog.length} pieces across clothing,
                 accessories and jewellery.
               </p>
-              <ProductGrid products={products.slice(0, 8)} />
+              <ProductGrid products={catalog.slice(0, 8)} />
             </>
           )}
         </Container>

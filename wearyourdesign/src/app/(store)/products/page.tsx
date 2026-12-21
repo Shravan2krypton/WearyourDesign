@@ -5,7 +5,8 @@ import { ProductGrid } from "@/components/products/product-grid";
 import { Reveal } from "@/components/shared/reveal";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { categories, products } from "@/data/products";
+import { categories } from "@/data/products";
+import { getProducts } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
 import type { ProductCategory } from "@/types";
 
@@ -19,12 +20,17 @@ interface ProductsPageProps {
   searchParams: Promise<{ category?: string }>;
 }
 
+export const revalidate = 60;
+
 export default async function ProductsPage({ searchParams }: ProductsPageProps) {
   const { category } = await searchParams;
+  const allProducts = await getProducts();
   const active = categories.some((c) => c.slug === category)
     ? (category as ProductCategory)
     : null;
-  const items = active ? products.filter((p) => p.category === active) : products;
+  const items = active
+    ? allProducts.filter((p) => p.category === active)
+    : allProducts;
 
   return (
     <>
@@ -38,7 +44,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
                   All <span className="italic text-sand">pieces</span>
                 </>
               }
-              description={`${products.length} products across clothing, accessories and jewellery.`}
+              description={`${allProducts.length} products across clothing, accessories and jewellery.`}
             />
           </Reveal>
 

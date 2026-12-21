@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 
 import { CategoryPage } from "@/components/products/category-page";
+import { getProducts } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Accessories",
   description:
-    "Totes, scarves and leather goods designed to layer into any WYD look.",
+    "Totes, belts, watches, caps and leather goods — the finishing details of every WYD look.",
 };
 
-export default function AccessoriesPage() {
-  return <CategoryPage category="accessories" />;
+export const revalidate = 60;
+
+export default async function AccessoriesPage() {
+  const items = await getProducts("accessories");
+  return <CategoryPage category="accessories" items={items} />;
 }

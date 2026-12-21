@@ -1,4 +1,14 @@
-import { integer, pgTable, primaryKey, text, timestamp } from "drizzle-orm/pg-core";
+import {
+  boolean,
+  doublePrecision,
+  index,
+  integer,
+  jsonb,
+  pgTable,
+  primaryKey,
+  text,
+  timestamp,
+} from "drizzle-orm/pg-core";
 
 /**
  * Auth.js Drizzle adapter schema — table/column names follow the
@@ -61,3 +71,122 @@ export const verificationTokens = pgTable(
   },
   (table) => [primaryKey({ columns: [table.identifier, table.token] })],
 );
+
+/* ------------------------------------------------------------------ */
+/* Commerce tables (Phase 2)                                           */
+/* ------------------------------------------------------------------ */
+
+/** Product catalog — mirrors the Product type; image fields flattened for queries. */
+export const products = pgTable(
+  "products",
+  {
+    id: text("id").primaryKey(),
+    slug: text("slug").notNull().unique(),
+    name: text("name").notNull(),
+    category: text("category").notNull(),
+    price: integer("price").notNull(),
+    compareAtPrice: integer("compareAtPrice"),
+    description: text("description").notNull().default(""),
+    material: text("material").notNull().default(""),
+    story: text("story"),
+    badge: text("badge"),
+    rating: doublePrecision("rating"),
+    reviewCount: integer("reviewCount"),
+    customizable: boolean("customizable").notNull().default(false),
+    colors: jsonb("colors")
+      .$type<string[]>()
+      .notNull()
+      .$defaultFn(() => []),
+    sizes: jsonb("sizes")
+      .$type<string[]>()
+      .notNull()
+      .$defaultFn(() => []),
+    imageSrc: text("imageSrc"),
+    imageLabel: text("imageLabel"),
+    imageTone: text("imageTone"),
+    createdAt: text("createdAt"),
+  },
+  (table) => [index("products_category_idx").on(table.category)],
+);
+
+export const addresses = pgTable(
+  "addresses",
+  {
+    id: text("id").primaryKey(),
+    userId: text("userId")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    label: text("label").notNull().default("Home"),
+    line1: text("line1").notNull(),
+    line2: text("line2"),
+    city: text("city").notNull(),
+    state: text("state").notNull(),
+    pincode: text("pincode").notNull(),
+    isDefault: boolean("isDefault").notNull().default(false),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+  },
+  (table) => [index("addresses_user_idx").on(table.userId)],
+);
+
+/** Saved Design Studio creations. `payload` holds the full SavedCustomDesign JSON. */
+export const designs = pgTable(
+  "designs",
+  {
+    id: text("id").primaryKey(),
+    userId: text("userId")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    title: text("title").notNull(),
+    productId: text("productId"),
+    productName: text("productName"),
+    totalPrice: integer("totalPrice"),
+    payload: jsonb("payload").notNull(),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+    updatedAt: timestamp("updatedAt", { mode: "date" }).notNull().defaultNow(),
+  },
+  (table) => [index("designs_user_idx").on(table.userId)],
+);
+
+export const orders = pgTable(
+  "orders",
+  {
+    id: text("id").primaryKey(),
+    number: text("number").notNull().unique(),
+    userId: text("userId")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    status: text("status").notNull().default("placed"),
+    total: integer("total").notNull(),
+    address: jsonb("address").notNull(),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+  },
+  (table) => [index("orders_user_idx").on(table.userId)],
+);
+
+export const orderItems = pgTable(
+  "order_items",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    orderId: text("orderId")
+      .notNull()
+      .references(() => orders.id, { onDelete: "cascade" }),
+    productId: text("productId").notNull(),
+    name: text("name").notNull(),
+    unitPrice: integer("unitPrice").notNull(),
+    qty: integer("qty").notNull(),
+    designId: text("designId"),
+    designTitle: text("designTitle"),
+    // Snapshot of variant/design details so historical orders never change
+    // when the catalog or design is edited later.
+    snapshot: jsonb("snapshot"),
+  },
+  (table) => [index("order_items_order_idx").on(table.orderId)],
+);
+
+export type ProductRow = typeof products.$inferSelect;
+export type OrderRow = typeof orders.$inferSelect;
+export type OrderItemRow = typeof orderItems.$inferSelect;
+export type DesignRow = typeof designs.$inferSelect;
+export type AddressRow = typeof addresses.$inferSelect;

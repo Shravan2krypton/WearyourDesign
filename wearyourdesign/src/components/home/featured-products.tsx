@@ -6,9 +6,12 @@ import { ProductGrid } from "@/components/products/product-grid";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { products } from "@/data/products";
+import { getProducts } from "@/lib/catalog";
 
-export function FeaturedProducts() {
+export const revalidate = 60;
+
+export async function FeaturedProducts() {
+  const products = await getProducts();
   const featured = products.slice(0, 8);
 
   return (

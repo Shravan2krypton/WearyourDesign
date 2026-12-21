@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, Lock, MapPin, PackageCheck } from "lucide-react";
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 
 import { AuthGate } from "@/components/auth/auth-gate";
 import { Container } from "@/components/ui/container";
@@ -39,6 +39,28 @@ function CheckoutForm() {
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [placing, setPlacing] = useState(false);
+  const [savedAddresses, setSavedAddresses] = useState<Address[]>([]);
+  const [saveAddress, setSaveAddress] = useState(false);
+
+  useEffect(() => {
+    fetch("/api/addresses", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : { addresses: [] }))
+      .then((data: { addresses?: Address[] }) => setSavedAddresses(data.addresses ?? []))
+      .catch(() => undefined);
+  }, []);
+
+  const applyAddress = (id: string) => {
+    const addr = savedAddresses.find((a) => a.id === id);
+    if (!addr) return;
+    setForm((prev) => ({
+      ...prev,
+      line1: addr.line1,
+      line2: addr.line2 ?? "",
+      city: addr.city,
+      state: addr.state,
+      pincode: addr.pincode,
+    }));
+  };
 
   const shipping = subtotal >= FREE_SHIPPING_THRESHOLD || subtotal === 0 ? 0 : 150;
   const total = subtotal + shipping;
@@ -57,11 +79,16 @@ function CheckoutForm() {
         qty: line.qty,
         designId: line.designId,
         designTitle: line.designTitle,
+        size: line.size,
+        colorHex: line.colorHex,
+        colorLabel: line.colorLabel,
+        customizationFee: line.customizationFee,
+        designPreview: line.designPreview,
       })),
     [items],
   );
 
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const next: Record<string, string> = {};
     if (!form.name.trim()) next.name = "Required";
@@ -83,10 +110,22 @@ function CheckoutForm() {
       state: form.state.trim(),
       pincode: form.pincode.trim(),
     };
-    const order = placeOrder({ items: orderItems, total, address });
-    clear();
-    showToast(`Order ${order.number} placed`);
-    router.push("/orders");
+    try {
+      if (saveAddress) {
+        await fetch("/api/addresses", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(address),
+        }).catch(() => undefined);
+      }
+      const order = await placeOrder({ items: orderItems, address });
+      clear();
+      showToast(`Order ${order.number} placed`);
+      router.push("/orders");
+    } catch (err) {
+      setPlacing(false);
+      showToast(err instanceof Error ? err.message : "Could not place order", "info");
+    }
   };
 
   if (items.length === 0) {
@@ -125,6 +164,28 @@ function CheckoutForm() {
             <legend className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-warm-grey">
               <MapPin className="h-4 w-4 text-sand" aria-hidden="true" /> Contact &amp; shipping
             </legend>
+            {savedAddresses.length > 0 ? (
+              <div>
+                <label htmlFor="saved-address" className="mb-1.5 block text-sm font-medium text-espresso">
+                  Saved addresses
+                </label>
+                <select
+                  id="saved-address"
+                  defaultValue=""
+                  onChange={(e) => applyAddress(e.target.value)}
+                  className="h-11 w-full rounded-sm border border-border bg-ivory px-3 text-sm text-espresso focus:border-sand focus:outline-none"
+                >
+                  <option value="" disabled>
+                    Choose a saved address…
+                  </option>
+                  {savedAddresses.map((addr) => (
+                    <option key={addr.id} value={addr.id}>
+                      {addr.label} — {addr.line1}, {addr.city} {addr.pincode}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ) : null}
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
               <Input label="Full name" name="name" autoComplete="name" value={form.name} onChange={(e) => set("name")(e.target.value)} error={errors.name} />
               <Input label="Email" name="email" type="email" autoComplete="email" value={form.email} onChange={(e) => set("email")(e.target.value)} error={errors.email} />
@@ -138,6 +199,16 @@ function CheckoutForm() {
               <Input label="PIN code" name="pincode" inputMode="numeric" autoComplete="postal-code" value={form.pincode} onChange={(e) => set("pincode")(e.target.value)} error={errors.pincode} />
             </div>
           </fieldset>
+
+          <label className="mt-5 flex items-center gap-2.5 text-sm text-warm-grey">
+            <input
+              type="checkbox"
+              checked={saveAddress}
+              onChange={(e) => setSaveAddress(e.target.checked)}
+              className="h-4 w-4 rounded-sm border-border accent-[#b58b62]"
+            />
+            Save this address to my account
+          </label>
 
           <Button type="submit" disabled={placing} className="mt-8 w-full sm:w-auto">
             <Lock className="h-4 w-4" aria-hidden="true" />
