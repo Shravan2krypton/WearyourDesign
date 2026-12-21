@@ -26,6 +26,8 @@ export const users = pgTable("user", {
   image: text("image"),
   // WYD extension — never settable via public registration/OAuth profile.
   role: text("role").notNull().default("customer"),
+  // Account lifecycle: "active" | "deactivated". Checked on every API call.
+  status: text("status").notNull().default("active"),
   phone: text("phone"),
   createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
   updatedAt: timestamp("updatedAt", { mode: "date" })
@@ -193,8 +195,117 @@ export const orderItems = pgTable(
   (table) => [index("order_items_order_idx").on(table.orderId)],
 );
 
+/* ------------------------------------------------------------------ */
+/* User management + RBAC (Phase 3)                                    */
+/* ------------------------------------------------------------------ */
+
+/** Extended customer/employee profile details, 1:1 with `user`. */
+export const userProfiles = pgTable(
+  "user_profiles",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    userId: text("userId")
+      .notNull()
+      .unique()
+      .references(() => users.id, { onDelete: "cascade" }),
+    phone: text("phone"),
+    dateOfBirth: text("dateOfBirth"),
+    profileImage: text("profileImage"),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+    updatedAt: timestamp("updatedAt", { mode: "date" })
+      .notNull()
+      .defaultNow()
+      .$onUpdate(() => new Date()),
+  },
+  (table) => [index("user_profiles_user_idx").on(table.userId)],
+);
+
+/** Staff record for employee accounts, 1:1 with `user`. */
+export const employeeProfiles = pgTable(
+  "employee_profiles",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    userId: text("userId")
+      .notNull()
+      .unique()
+      .references(() => users.id, { onDelete: "cascade" }),
+    employeeCode: text("employeeCode").notNull(),
+    department: text("department").notNull().default("Operations"),
+    designation: text("designation"),
+    joiningDate: text("joiningDate"),
+    employmentStatus: text("employmentStatus").notNull().default("active"),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+    updatedAt: timestamp("updatedAt", { mode: "date" })
+      .notNull()
+      .defaultNow()
+      .$onUpdate(() => new Date()),
+  },
+  (table) => [
+    index("employee_profiles_user_idx").on(table.userId),
+    index("employee_profiles_code_idx").on(table.employeeCode),
+  ],
+);
+
+/**
+ * Single-use staff invitations. Only the SHA-256 hash of the token is stored;
+ * the plaintext token travels only inside the invite link.
+ */
+export const invitations = pgTable(
+  "invitations",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    email: text("email").notNull(),
+    role: text("role").notNull().default("employee"),
+    tokenHash: text("tokenHash").notNull().unique(),
+    department: text("department"),
+    designation: text("designation"),
+    expiresAt: timestamp("expiresAt", { mode: "date" }).notNull(),
+    acceptedAt: timestamp("acceptedAt", { mode: "date" }),
+    invitedBy: text("invitedBy")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+  },
+  (table) => [
+    index("invitations_email_idx").on(table.email),
+    index("invitations_token_idx").on(table.tokenHash),
+  ],
+);
+
+/** Append-only audit trail for privileged actions. */
+export const auditLogs = pgTable(
+  "audit_logs",
+  {
+    id: text("id")
+      .primaryKey()
+      .$defaultFn(() => crypto.randomUUID()),
+    actorUserId: text("actorUserId")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    action: text("action").notNull(),
+    targetUserId: text("targetUserId"),
+    metadata: jsonb("metadata").$type<Record<string, unknown>>(),
+    createdAt: timestamp("createdAt", { mode: "date" }).notNull().defaultNow(),
+  },
+  (table) => [
+    index("audit_logs_actor_idx").on(table.actorUserId),
+    index("audit_logs_target_idx").on(table.targetUserId),
+    index("audit_logs_created_idx").on(table.createdAt),
+  ],
+);
+
 export type ProductRow = typeof products.$inferSelect;
 export type OrderRow = typeof orders.$inferSelect;
 export type OrderItemRow = typeof orderItems.$inferSelect;
 export type DesignRow = typeof designs.$inferSelect;
 export type AddressRow = typeof addresses.$inferSelect;
+export type UserProfileRow = typeof userProfiles.$inferSelect;
+export type EmployeeProfileRow = typeof employeeProfiles.$inferSelect;
+export type InvitationRow = typeof invitations.$inferSelect;
+export type AuditLogRow = typeof auditLogs.$inferSelect;

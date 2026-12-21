@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { ClipboardCheck, Package, Users, Wallet } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ClipboardCheck, Package, ScrollText, Users, Wallet } from "lucide-react";
 
 import { AuthGate } from "@/components/auth/auth-gate";
 import { DashboardTable } from "@/components/dashboards/dashboard-table";
@@ -55,6 +56,31 @@ function AdminDashboard() {
               </div>
             ))}
           </div>
+
+          {/* Admin sections */}
+          <nav aria-label="Admin sections">
+            <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+              {[
+                { href: "/admin/products", label: "Products", icon: Package },
+                { href: "/admin/orders", label: "Orders", icon: ClipboardCheck },
+                { href: "/admin/users", label: "Users & staff", icon: Users },
+                { href: "/admin/audit-logs", label: "Audit log", icon: ScrollText },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="group flex items-center justify-between rounded-md border border-border bg-surface p-5 transition-colors hover:border-sand/50"
+                  >
+                    <span className="flex items-center gap-3">
+                      <link.icon className="h-5 w-5 text-sand" aria-hidden="true" />
+                      <span className="text-sm font-medium text-espresso">{link.label}</span>
+                    </span>
+                    <ArrowRight className="h-4 w-4 text-warm-grey transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           {/* Review queue */}
           <div>

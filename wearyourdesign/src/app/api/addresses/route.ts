@@ -36,6 +36,7 @@ function rowToAddress(row: typeof addresses.$inferSelect): Address {
     city: row.city,
     state: row.state,
     pincode: row.pincode,
+    isDefault: row.isDefault,
   };
 }
 
@@ -90,6 +91,60 @@ export async function POST(request: Request) {
 
   const rows = await db.select().from(addresses).where(eq(addresses.id, parsed.id)).limit(1);
   return NextResponse.json({ ok: true, address: rowToAddress(rows[0]) }, { status: 201 });
+}
+
+export async function PATCH(request: Request) {
+  const user = await requireUser();
+  if (user instanceof NextResponse) return user;
+
+  let body: unknown;
+  try {
+    body = await request.json();
+  } catch {
+    return jsonError("Invalid request body", 400);
+  }
+  const b = body as Record<string, unknown>;
+  const id = typeof b.id === "string" ? b.id : "";
+  if (!id) return jsonError("Missing address id", 400);
+
+  const [existing] = await db
+    .select()
+    .from(addresses)
+    .where(and(eq(addresses.id, id), eq(addresses.userId, user.id)))
+    .limit(1);
+  if (!existing) return jsonError("Address not found", 404);
+
+  // setDefault-only action
+  if (b.setDefault === true && Object.keys(b).every((k) => k === "id" || k === "setDefault")) {
+    await db.update(addresses).set({ isDefault: false }).where(eq(addresses.userId, user.id));
+    await db.update(addresses).set({ isDefault: true }).where(eq(addresses.id, id));
+    return NextResponse.json({ ok: true });
+  }
+
+  const parsed = parseAddress({ ...existing, ...b, id: existing.id });
+  if (!parsed) return jsonError("Valid address required (line1, city, state, 6-digit pincode)", 400);
+
+  const makeDefault = b.isDefault === true;
+  await db.transaction(async (tx) => {
+    if (makeDefault) {
+      await tx.update(addresses).set({ isDefault: false }).where(eq(addresses.userId, user.id));
+    }
+    await tx
+      .update(addresses)
+      .set({
+        label: parsed.label,
+        line1: parsed.line1,
+        line2: parsed.line2 ?? null,
+        city: parsed.city,
+        state: parsed.state,
+        pincode: parsed.pincode,
+        isDefault: makeDefault ? true : existing.isDefault,
+      })
+      .where(eq(addresses.id, existing.id));
+  });
+
+  const [row] = await db.select().from(addresses).where(eq(addresses.id, existing.id)).limit(1);
+  return NextResponse.json({ ok: true, address: rowToAddress(row) });
 }
 
 export async function DELETE(request: Request) {

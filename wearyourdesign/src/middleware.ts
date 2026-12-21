@@ -37,11 +37,15 @@ export default auth((req) => {
     return NextResponse.redirect(loginUrl);
   }
 
+  if (session.user.status === "deactivated") {
+    return NextResponse.redirect(new URL("/access-denied?reason=deactivated", req.url));
+  }
+
   if (isAdminArea && role !== "admin") {
-    return NextResponse.redirect(new URL("/", req.url));
+    return NextResponse.redirect(new URL("/access-denied", req.url));
   }
   if (isEmployeeArea && role !== "employee" && role !== "admin") {
-    return NextResponse.redirect(new URL("/", req.url));
+    return NextResponse.redirect(new URL("/access-denied", req.url));
   }
 
   return NextResponse.next();

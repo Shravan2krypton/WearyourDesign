@@ -29,13 +29,26 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
   },
   callbacks: {
     async session({ session, user }) {
-      // `user` is the DB row for database sessions — expose role + id to the app.
+      // `user` is the DB row for database sessions, but the Drizzle adapter
+      // only exposes the standard columns — custom fields (role, status,
+      // phone) must be re-read from the database on every session fetch so
+      // role changes take effect without re-login.
       if (session.user) {
         session.user.id = user.id;
-        const role = (user as { role?: string }).role;
+        const [row] = await db
+          .select({
+            role: users.role,
+            status: users.status,
+            phone: users.phone,
+          })
+          .from(users)
+          .where(eq(users.id, user.id))
+          .limit(1);
+        const role = row?.role;
         session.user.role =
           role === "employee" || role === "admin" ? role : "customer";
-        session.user.phone = (user as { phone?: string | null }).phone ?? undefined;
+        session.user.status = row?.status === "deactivated" ? "deactivated" : "active";
+        session.user.phone = row?.phone ?? undefined;
       }
       return session;
     },

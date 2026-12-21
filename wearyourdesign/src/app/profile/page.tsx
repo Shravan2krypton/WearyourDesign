@@ -13,6 +13,9 @@ import {
 } from "lucide-react";
 
 import { ASSETS } from "@/config/assets";
+import { AddressManager } from "@/components/account/address-manager";
+import { EmployeeProfileCard } from "@/components/account/employee-profile-card";
+import { ProfileDetailsForm } from "@/components/account/profile-details-form";
 import { AuthGate } from "@/components/auth/auth-gate";
 import { Container } from "@/components/ui/container";
 import { EmptyState } from "@/components/ui/empty-state";
@@ -90,6 +93,13 @@ function ProfileContent() {
                 <p className="mt-2 font-serif text-2xl font-medium text-espresso">{stat.value}</p>
               </div>
             ))}
+          </div>
+
+          {/* Account management */}
+          <div className="mt-12 space-y-6">
+            <EmployeeProfileCard />
+            <ProfileDetailsForm />
+            <AddressManager />
           </div>
 
           {/* Saved Custom Designs */}
@@ -207,9 +217,9 @@ function ProfileContent() {
           </ul>
 
           <p className="mt-10 rounded-sm border border-border bg-soft/40 px-5 py-4 text-sm text-warm-grey">
-            Phase 1 preview — payments are not processed yet. Your saved
-            designs, wishlist, bag, and placed orders are stored locally in
-            your browser.
+            Your profile, addresses, orders and saved designs are stored
+            securely in your account. Wishlist and bag contents are kept in
+            this browser.
           </p>
         </Container>
       </section>
