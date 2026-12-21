@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  
+  <defs>
+    <linearGradient id="bg-sf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#EAE1D3"/>
+    </linearGradient>
+    <radialGradient id="spot-sf" cx="35%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh-sf" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#22201E" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#22201E" flood-opacity="0.06"/>
+    </filter>
+    <pattern id="weave-sf" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="#22201E" stroke-width="0.4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-sf)"/>
+  <rect width="800" height="1000" fill="url(#spot-sf)"/>
+  <rect width="800" height="1000" fill="url(#weave-sf)"/>
+  <g filter="url(#sh-sf)">
+    
+  <path d="M294 218 C218 232 148 286 114 398 L86 672 C84 688 94 696 110 696 L168 696 C182 696 190 688 192 672 L222 440 L222 770 C222 790 236 802 258 802 L542 802 C564 802 578 790 578 770 L578 440 L608 672 C610 688 618 696 632 696 L690 696 C706 696 716 688 714 672 L686 398 C652 286 582 232 506 218 C478 248 442 260 400 260 C358 260 322 248 294 218 Z" fill="#ECE5DA" stroke="#C5B8A4" stroke-width="2"/>
+  <path d="M222 440 L222 758 L276 758 L276 340 Z" fill="#D8CEBE" fill-opacity="0.28"/>
+  <path d="M578 440 L578 758 L524 758 L524 340 Z" fill="#D8CEBE" fill-opacity="0.2"/>
+  <rect x="228" y="758" width="344" height="44" rx="8" fill="#D8CEBE" stroke="#C5B8A4" stroke-width="1.5"/>
+  <rect x="92" y="654" width="96" height="40" rx="6" fill="#D8CEBE" stroke="#C5B8A4" stroke-width="1.5"/>
+  <rect x="612" y="654" width="96" height="40" rx="6" fill="#D8CEBE" stroke="#C5B8A4" stroke-width="1.5"/>
+  <path d="M294 218 C322 268 358 292 400 292 C442 292 478 268 506 218 C482 246 446 266 400 266 C354 266 318 246 294 218 Z" fill="#D8CEBE" stroke="#C5B8A4" stroke-width="1.5"/>
+         <path d="M376 292 L400 326 L424 292 Z" fill="#D8CEBE" stroke="#C5B8A4" stroke-width="1.2"/>
+  <!-- Raglan seams -->
+  <path d="M294 218 Q266 316 222 440" stroke="#C5B8A4" stroke-width="1.4" stroke-dasharray="4 4" fill="none"/>
+  <path d="M506 218 Q534 316 578 440" stroke="#C5B8A4" stroke-width="1.4" stroke-dasharray="4 4" fill="none"/>
+  </g>
+</svg>

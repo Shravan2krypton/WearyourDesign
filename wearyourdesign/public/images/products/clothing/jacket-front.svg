@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  
+  <defs>
+    <linearGradient id="bg-jf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#EAE1D3"/>
+    </linearGradient>
+    <radialGradient id="spot-jf" cx="35%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh-jf" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#22201E" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#22201E" flood-opacity="0.06"/>
+    </filter>
+    <pattern id="weave-jf" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="#22201E" stroke-width="0.4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-jf)"/>
+  <rect width="800" height="1000" fill="url(#spot-jf)"/>
+  <rect width="800" height="1000" fill="url(#weave-jf)"/>
+  <g filter="url(#sh-jf)">
+    
+  <path d="M288 212 C210 226 144 282 110 398 L82 682 C80 698 92 706 108 706 L172 706 C186 706 196 698 198 682 L224 440 L224 794 C224 810 238 820 258 820 L542 820 C562 820 576 810 576 794 L576 440 L602 682 C604 698 614 706 628 706 L692 706 C708 706 720 698 718 682 L690 398 C656 282 590 226 512 212 C480 242 444 252 400 252 C356 252 320 242 288 212 Z" fill="#5B6D7E" stroke="#374350" stroke-width="2"/>
+  <path d="M224 440 L224 816 L268 816 L268 350 Z" fill="#475666" fill-opacity="0.32"/>
+  <path d="M576 440 L576 816 L532 816 L532 350 Z" fill="#475666" fill-opacity="0.24"/>
+  <!-- Structured collar -->
+  <path d="M288 212 L340 168 L400 202 L460 168 L512 212 L470 264 L400 236 L330 264 Z" fill="#475666" stroke="#374350" stroke-width="1.8"/>
+  <!-- Center placket & brass snaps -->
+         <rect x="386" y="236" width="28" height="584" fill="#475666" fill-opacity="0.45" stroke="#374350" stroke-width="1.2"/>
+         <circle cx="400" cy="295" r="5.5" fill="#B58B62"/><circle cx="400" cy="395" r="5.5" fill="#B58B62"/><circle cx="400" cy="495" r="5.5" fill="#B58B62"/><circle cx="400" cy="595" r="5.5" fill="#B58B62"/><circle cx="400" cy="695" r="5.5" fill="#B58B62"/>
+         <!-- Chest pockets -->
+         <rect x="272" y="370" width="90" height="84" rx="4" fill="#5B6D7E" stroke="#374350" stroke-width="1.6"/>
+         <path d="M270 370 H364 V398 L317 412 L270 398 Z" fill="#475666" stroke="#374350" stroke-width="1.4"/>
+         <circle cx="317" cy="396" r="4" fill="#B58B62"/>
+         <rect x="438" y="370" width="90" height="84" rx="4" fill="#5B6D7E" stroke="#374350" stroke-width="1.6"/>
+         <path d="M436 370 H530 V398 L483 412 L436 398 Z" fill="#475666" stroke="#374350" stroke-width="1.4"/>
+         <circle cx="483" cy="396" r="4" fill="#B58B62"/>
+         <!-- Lower welt pockets -->
+         <line x1="274" y1="620" x2="322" y2="704" stroke="#374350" stroke-width="2"/>
+         <line x1="526" y1="620" x2="478" y2="704" stroke="#374350" stroke-width="2"/>
+  <!-- Waistband -->
+  <rect x="224" y="778" width="352" height="42" rx="4" fill="#475666" stroke="#374350" stroke-width="1.6"/>
+  </g>
+</svg>

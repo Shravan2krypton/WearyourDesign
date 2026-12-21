@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  
+  <defs>
+    <linearGradient id="bg-hb2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#EAE1D3"/>
+    </linearGradient>
+    <radialGradient id="spot-hb2" cx="35%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh-hb2" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#22201E" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#22201E" flood-opacity="0.06"/>
+    </filter>
+    <pattern id="weave-hb2" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="#22201E" stroke-width="0.4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-hb2)"/>
+  <rect width="800" height="1000" fill="url(#spot-hb2)"/>
+  <rect width="800" height="1000" fill="url(#weave-hb2)"/>
+  <g filter="url(#sh-hb2)">
+    
+  <!-- Top handles -->
+  <path d="M300 416 C300 228 500 228 500 416" stroke="#8C6440" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <path d="M300 416 C300 228 500 228 500 416" stroke="#B2845A" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Tote body -->
+  <path d="M214 402 H586 L618 764 C620 792 600 812 572 812 H228 C200 812 180 792 182 764 Z" fill="#A97B50" stroke="#7A5635" stroke-width="2.5"/>
+  <path d="M214 402 L182 764 C180 792 200 812 228 812 H276 L262 402 Z" fill="#8C623C" fill-opacity="0.45"/>
+  <path d="M586 402 L618 764 C620 792 600 812 572 812 H524 L538 402 Z" fill="#6F4C2D" fill-opacity="0.32"/>
+  <path d="M216 402 H584 V442 H216 Z" fill="#8D6440" fill-opacity="0.4"/>
+  <!-- Stitching & hardware -->
+  <path d="M234 422 H566 L594 762 C596 778 584 790 568 790 H232 C216 790 204 778 206 762 Z" stroke="#DFC09C" stroke-width="1.4" stroke-dasharray="6 4" fill="none"/>
+  <rect x="278" y="502" width="244" height="178" rx="6" stroke="#7A5635" stroke-width="2" fill="#9D7147" fill-opacity="0.4"/>
+  </g>
+</svg>

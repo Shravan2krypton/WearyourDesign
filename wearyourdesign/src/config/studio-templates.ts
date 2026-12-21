@@ -1,0 +1,133 @@
+import type { StudioFontOption, StudioTemplateItem } from "@/types/studio";
+
+export const STUDIO_FONTS: StudioFontOption[] = [
+  { id: "cormorant", label: "Cormorant Garamond", family: '"Cormorant Garamond", Georgia, serif', style: "serif" },
+  { id: "inter", label: "Inter", family: '"Inter", system-ui, sans-serif', style: "sans" },
+  { id: "georgia", label: "Georgia Editorial", family: "Georgia, serif", style: "serif" },
+  { id: "helvetica", label: "Helvetica Neue", family: '"Helvetica Neue", Arial, sans-serif', style: "sans" },
+  { id: "courier", label: "Atelier Mono", family: '"Courier New", monospace', style: "mono" },
+  { id: "trebuchet", label: "Modern Display", family: '"Trebuchet MS", system-ui, sans-serif', style: "display" },
+];
+
+export const STUDIO_TEMPLATES: StudioTemplateItem[] = [
+  {
+    id: "tpl-minimal-type",
+    name: "Atelier Edition",
+    category: "Minimal Typography",
+    description: "Refined editorial serif lockup with fine hairline divider.",
+    suggestedColor: "#F6F1E9",
+    accentHex: "#22201E",
+    objects: [
+      { kind: "line", rx: 0.5, ry: 0.34, rw: 0.42, rh: 0.004, stroke: "#B58B62", strokeWidth: 2 },
+      { kind: "text", text: "ATELIER", rx: 0.5, ry: 0.45, fontSize: 34, fontFamily: '"Cormorant Garamond", Georgia, serif', fontWeight: "600", fill: "#22201E", charSpacing: 180 },
+      { kind: "text", text: "EDITION · 04", rx: 0.5, ry: 0.54, fontSize: 13, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "500", fill: "#756F68", charSpacing: 320 },
+      { kind: "line", rx: 0.5, ry: 0.62, rw: 0.42, rh: 0.004, stroke: "#B58B62", strokeWidth: 2 },
+    ],
+  },
+  {
+    id: "tpl-streetwear",
+    name: "After Hours",
+    category: "Streetwear",
+    description: "Bold utility graphic paired with wireframe globe emblem.",
+    suggestedColor: "#282725",
+    accentHex: "#F6F1E9",
+    objects: [
+      { kind: "graphic", graphicId: "globe-wire", rx: 0.5, ry: 0.35, rSize: 0.42, fill: "#F6F1E9" },
+      { kind: "text", text: "WEAR YOUR", rx: 0.5, ry: 0.60, fontSize: 22, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "700", fill: "#F6F1E9", charSpacing: 140 },
+      { kind: "text", text: "RULES.", rx: 0.5, ry: 0.69, fontSize: 32, fontFamily: '"Cormorant Garamond", Georgia, serif', fontWeight: "600", fontStyle: "italic", fill: "#B58B62", charSpacing: 40 },
+      { kind: "graphic", graphicId: "checker-ribbon", rx: 0.5, ry: 0.80, rSize: 0.55, fill: "#E9DFD0" },
+    ],
+  },
+  {
+    id: "tpl-vintage",
+    name: "Jaipur Heritage",
+    category: "Vintage",
+    description: "Arched crest seal with curved archival monogram.",
+    suggestedColor: "#E9DFD0",
+    accentHex: "#4E3E31",
+    objects: [
+      { kind: "graphic", graphicId: "vintage-crest", rx: 0.5, ry: 0.42, rSize: 0.48, fill: "#4E3E31" },
+      { kind: "text", text: "EST. 2025 · JAIPUR", rx: 0.5, ry: 0.71, fontSize: 13, fontFamily: '"Courier New", monospace', fontWeight: "600", fill: "#4E3E31", charSpacing: 220 },
+      { kind: "text", text: "Crafted slowly", rx: 0.5, ry: 0.79, fontSize: 19, fontFamily: '"Cormorant Garamond", Georgia, serif', fontStyle: "italic", fill: "#B58B62" },
+    ],
+  },
+  {
+    id: "tpl-floral",
+    name: "Monsoon Study",
+    category: "Floral",
+    description: "Delicate botanical sprig framed with calm italic type.",
+    suggestedColor: "#F6F1E9",
+    accentHex: "#4A5A46",
+    objects: [
+      { kind: "graphic", graphicId: "botanical-sprig", rx: 0.5, ry: 0.38, rSize: 0.5, fill: "#4A5A46" },
+      { kind: "text", text: "MONSOON", rx: 0.5, ry: 0.68, fontSize: 22, fontFamily: '"Cormorant Garamond", Georgia, serif', fontWeight: "500", fill: "#22201E", charSpacing: 240 },
+      { kind: "text", text: "botanical archive", rx: 0.5, ry: 0.76, fontSize: 14, fontFamily: '"Cormorant Garamond", Georgia, serif', fontStyle: "italic", fill: "#756F68" },
+    ],
+  },
+  {
+    id: "tpl-abstract",
+    name: "Contour Motion",
+    category: "Abstract",
+    description: "Organic layered wave forms and editorial star accent.",
+    suggestedColor: "#EAE3D8",
+    accentHex: "#B58B62",
+    objects: [
+      { kind: "circle", rx: 0.5, ry: 0.42, rw: 0.52, rh: 0.52, fill: "#E0D1BC", opacity: 0.75 },
+      { kind: "graphic", graphicId: "abstract-wave", rx: 0.5, ry: 0.46, rSize: 0.62, fill: "#22201E" },
+      { kind: "graphic", graphicId: "four-point-star", rx: 0.72, ry: 0.28, rSize: 0.16, fill: "#B58B62" },
+      { kind: "text", text: "FORM & FLOW", rx: 0.5, ry: 0.74, fontSize: 12, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "500", fill: "#22201E", charSpacing: 280 },
+    ],
+  },
+  {
+    id: "tpl-geometric",
+    name: "Celestial Axis",
+    category: "Geometric",
+    description: "Balanced architectural orbit diagram and clean sans label.",
+    suggestedColor: "#FFFFFF",
+    accentHex: "#22201E",
+    objects: [
+      { kind: "graphic", graphicId: "geo-orbit", rx: 0.5, ry: 0.42, rSize: 0.58, fill: "#22201E" },
+      { kind: "text", text: "EQUINOX", rx: 0.5, ry: 0.72, fontSize: 20, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "600", fill: "#22201E", charSpacing: 260 },
+      { kind: "text", text: "26.9124° N · 75.7873° E", rx: 0.5, ry: 0.79, fontSize: 10, fontFamily: '"Courier New", monospace', fill: "#756F68", charSpacing: 120 },
+    ],
+  },
+  {
+    id: "tpl-minimal-luxury",
+    name: "Monogram Arch",
+    category: "Minimal Luxury",
+    description: "Subtle gold architectural frame around serif initials.",
+    suggestedColor: "#282725",
+    accentHex: "#C9A67C",
+    objects: [
+      { kind: "graphic", graphicId: "arch-frame", rx: 0.5, ry: 0.46, rSize: 0.62, fill: "#C9A67C" },
+      { kind: "text", text: "WYD", rx: 0.5, ry: 0.52, fontSize: 30, fontFamily: '"Cormorant Garamond", Georgia, serif', fontWeight: "600", fill: "#F6F1E9", charSpacing: 180 },
+      { kind: "text", text: "PRIVATE LABEL", rx: 0.5, ry: 0.84, fontSize: 10, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "500", fill: "#C9A67C", charSpacing: 340 },
+    ],
+  },
+  {
+    id: "tpl-sportswear",
+    name: "Studio Club 09",
+    category: "Sportswear",
+    description: "Curved athletic wordmark with sunburst emblem.",
+    suggestedColor: "#3D423A",
+    accentHex: "#F6F1E9",
+    objects: [
+      { kind: "graphic", graphicId: "sunburst", rx: 0.5, ry: 0.36, rSize: 0.36, fill: "#B58B62" },
+      { kind: "text", text: "DESIGN CLUB", rx: 0.5, ry: 0.56, fontSize: 22, fontFamily: '"Inter", system-ui, sans-serif', fontWeight: "700", fill: "#F6F1E9", charSpacing: 150, curved: true, curveAmount: 28 },
+      { kind: "text", text: "NO. 09", rx: 0.5, ry: 0.69, fontSize: 28, fontFamily: '"Cormorant Garamond", Georgia, serif', fontWeight: "700", fill: "#F6F1E9", charSpacing: 90 },
+    ],
+  },
+  {
+    id: "tpl-artistic",
+    name: "Solstice Lotus",
+    category: "Artistic Illustration",
+    description: "Fine-line lotus motif paired with warm crescent accent.",
+    suggestedColor: "#F6F1E9",
+    accentHex: "#B58B62",
+    objects: [
+      { kind: "graphic", graphicId: "crescent-moon", rx: 0.5, ry: 0.30, rSize: 0.24, fill: "#B58B62" },
+      { kind: "graphic", graphicId: "lotus-line", rx: 0.5, ry: 0.52, rSize: 0.58, fill: "#22201E" },
+      { kind: "text", text: "Solstice Series", rx: 0.5, ry: 0.75, fontSize: 20, fontFamily: '"Cormorant Garamond", Georgia, serif', fontStyle: "italic", fill: "#22201E" },
+    ],
+  },
+];

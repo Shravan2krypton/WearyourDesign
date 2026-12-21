@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  
+  <defs>
+    <linearGradient id="bg-hb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#EAE1D3"/>
+    </linearGradient>
+    <radialGradient id="spot-hb" cx="35%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh-hb" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#22201E" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#22201E" flood-opacity="0.06"/>
+    </filter>
+    <pattern id="weave-hb" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="#22201E" stroke-width="0.4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-hb)"/>
+  <rect width="800" height="1000" fill="url(#spot-hb)"/>
+  <rect width="800" height="1000" fill="url(#weave-hb)"/>
+  <g filter="url(#sh-hb)">
+    
+  <!-- Hood -->
+  <path d="M286 226 C288 122 332 94 400 94 C468 94 512 122 514 226 C480 256 444 268 400 268 C356 268 320 256 286 226 Z" fill="#E5DDD0" stroke="#BEB09C" stroke-width="2"/>
+  <path d="M286 226 C322 254 358 264 400 264 C442 264 478 254 514 226 C490 156 452 118 400 118 C348 118 310 156 286 226 Z" fill="#CFC3B1" fill-opacity="0.32"/>
+         <line x1="400" y1="100" x2="400" y2="255" stroke="#BEB09C" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Body & sleeves -->
+  <path d="M286 226 C214 238 148 294 114 402 L86 672 C84 688 94 696 110 696 L168 696 C182 696 190 688 192 672 L222 444 L222 770 C222 790 236 802 258 802 L542 802 C564 802 578 790 578 770 L578 444 L608 672 C610 688 618 696 632 696 L690 696 C706 696 716 688 714 672 L686 402 C652 294 586 238 514 226 C480 264 442 280 400 280 C358 280 320 264 286 226 Z" fill="#E5DDD0" stroke="#BEB09C" stroke-width="2"/>
+  <!-- Side drape shading -->
+  <path d="M222 444 L222 758 L280 758 L280 340 Z" fill="#CFC3B1" fill-opacity="0.3"/>
+  <path d="M578 444 L578 758 L520 758 L520 340 Z" fill="#CFC3B1" fill-opacity="0.22"/>
+  <!-- Ribbed hem & cuffs -->
+  <rect x="228" y="758" width="344" height="44" rx="8" fill="#CFC3B1" stroke="#BEB09C" stroke-width="1.5"/>
+  <rect x="92" y="654" width="96" height="40" rx="6" fill="#CFC3B1" stroke="#BEB09C" stroke-width="1.5"/>
+  <rect x="612" y="654" width="96" height="40" rx="6" fill="#CFC3B1" stroke="#BEB09C" stroke-width="1.5"/>
+  <path d="M286 244 Q400 288 514 244" stroke="#BEB09C" stroke-width="1.4" stroke-dasharray="4 4" fill="none"/>
+  </g>
+</svg>

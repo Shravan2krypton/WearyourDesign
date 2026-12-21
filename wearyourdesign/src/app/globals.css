@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/*
+ * WearYourDesign (WYD) — Design System Tokens
+ * Palette: Premium + Creative Hybrid (Light editorial theme)
+ */
+:root {
+  /* Core brand palette */
+  --color-ivory: #f6f1e9;
+  --color-surface: #ffffff;
+  --color-espresso: #22201e;
+  --color-warm-grey: #756f68;
+  --color-sand: #b58b62;
+  --color-soft: #e9dfd0;
+  --color-border: #e8e2d9;
+  --color-contrast: #282725;
+
+  /* Semantic surface & text aliases */
+  --color-background: var(--color-ivory);
+  --color-foreground: var(--color-espresso);
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-espresso);
+  --color-muted: var(--color-soft);
+  --color-muted-foreground: var(--color-warm-grey);
+  --color-accent: var(--color-sand);
+  --color-accent-foreground: var(--color-surface);
+  --color-inverse: var(--color-contrast);
+  --color-inverse-foreground: var(--color-ivory);
+
+  /* Layout & rhythm */
+  --container-max: 1440px;
+  --header-height: 4.5rem;
+  --announcement-height: 2.25rem;
+}
+
+@theme inline {
+  /* Brand tokens */
+  --color-ivory: var(--color-ivory);
+  --color-surface: var(--color-surface);
+  --color-espresso: var(--color-espresso);
+  --color-warm-grey: var(--color-warm-grey);
+  --color-sand: var(--color-sand);
+  --color-soft: var(--color-soft);
+  --color-border: var(--color-border);
+  --color-contrast: var(--color-contrast);
+
+  /* Semantic aliases */
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-card-foreground: var(--color-card-foreground);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-accent: var(--color-accent);
+  --color-accent-foreground: var(--color-accent-foreground);
+  --color-inverse: var(--color-inverse);
+  --color-inverse-foreground: var(--color-inverse-foreground);
+
+  /* Typography — wired to next/font CSS variables in layout.tsx */
+  --font-serif: var(--font-cormorant-garamond), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Border radius scale */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-pill: 9999px;
+
+  /* Restrained editorial shadows */
+  --shadow-subtle: 0 1px 2px rgba(34, 32, 30, 0.04);
+  --shadow-card: 0 8px 30px rgba(34, 32, 30, 0.05);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: var(--color-soft);
+    color: var(--color-espresso);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sand);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Reusable editorial utility classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+.wyd-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-warm-grey);
+}
+
+.wyd-eyebrow--sand {
+  color: var(--color-sand);
+}
+
+.wyd-eyebrow--light {
+  color: rgb(246 241 233 / 0.6);
+}
+
+.wyd-divider {
+  border-color: var(--color-border);
+}

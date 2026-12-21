@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  
+  <defs>
+    <linearGradient id="bg-wd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F3EC"/>
+      <stop offset="100%" stop-color="#EAE1D3"/>
+    </linearGradient>
+    <radialGradient id="spot-wd" cx="35%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh-wd" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#22201E" flood-opacity="0.11"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#22201E" flood-opacity="0.06"/>
+    </filter>
+    <pattern id="weave-wd" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="#22201E" stroke-width="0.4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-wd)"/>
+  <rect width="800" height="1000" fill="url(#spot-wd)"/>
+  <rect width="800" height="1000" fill="url(#weave-wd)"/>
+  <g filter="url(#sh-wd)">
+    
+  <path d="M312 178 C306 238 292 276 254 328 L294 374 L322 332 L308 430 L176 854 C252 882 548 882 624 854 L492 430 L478 332 L506 374 L546 328 C508 276 494 238 488 178 C462 192 436 270 400 326 C364 270 338 192 312 178 Z" fill="#EFE8DC" stroke="#CEC2AF" stroke-width="2"/>
+  <path d="M312 178 L428 432 L308 432 Z" fill="#E3D9C9" fill-opacity="0.65"/>
+  <path d="M276 432 Q400 462 524 432 L592 854 Q400 880 208 854 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M332 422 Q400 444 468 422" stroke="#B58B62" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M400 434 Q428 536 458 618" stroke="#B58B62" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
