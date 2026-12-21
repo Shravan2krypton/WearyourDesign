@@ -6,13 +6,12 @@ import { ProductGrid } from "@/components/products/product-grid";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { getProducts } from "@/lib/catalog";
+import { getFeaturedProducts } from "@/lib/catalog";
 
 export const revalidate = 60;
 
 export async function FeaturedProducts() {
-  const products = await getProducts();
-  const featured = products.slice(0, 8);
+  const featured = await getFeaturedProducts(8);
 
   return (
     <section aria-labelledby="featured-products-heading" className="border-y border-border bg-surface py-16 sm:py-24">

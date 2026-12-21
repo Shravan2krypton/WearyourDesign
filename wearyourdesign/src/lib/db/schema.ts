@@ -104,9 +104,17 @@ export const products = pgTable(
     imageSrc: text("imageSrc"),
     imageLabel: text("imageLabel"),
     imageTone: text("imageTone"),
+    sku: text("sku"),
+    stockQuantity: integer("stockQuantity"),
+    isActive: boolean("isActive").notNull().default(true),
+    isFeatured: boolean("isFeatured").notNull().default(false),
     createdAt: text("createdAt"),
   },
-  (table) => [index("products_category_idx").on(table.category)],
+  (table) => [
+    index("products_category_idx").on(table.category),
+    index("products_sku_idx").on(table.sku),
+    index("products_active_idx").on(table.isActive),
+  ],
 );
 
 export const addresses = pgTable(

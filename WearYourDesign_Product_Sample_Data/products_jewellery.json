@@ -1,0 +1,3535 @@
+[
+  {
+    "id": "wyd-jew-001",
+    "slug": "minimal-pendant-necklace-001",
+    "name": "Minimal Pendant Necklace 001",
+    "category": "jewellery",
+    "price": 990,
+    "compareAtPrice": 1490,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #1.",
+    "material": "Sterling silver",
+    "badge": null,
+    "rating": 3.9,
+    "reviewCount": 253,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2025-06-27",
+    "sku": "WYD-JEW-0001",
+    "stockQuantity": 79,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-002",
+    "slug": "stacking-ring-002",
+    "name": "Stacking Ring 002",
+    "category": "jewellery",
+    "price": 1307,
+    "compareAtPrice": 1507,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #2.",
+    "material": "Recycled brass",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 134,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-07-24",
+    "sku": "WYD-JEW-0002",
+    "stockQuantity": 6,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-003",
+    "slug": "sculpted-cuff-bracelet-003",
+    "name": "Sculpted Cuff Bracelet 003",
+    "category": "jewellery",
+    "price": 1624,
+    "compareAtPrice": 1824,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #3.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 3.9,
+    "reviewCount": 143,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Sculpted Cuff Bracelet",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-05-03",
+    "sku": "WYD-JEW-0003",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-004",
+    "slug": "hoop-earrings-004",
+    "name": "Hoop Earrings 004",
+    "category": "jewellery",
+    "price": 1941,
+    "compareAtPrice": 2291,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #4.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 4.5,
+    "reviewCount": 268,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-01-25",
+    "sku": "WYD-JEW-0004",
+    "stockQuantity": 11,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-005",
+    "slug": "stud-earrings-005",
+    "name": "Stud Earrings 005",
+    "category": "jewellery",
+    "price": 2258,
+    "compareAtPrice": 2258,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #5.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 33,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-09",
+    "sku": "WYD-JEW-0005",
+    "stockQuantity": 84,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-006",
+    "slug": "layered-chain-necklace-006",
+    "name": "Layered Chain Necklace 006",
+    "category": "jewellery",
+    "price": 2575,
+    "compareAtPrice": 2775,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #6.",
+    "material": "Combed cotton",
+    "badge": null,
+    "rating": 4.2,
+    "reviewCount": 192,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Layered Chain Necklace",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-12-26",
+    "sku": "WYD-JEW-0006",
+    "stockQuantity": 25,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-007",
+    "slug": "signet-ring-007",
+    "name": "Signet Ring 007",
+    "category": "jewellery",
+    "price": 2892,
+    "compareAtPrice": 3092,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #7.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 4.2,
+    "reviewCount": 98,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-05-20",
+    "sku": "WYD-JEW-0007",
+    "stockQuantity": 85,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-008",
+    "slug": "charm-bracelet-008",
+    "name": "Charm Bracelet 008",
+    "category": "jewellery",
+    "price": 3209,
+    "compareAtPrice": 3409,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #8.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 5.0,
+    "reviewCount": 186,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-27",
+    "sku": "WYD-JEW-0008",
+    "stockQuantity": 64,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-009",
+    "slug": "drop-earrings-009",
+    "name": "Drop Earrings 009",
+    "category": "jewellery",
+    "price": 3526,
+    "compareAtPrice": 3726,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #9.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 112,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Drop Earrings",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-12-08",
+    "sku": "WYD-JEW-0009",
+    "stockQuantity": 101,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-010",
+    "slug": "anklet-010",
+    "name": "Anklet 010",
+    "category": "jewellery",
+    "price": 3843,
+    "compareAtPrice": 3843,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #10.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 267,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2025-08-23",
+    "sku": "WYD-JEW-0010",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-011",
+    "slug": "initial-pendant-011",
+    "name": "Initial Pendant 011",
+    "category": "jewellery",
+    "price": 4160,
+    "compareAtPrice": 4660,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #11.",
+    "material": "Sterling silver",
+    "badge": "limited",
+    "rating": 3.9,
+    "reviewCount": 187,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-05-03",
+    "sku": "WYD-JEW-0011",
+    "stockQuantity": 32,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-012",
+    "slug": "statement-ring-012",
+    "name": "Statement Ring 012",
+    "category": "jewellery",
+    "price": 4477,
+    "compareAtPrice": 4977,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #12.",
+    "material": "Recycled brass",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 265,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Statement Ring",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-07-12",
+    "sku": "WYD-JEW-0012",
+    "stockQuantity": 119,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-013",
+    "slug": "pearl-necklace-013",
+    "name": "Pearl Necklace 013",
+    "category": "jewellery",
+    "price": 4794,
+    "compareAtPrice": 5294,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #13.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 216,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2025-02-04",
+    "sku": "WYD-JEW-0013",
+    "stockQuantity": 70,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-014",
+    "slug": "chain-bracelet-014",
+    "name": "Chain Bracelet 014",
+    "category": "jewellery",
+    "price": 5111,
+    "compareAtPrice": 5111,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #14.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 69,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-02-26",
+    "sku": "WYD-JEW-0014",
+    "stockQuantity": 113,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-015",
+    "slug": "ear-cuff-015",
+    "name": "Ear Cuff 015",
+    "category": "jewellery",
+    "price": 5428,
+    "compareAtPrice": 5928,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #15.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 121,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Ear Cuff",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-07-10",
+    "sku": "WYD-JEW-0015",
+    "stockQuantity": 104,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-016",
+    "slug": "geometric-pendant-016",
+    "name": "Geometric Pendant 016",
+    "category": "jewellery",
+    "price": 5745,
+    "compareAtPrice": 6245,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #16.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 193,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-05-13",
+    "sku": "WYD-JEW-0016",
+    "stockQuantity": 84,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-017",
+    "slug": "gemstone-ring-017",
+    "name": "Gemstone Ring 017",
+    "category": "jewellery",
+    "price": 6062,
+    "compareAtPrice": 6062,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #17.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 247,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-07-26",
+    "sku": "WYD-JEW-0017",
+    "stockQuantity": 34,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-018",
+    "slug": "bangle-set-018",
+    "name": "Bangle Set 018",
+    "category": "jewellery",
+    "price": 6379,
+    "compareAtPrice": 6729,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #18.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 5.0,
+    "reviewCount": 82,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bangle Set",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-11-18",
+    "sku": "WYD-JEW-0018",
+    "stockQuantity": 9,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-019",
+    "slug": "bar-necklace-019",
+    "name": "Bar Necklace 019",
+    "category": "jewellery",
+    "price": 6696,
+    "compareAtPrice": 7196,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #19.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 5.0,
+    "reviewCount": 131,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-01-18",
+    "sku": "WYD-JEW-0019",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-020",
+    "slug": "threader-earrings-020",
+    "name": "Threader Earrings 020",
+    "category": "jewellery",
+    "price": 7013,
+    "compareAtPrice": 7213,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #20.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 67,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-29",
+    "sku": "WYD-JEW-0020",
+    "stockQuantity": 37,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-021",
+    "slug": "minimal-pendant-necklace-021",
+    "name": "Minimal Pendant Necklace 021",
+    "category": "jewellery",
+    "price": 1130,
+    "compareAtPrice": 1130,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #21.",
+    "material": "Sterling silver",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 142,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Minimal Pendant Necklace",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-06-26",
+    "sku": "WYD-JEW-0021",
+    "stockQuantity": 97,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-022",
+    "slug": "stacking-ring-022",
+    "name": "Stacking Ring 022",
+    "category": "jewellery",
+    "price": 1447,
+    "compareAtPrice": 1647,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #22.",
+    "material": "Recycled brass",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 205,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2026-07-16",
+    "sku": "WYD-JEW-0022",
+    "stockQuantity": 90,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-023",
+    "slug": "sculpted-cuff-bracelet-023",
+    "name": "Sculpted Cuff Bracelet 023",
+    "category": "jewellery",
+    "price": 1764,
+    "compareAtPrice": 2114,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #23.",
+    "material": "Stainless steel",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 49,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-10-30",
+    "sku": "WYD-JEW-0023",
+    "stockQuantity": 58,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-024",
+    "slug": "hoop-earrings-024",
+    "name": "Hoop Earrings 024",
+    "category": "jewellery",
+    "price": 2081,
+    "compareAtPrice": 2281,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #24.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 5.0,
+    "reviewCount": 186,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Hoop Earrings",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-05-12",
+    "sku": "WYD-JEW-0024",
+    "stockQuantity": 76,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-025",
+    "slug": "stud-earrings-025",
+    "name": "Stud Earrings 025",
+    "category": "jewellery",
+    "price": 2398,
+    "compareAtPrice": 2898,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #25.",
+    "material": "Organic cotton",
+    "badge": null,
+    "rating": 5.0,
+    "reviewCount": 149,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2025-10-22",
+    "sku": "WYD-JEW-0025",
+    "stockQuantity": 101,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-026",
+    "slug": "layered-chain-necklace-026",
+    "name": "Layered Chain Necklace 026",
+    "category": "jewellery",
+    "price": 2715,
+    "compareAtPrice": 2715,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #26.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 85,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-05-20",
+    "sku": "WYD-JEW-0026",
+    "stockQuantity": 118,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-027",
+    "slug": "signet-ring-027",
+    "name": "Signet Ring 027",
+    "category": "jewellery",
+    "price": 3032,
+    "compareAtPrice": 3382,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #27.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.2,
+    "reviewCount": 16,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Signet Ring",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-03-20",
+    "sku": "WYD-JEW-0027",
+    "stockQuantity": 17,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-028",
+    "slug": "charm-bracelet-028",
+    "name": "Charm Bracelet 028",
+    "category": "jewellery",
+    "price": 3349,
+    "compareAtPrice": 3549,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #28.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 3.9,
+    "reviewCount": 217,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-03-28",
+    "sku": "WYD-JEW-0028",
+    "stockQuantity": 97,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-029",
+    "slug": "drop-earrings-029",
+    "name": "Drop Earrings 029",
+    "category": "jewellery",
+    "price": 3666,
+    "compareAtPrice": 3866,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #29.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 209,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-04-15",
+    "sku": "WYD-JEW-0029",
+    "stockQuantity": 10,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-030",
+    "slug": "anklet-030",
+    "name": "Anklet 030",
+    "category": "jewellery",
+    "price": 3983,
+    "compareAtPrice": 4333,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #30.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 37,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Anklet",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-09-14",
+    "sku": "WYD-JEW-0030",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-031",
+    "slug": "initial-pendant-031",
+    "name": "Initial Pendant 031",
+    "category": "jewellery",
+    "price": 4300,
+    "compareAtPrice": 4800,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #31.",
+    "material": "Sterling silver",
+    "badge": "limited",
+    "rating": 4.3,
+    "reviewCount": 185,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2025-03-20",
+    "sku": "WYD-JEW-0031",
+    "stockQuantity": 49,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-032",
+    "slug": "statement-ring-032",
+    "name": "Statement Ring 032",
+    "category": "jewellery",
+    "price": 4617,
+    "compareAtPrice": 4817,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #32.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 4.5,
+    "reviewCount": 32,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-15",
+    "sku": "WYD-JEW-0032",
+    "stockQuantity": 24,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-033",
+    "slug": "pearl-necklace-033",
+    "name": "Pearl Necklace 033",
+    "category": "jewellery",
+    "price": 4934,
+    "compareAtPrice": 5284,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #33.",
+    "material": "Stainless steel",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 50,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Pearl Necklace",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-10-17",
+    "sku": "WYD-JEW-0033",
+    "stockQuantity": 114,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-034",
+    "slug": "chain-bracelet-034",
+    "name": "Chain Bracelet 034",
+    "category": "jewellery",
+    "price": 5251,
+    "compareAtPrice": 5751,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #34.",
+    "material": "Silk blend",
+    "badge": "limited",
+    "rating": 4.7,
+    "reviewCount": 32,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2025-01-24",
+    "sku": "WYD-JEW-0034",
+    "stockQuantity": 71,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-035",
+    "slug": "ear-cuff-035",
+    "name": "Ear Cuff 035",
+    "category": "jewellery",
+    "price": 5568,
+    "compareAtPrice": 5768,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #35.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 62,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-03-15",
+    "sku": "WYD-JEW-0035",
+    "stockQuantity": 106,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-036",
+    "slug": "geometric-pendant-036",
+    "name": "Geometric Pendant 036",
+    "category": "jewellery",
+    "price": 5885,
+    "compareAtPrice": 5885,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #36.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 5.0,
+    "reviewCount": 101,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Geometric Pendant",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-02-10",
+    "sku": "WYD-JEW-0036",
+    "stockQuantity": 1,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-037",
+    "slug": "gemstone-ring-037",
+    "name": "Gemstone Ring 037",
+    "category": "jewellery",
+    "price": 6202,
+    "compareAtPrice": 6702,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #37.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.2,
+    "reviewCount": 122,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2025-07-04",
+    "sku": "WYD-JEW-0037",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-038",
+    "slug": "bangle-set-038",
+    "name": "Bangle Set 038",
+    "category": "jewellery",
+    "price": 6519,
+    "compareAtPrice": 7019,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #38.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.8,
+    "reviewCount": 110,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-19",
+    "sku": "WYD-JEW-0038",
+    "stockQuantity": 49,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-039",
+    "slug": "bar-necklace-039",
+    "name": "Bar Necklace 039",
+    "category": "jewellery",
+    "price": 6836,
+    "compareAtPrice": 6836,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #39.",
+    "material": "Full-grain leather",
+    "badge": null,
+    "rating": 3.7,
+    "reviewCount": 161,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bar Necklace",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-07-16",
+    "sku": "WYD-JEW-0039",
+    "stockQuantity": 14,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-040",
+    "slug": "threader-earrings-040",
+    "name": "Threader Earrings 040",
+    "category": "jewellery",
+    "price": 7153,
+    "compareAtPrice": 7153,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #40.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 117,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-10-04",
+    "sku": "WYD-JEW-0040",
+    "stockQuantity": 26,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-041",
+    "slug": "minimal-pendant-necklace-041",
+    "name": "Minimal Pendant Necklace 041",
+    "category": "jewellery",
+    "price": 1270,
+    "compareAtPrice": 1770,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #41.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.2,
+    "reviewCount": 49,
+    "customizable": false,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-11",
+    "sku": "WYD-JEW-0041",
+    "stockQuantity": 40,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-042",
+    "slug": "stacking-ring-042",
+    "name": "Stacking Ring 042",
+    "category": "jewellery",
+    "price": 1587,
+    "compareAtPrice": 1587,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #42.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 4.2,
+    "reviewCount": 245,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Stacking Ring",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-06-25",
+    "sku": "WYD-JEW-0042",
+    "stockQuantity": 28,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-043",
+    "slug": "sculpted-cuff-bracelet-043",
+    "name": "Sculpted Cuff Bracelet 043",
+    "category": "jewellery",
+    "price": 1904,
+    "compareAtPrice": 2104,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #43.",
+    "material": "Stainless steel",
+    "badge": "limited",
+    "rating": 4.6,
+    "reviewCount": 205,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-08-25",
+    "sku": "WYD-JEW-0043",
+    "stockQuantity": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-044",
+    "slug": "hoop-earrings-044",
+    "name": "Hoop Earrings 044",
+    "category": "jewellery",
+    "price": 2221,
+    "compareAtPrice": 2221,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #44.",
+    "material": "Silk blend",
+    "badge": null,
+    "rating": 3.7,
+    "reviewCount": 153,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-09-22",
+    "sku": "WYD-JEW-0044",
+    "stockQuantity": 33,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-045",
+    "slug": "stud-earrings-045",
+    "name": "Stud Earrings 045",
+    "category": "jewellery",
+    "price": 2538,
+    "compareAtPrice": 2538,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #45.",
+    "material": "Organic cotton",
+    "badge": "limited",
+    "rating": 4.2,
+    "reviewCount": 35,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Stud Earrings",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-11-13",
+    "sku": "WYD-JEW-0045",
+    "stockQuantity": 26,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-046",
+    "slug": "layered-chain-necklace-046",
+    "name": "Layered Chain Necklace 046",
+    "category": "jewellery",
+    "price": 2855,
+    "compareAtPrice": 3205,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #46.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.2,
+    "reviewCount": 272,
+    "customizable": false,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2026-09-26",
+    "sku": "WYD-JEW-0046",
+    "stockQuantity": 35,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-047",
+    "slug": "signet-ring-047",
+    "name": "Signet Ring 047",
+    "category": "jewellery",
+    "price": 3172,
+    "compareAtPrice": 3672,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #47.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 241,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-10",
+    "sku": "WYD-JEW-0047",
+    "stockQuantity": 18,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-048",
+    "slug": "charm-bracelet-048",
+    "name": "Charm Bracelet 048",
+    "category": "jewellery",
+    "price": 3489,
+    "compareAtPrice": 3689,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #48.",
+    "material": "Cotton-linen blend",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 34,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Charm Bracelet",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-09-30",
+    "sku": "WYD-JEW-0048",
+    "stockQuantity": 87,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-049",
+    "slug": "drop-earrings-049",
+    "name": "Drop Earrings 049",
+    "category": "jewellery",
+    "price": 3806,
+    "compareAtPrice": 4156,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #49.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 3.9,
+    "reviewCount": 206,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2026-04-28",
+    "sku": "WYD-JEW-0049",
+    "stockQuantity": 22,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-050",
+    "slug": "anklet-050",
+    "name": "Anklet 050",
+    "category": "jewellery",
+    "price": 4123,
+    "compareAtPrice": 4123,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #50.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.4,
+    "reviewCount": 185,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-04-19",
+    "sku": "WYD-JEW-0050",
+    "stockQuantity": 70,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-051",
+    "slug": "initial-pendant-051",
+    "name": "Initial Pendant 051",
+    "category": "jewellery",
+    "price": 4440,
+    "compareAtPrice": 4440,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #51.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 5.0,
+    "reviewCount": 206,
+    "customizable": false,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Initial Pendant",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-03-16",
+    "sku": "WYD-JEW-0051",
+    "stockQuantity": 24,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-052",
+    "slug": "statement-ring-052",
+    "name": "Statement Ring 052",
+    "category": "jewellery",
+    "price": 4757,
+    "compareAtPrice": 4957,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #52.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 29,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2025-04-15",
+    "sku": "WYD-JEW-0052",
+    "stockQuantity": 0,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-053",
+    "slug": "pearl-necklace-053",
+    "name": "Pearl Necklace 053",
+    "category": "jewellery",
+    "price": 5074,
+    "compareAtPrice": 5574,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #53.",
+    "material": "Stainless steel",
+    "badge": "limited",
+    "rating": 4.3,
+    "reviewCount": 86,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-08",
+    "sku": "WYD-JEW-0053",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-054",
+    "slug": "chain-bracelet-054",
+    "name": "Chain Bracelet 054",
+    "category": "jewellery",
+    "price": 5391,
+    "compareAtPrice": 5591,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #54.",
+    "material": "Silk blend",
+    "badge": null,
+    "rating": 4.7,
+    "reviewCount": 121,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Chain Bracelet",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-10-12",
+    "sku": "WYD-JEW-0054",
+    "stockQuantity": 25,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-055",
+    "slug": "ear-cuff-055",
+    "name": "Ear Cuff 055",
+    "category": "jewellery",
+    "price": 5708,
+    "compareAtPrice": 5908,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #55.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.3,
+    "reviewCount": 41,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-07-17",
+    "sku": "WYD-JEW-0055",
+    "stockQuantity": 23,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-056",
+    "slug": "geometric-pendant-056",
+    "name": "Geometric Pendant 056",
+    "category": "jewellery",
+    "price": 6025,
+    "compareAtPrice": 6375,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #56.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 3.7,
+    "reviewCount": 274,
+    "customizable": false,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-10-23",
+    "sku": "WYD-JEW-0056",
+    "stockQuantity": 79,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-057",
+    "slug": "gemstone-ring-057",
+    "name": "Gemstone Ring 057",
+    "category": "jewellery",
+    "price": 6342,
+    "compareAtPrice": 6342,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #57.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 78,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Gemstone Ring",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-06-18",
+    "sku": "WYD-JEW-0057",
+    "stockQuantity": 51,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-058",
+    "slug": "bangle-set-058",
+    "name": "Bangle Set 058",
+    "category": "jewellery",
+    "price": 6659,
+    "compareAtPrice": 6659,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #58.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 90,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2026-01-08",
+    "sku": "WYD-JEW-0058",
+    "stockQuantity": 60,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-059",
+    "slug": "bar-necklace-059",
+    "name": "Bar Necklace 059",
+    "category": "jewellery",
+    "price": 6976,
+    "compareAtPrice": 7176,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #59.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 4.1,
+    "reviewCount": 272,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-07",
+    "sku": "WYD-JEW-0059",
+    "stockQuantity": 57,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-060",
+    "slug": "threader-earrings-060",
+    "name": "Threader Earrings 060",
+    "category": "jewellery",
+    "price": 1093,
+    "compareAtPrice": 1293,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #60.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 3.7,
+    "reviewCount": 249,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Threader Earrings",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-03-12",
+    "sku": "WYD-JEW-0060",
+    "stockQuantity": 12,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-061",
+    "slug": "minimal-pendant-necklace-061",
+    "name": "Minimal Pendant Necklace 061",
+    "category": "jewellery",
+    "price": 1410,
+    "compareAtPrice": 1610,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #61.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 72,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2026-11-11",
+    "sku": "WYD-JEW-0061",
+    "stockQuantity": 76,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-062",
+    "slug": "stacking-ring-062",
+    "name": "Stacking Ring 062",
+    "category": "jewellery",
+    "price": 1727,
+    "compareAtPrice": 1727,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #62.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.8,
+    "reviewCount": 119,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-20",
+    "sku": "WYD-JEW-0062",
+    "stockQuantity": 116,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-063",
+    "slug": "sculpted-cuff-bracelet-063",
+    "name": "Sculpted Cuff Bracelet 063",
+    "category": "jewellery",
+    "price": 2044,
+    "compareAtPrice": 2244,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #63.",
+    "material": "Stainless steel",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 216,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Sculpted Cuff Bracelet",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-08-07",
+    "sku": "WYD-JEW-0063",
+    "stockQuantity": 44,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-064",
+    "slug": "hoop-earrings-064",
+    "name": "Hoop Earrings 064",
+    "category": "jewellery",
+    "price": 2361,
+    "compareAtPrice": 2711,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #64.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 108,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-06-16",
+    "sku": "WYD-JEW-0064",
+    "stockQuantity": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-065",
+    "slug": "stud-earrings-065",
+    "name": "Stud Earrings 065",
+    "category": "jewellery",
+    "price": 2678,
+    "compareAtPrice": 3028,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #65.",
+    "material": "Organic cotton",
+    "badge": "limited",
+    "rating": 3.7,
+    "reviewCount": 167,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-07-15",
+    "sku": "WYD-JEW-0065",
+    "stockQuantity": 44,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-066",
+    "slug": "layered-chain-necklace-066",
+    "name": "Layered Chain Necklace 066",
+    "category": "jewellery",
+    "price": 2995,
+    "compareAtPrice": 3495,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #66.",
+    "material": "Combed cotton",
+    "badge": null,
+    "rating": 3.7,
+    "reviewCount": 55,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Layered Chain Necklace",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-03-22",
+    "sku": "WYD-JEW-0066",
+    "stockQuantity": 39,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-067",
+    "slug": "signet-ring-067",
+    "name": "Signet Ring 067",
+    "category": "jewellery",
+    "price": 3312,
+    "compareAtPrice": 3662,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #67.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.1,
+    "reviewCount": 121,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2025-01-02",
+    "sku": "WYD-JEW-0067",
+    "stockQuantity": 34,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-068",
+    "slug": "charm-bracelet-068",
+    "name": "Charm Bracelet 068",
+    "category": "jewellery",
+    "price": 3629,
+    "compareAtPrice": 3979,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #68.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.4,
+    "reviewCount": 143,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-25",
+    "sku": "WYD-JEW-0068",
+    "stockQuantity": 1,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-069",
+    "slug": "drop-earrings-069",
+    "name": "Drop Earrings 069",
+    "category": "jewellery",
+    "price": 3946,
+    "compareAtPrice": 4146,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #69.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 4.4,
+    "reviewCount": 121,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Drop Earrings",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-08-27",
+    "sku": "WYD-JEW-0069",
+    "stockQuantity": 5,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-070",
+    "slug": "anklet-070",
+    "name": "Anklet 070",
+    "category": "jewellery",
+    "price": 4263,
+    "compareAtPrice": 4613,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #70.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 226,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2025-08-15",
+    "sku": "WYD-JEW-0070",
+    "stockQuantity": 98,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-071",
+    "slug": "initial-pendant-071",
+    "name": "Initial Pendant 071",
+    "category": "jewellery",
+    "price": 4580,
+    "compareAtPrice": 5080,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #71.",
+    "material": "Sterling silver",
+    "badge": "customizable",
+    "rating": 4.4,
+    "reviewCount": 208,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-01-17",
+    "sku": "WYD-JEW-0071",
+    "stockQuantity": 117,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-072",
+    "slug": "statement-ring-072",
+    "name": "Statement Ring 072",
+    "category": "jewellery",
+    "price": 4897,
+    "compareAtPrice": 5097,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #72.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 3.9,
+    "reviewCount": 154,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Statement Ring",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-10-04",
+    "sku": "WYD-JEW-0072",
+    "stockQuantity": 54,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-073",
+    "slug": "pearl-necklace-073",
+    "name": "Pearl Necklace 073",
+    "category": "jewellery",
+    "price": 5214,
+    "compareAtPrice": 5214,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #73.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 4.7,
+    "reviewCount": 117,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2026-06-10",
+    "sku": "WYD-JEW-0073",
+    "stockQuantity": 96,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-074",
+    "slug": "chain-bracelet-074",
+    "name": "Chain Bracelet 074",
+    "category": "jewellery",
+    "price": 5531,
+    "compareAtPrice": 6031,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #74.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.4,
+    "reviewCount": 137,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-16",
+    "sku": "WYD-JEW-0074",
+    "stockQuantity": 0,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-075",
+    "slug": "ear-cuff-075",
+    "name": "Ear Cuff 075",
+    "category": "jewellery",
+    "price": 5848,
+    "compareAtPrice": 5848,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #75.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.2,
+    "reviewCount": 216,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Ear Cuff",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-12-21",
+    "sku": "WYD-JEW-0075",
+    "stockQuantity": 98,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-076",
+    "slug": "geometric-pendant-076",
+    "name": "Geometric Pendant 076",
+    "category": "jewellery",
+    "price": 6165,
+    "compareAtPrice": 6515,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #76.",
+    "material": "Combed cotton",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 67,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-04-06",
+    "sku": "WYD-JEW-0076",
+    "stockQuantity": 52,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-077",
+    "slug": "gemstone-ring-077",
+    "name": "Gemstone Ring 077",
+    "category": "jewellery",
+    "price": 6482,
+    "compareAtPrice": 6682,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #77.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 214,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-23",
+    "sku": "WYD-JEW-0077",
+    "stockQuantity": 71,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-078",
+    "slug": "bangle-set-078",
+    "name": "Bangle Set 078",
+    "category": "jewellery",
+    "price": 6799,
+    "compareAtPrice": 6799,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #78.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.0,
+    "reviewCount": 199,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bangle Set",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-09-05",
+    "sku": "WYD-JEW-0078",
+    "stockQuantity": 43,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-079",
+    "slug": "bar-necklace-079",
+    "name": "Bar Necklace 079",
+    "category": "jewellery",
+    "price": 7116,
+    "compareAtPrice": 7616,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #79.",
+    "material": "Full-grain leather",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 205,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-10-23",
+    "sku": "WYD-JEW-0079",
+    "stockQuantity": 28,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-080",
+    "slug": "threader-earrings-080",
+    "name": "Threader Earrings 080",
+    "category": "jewellery",
+    "price": 1233,
+    "compareAtPrice": 1233,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #80.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 4.5,
+    "reviewCount": 177,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-25",
+    "sku": "WYD-JEW-0080",
+    "stockQuantity": 89,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-081",
+    "slug": "minimal-pendant-necklace-081",
+    "name": "Minimal Pendant Necklace 081",
+    "category": "jewellery",
+    "price": 1550,
+    "compareAtPrice": 1900,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #81.",
+    "material": "Sterling silver",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 162,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Minimal Pendant Necklace",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-01-30",
+    "sku": "WYD-JEW-0081",
+    "stockQuantity": 48,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-082",
+    "slug": "stacking-ring-082",
+    "name": "Stacking Ring 082",
+    "category": "jewellery",
+    "price": 1867,
+    "compareAtPrice": 2067,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #82.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 144,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2026-08-19",
+    "sku": "WYD-JEW-0082",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-083",
+    "slug": "sculpted-cuff-bracelet-083",
+    "name": "Sculpted Cuff Bracelet 083",
+    "category": "jewellery",
+    "price": 2184,
+    "compareAtPrice": 2534,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #83.",
+    "material": "Stainless steel",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 256,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-18",
+    "sku": "WYD-JEW-0083",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-084",
+    "slug": "hoop-earrings-084",
+    "name": "Hoop Earrings 084",
+    "category": "jewellery",
+    "price": 2501,
+    "compareAtPrice": 2501,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #84.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 5.0,
+    "reviewCount": 213,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Hoop Earrings",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-12-31",
+    "sku": "WYD-JEW-0084",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-085",
+    "slug": "stud-earrings-085",
+    "name": "Stud Earrings 085",
+    "category": "jewellery",
+    "price": 2818,
+    "compareAtPrice": 3168,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #85.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 84,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2025-11-24",
+    "sku": "WYD-JEW-0085",
+    "stockQuantity": 114,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-086",
+    "slug": "layered-chain-necklace-086",
+    "name": "Layered Chain Necklace 086",
+    "category": "jewellery",
+    "price": 3135,
+    "compareAtPrice": 3335,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #86.",
+    "material": "Combed cotton",
+    "badge": null,
+    "rating": 4.4,
+    "reviewCount": 117,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-06-10",
+    "sku": "WYD-JEW-0086",
+    "stockQuantity": 39,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-087",
+    "slug": "signet-ring-087",
+    "name": "Signet Ring 087",
+    "category": "jewellery",
+    "price": 3452,
+    "compareAtPrice": 3802,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #87.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.7,
+    "reviewCount": 165,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Signet Ring",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-03-23",
+    "sku": "WYD-JEW-0087",
+    "stockQuantity": 7,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-088",
+    "slug": "charm-bracelet-088",
+    "name": "Charm Bracelet 088",
+    "category": "jewellery",
+    "price": 3769,
+    "compareAtPrice": 3769,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #88.",
+    "material": "Cotton-linen blend",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 37,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2025-01-20",
+    "sku": "WYD-JEW-0088",
+    "stockQuantity": 25,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-089",
+    "slug": "drop-earrings-089",
+    "name": "Drop Earrings 089",
+    "category": "jewellery",
+    "price": 4086,
+    "compareAtPrice": 4286,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #89.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 3.8,
+    "reviewCount": 215,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-06-04",
+    "sku": "WYD-JEW-0089",
+    "stockQuantity": 45,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-090",
+    "slug": "anklet-090",
+    "name": "Anklet 090",
+    "category": "jewellery",
+    "price": 4403,
+    "compareAtPrice": 4603,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #90.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 63,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Anklet",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-12-22",
+    "sku": "WYD-JEW-0090",
+    "stockQuantity": 37,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-091",
+    "slug": "initial-pendant-091",
+    "name": "Initial Pendant 091",
+    "category": "jewellery",
+    "price": 4720,
+    "compareAtPrice": 5070,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #91.",
+    "material": "Sterling silver",
+    "badge": "limited",
+    "rating": 3.9,
+    "reviewCount": 96,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/bracelet.svg"
+    },
+    "createdAt": "2026-11-24",
+    "sku": "WYD-JEW-0091",
+    "stockQuantity": 33,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-jew-092",
+    "slug": "statement-ring-092",
+    "name": "Statement Ring 092",
+    "category": "jewellery",
+    "price": 5037,
+    "compareAtPrice": 5387,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #92.",
+    "material": "Recycled brass",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 24,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-09",
+    "sku": "WYD-JEW-0092",
+    "stockQuantity": 65,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-093",
+    "slug": "pearl-necklace-093",
+    "name": "Pearl Necklace 093",
+    "category": "jewellery",
+    "price": 5354,
+    "compareAtPrice": 5854,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #93.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 245,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Pearl Necklace",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-10-13",
+    "sku": "WYD-JEW-0093",
+    "stockQuantity": 112,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-094",
+    "slug": "chain-bracelet-094",
+    "name": "Chain Bracelet 094",
+    "category": "jewellery",
+    "price": 5671,
+    "compareAtPrice": 5671,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #94.",
+    "material": "Silk blend",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 150,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/necklace.svg"
+    },
+    "createdAt": "2026-01-11",
+    "sku": "WYD-JEW-0094",
+    "stockQuantity": 119,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-095",
+    "slug": "ear-cuff-095",
+    "name": "Ear Cuff 095",
+    "category": "jewellery",
+    "price": 5988,
+    "compareAtPrice": 5988,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #95.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 32,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-26",
+    "sku": "WYD-JEW-0095",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-096",
+    "slug": "geometric-pendant-096",
+    "name": "Geometric Pendant 096",
+    "category": "jewellery",
+    "price": 6305,
+    "compareAtPrice": 6805,
+    "description": "A versatile everyday essential with considered detailing. Jewellery collection piece #96.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.8,
+    "reviewCount": 21,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Geometric Pendant",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-02-19",
+    "sku": "WYD-JEW-0096",
+    "stockQuantity": 64,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-097",
+    "slug": "gemstone-ring-097",
+    "name": "Gemstone Ring 097",
+    "category": "jewellery",
+    "price": 6622,
+    "compareAtPrice": 6972,
+    "description": "Designed for comfort, durability and personal expression. Jewellery collection piece #97.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.2,
+    "reviewCount": 25,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/ring.svg"
+    },
+    "createdAt": "2026-02-12",
+    "sku": "WYD-JEW-0097",
+    "stockQuantity": 83,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-098",
+    "slug": "bangle-set-098",
+    "name": "Bangle Set 098",
+    "category": "jewellery",
+    "price": 6939,
+    "compareAtPrice": 7139,
+    "description": "A clean silhouette made for everyday styling and creative customization. Jewellery collection piece #98.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 89,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-03-05",
+    "sku": "WYD-JEW-0098",
+    "stockQuantity": 91,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-099",
+    "slug": "bar-necklace-099",
+    "name": "Bar Necklace 099",
+    "category": "jewellery",
+    "price": 1056,
+    "compareAtPrice": 1056,
+    "description": "Crafted with a focus on material quality and lasting wear. Jewellery collection piece #99.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 164,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bar Necklace",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-01-20",
+    "sku": "WYD-JEW-0099",
+    "stockQuantity": 63,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-jew-100",
+    "slug": "threader-earrings-100",
+    "name": "Threader Earrings 100",
+    "category": "jewellery",
+    "price": 1373,
+    "compareAtPrice": 1573,
+    "description": "A modern staple that works across seasons and personal styles. Jewellery collection piece #100.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 131,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/jewellery/earrings.svg"
+    },
+    "createdAt": "2026-08-26",
+    "sku": "WYD-JEW-0100",
+    "stockQuantity": 83,
+    "isActive": true,
+    "isFeatured": false
+  }
+]

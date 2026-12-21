@@ -20,6 +20,8 @@ export function ProductPurchasePanel({ product }: { product: Product }) {
   const [size, setSize] = useState<string | undefined>(product.sizes?.[2]);
   const [color, setColor] = useState<string | undefined>(product.colors?.[0]);
   const saved = isSaved(product.id);
+  const outOfStock = product.stockQuantity === 0;
+  const maxQty = Math.min(10, product.stockQuantity ?? 10);
 
   const onAddToCart = () => {
     addItem(product.id, qty);
@@ -102,17 +104,24 @@ export function ProductPurchasePanel({ product }: { product: Product }) {
           </span>
           <button
             type="button"
-            onClick={() => setQty((q) => Math.min(10, q + 1))}
+            onClick={() => setQty((q) => Math.min(maxQty, q + 1))}
             aria-label="Increase quantity"
             className="inline-flex h-11 w-11 items-center justify-center text-espresso transition-colors hover:bg-soft/60"
           >
             <Plus className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
-        <Button onClick={onAddToCart} className="flex-1">
-          <ShoppingBag className="h-4 w-4" aria-hidden="true" />
-          Add to Bag — {formatPriceINR(product.price * qty)}
-        </Button>
+        {outOfStock ? (
+          <Button disabled className="flex-1">
+            <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+            Out of Stock
+          </Button>
+        ) : (
+          <Button onClick={onAddToCart} className="flex-1">
+            <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+            Add to Bag — {formatPriceINR(product.price * qty)}
+          </Button>
+        )}
         <Button
           variant="outline"
           size="md"

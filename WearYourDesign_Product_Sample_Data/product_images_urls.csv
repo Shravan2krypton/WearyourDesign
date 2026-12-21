@@ -1,0 +1,301 @@
+﻿product_id,sku,product_name,category,image_mode,image_url_or_path,placeholder_label,placeholder_tone
+wyd-clo-001,WYD-CLO-0001,Classic Crew T-Shirt 001,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-002,WYD-CLO-0002,Oversized Graphic Tee 002,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-003,WYD-CLO-0003,Premium Hoodie 003,clothing,placeholder,,Premium Hoodie,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-004,WYD-CLO-0004,Relaxed Sweatshirt 004,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-005,WYD-CLO-0005,Denim Jacket 005,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-006,WYD-CLO-0006,Linen Shirt 006,clothing,placeholder,,Linen Shirt,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-007,WYD-CLO-0007,Utility Cargo Trousers 007,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-008,WYD-CLO-0008,Straight Fit Jeans 008,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-009,WYD-CLO-0009,Wrap Dress 009,clothing,placeholder,,Wrap Dress,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-010,WYD-CLO-0010,Knit Cardigan 010,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-011,WYD-CLO-0011,Polo Shirt 011,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-012,WYD-CLO-0012,Track Jacket 012,clothing,placeholder,,Track Jacket,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-013,WYD-CLO-0013,Cotton Shorts 013,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-014,WYD-CLO-0014,Pleated Trousers 014,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-015,WYD-CLO-0015,Cropped Jacket 015,clothing,placeholder,,Cropped Jacket,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-016,WYD-CLO-0016,Ribbed Tank Top 016,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-017,WYD-CLO-0017,Longline Shirt 017,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-018,WYD-CLO-0018,Bomber Jacket 018,clothing,placeholder,,Bomber Jacket,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-019,WYD-CLO-0019,Printed Kurta 019,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-020,WYD-CLO-0020,Relaxed Co-ord Set 020,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-021,WYD-CLO-0021,Classic Crew T-Shirt 021,clothing,placeholder,,Classic Crew T-Shirt,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-022,WYD-CLO-0022,Oversized Graphic Tee 022,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-023,WYD-CLO-0023,Premium Hoodie 023,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-024,WYD-CLO-0024,Relaxed Sweatshirt 024,clothing,placeholder,,Relaxed Sweatshirt,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-025,WYD-CLO-0025,Denim Jacket 025,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-026,WYD-CLO-0026,Linen Shirt 026,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-027,WYD-CLO-0027,Utility Cargo Trousers 027,clothing,placeholder,,Utility Cargo Trousers,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-028,WYD-CLO-0028,Straight Fit Jeans 028,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-029,WYD-CLO-0029,Wrap Dress 029,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-030,WYD-CLO-0030,Knit Cardigan 030,clothing,placeholder,,Knit Cardigan,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-031,WYD-CLO-0031,Polo Shirt 031,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-032,WYD-CLO-0032,Track Jacket 032,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-033,WYD-CLO-0033,Cotton Shorts 033,clothing,placeholder,,Cotton Shorts,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-034,WYD-CLO-0034,Pleated Trousers 034,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-035,WYD-CLO-0035,Cropped Jacket 035,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-036,WYD-CLO-0036,Ribbed Tank Top 036,clothing,placeholder,,Ribbed Tank Top,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-037,WYD-CLO-0037,Longline Shirt 037,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-038,WYD-CLO-0038,Bomber Jacket 038,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-039,WYD-CLO-0039,Printed Kurta 039,clothing,placeholder,,Printed Kurta,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-040,WYD-CLO-0040,Relaxed Co-ord Set 040,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-041,WYD-CLO-0041,Classic Crew T-Shirt 041,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-042,WYD-CLO-0042,Oversized Graphic Tee 042,clothing,placeholder,,Oversized Graphic Tee,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-043,WYD-CLO-0043,Premium Hoodie 043,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-044,WYD-CLO-0044,Relaxed Sweatshirt 044,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-045,WYD-CLO-0045,Denim Jacket 045,clothing,placeholder,,Denim Jacket,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-046,WYD-CLO-0046,Linen Shirt 046,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-047,WYD-CLO-0047,Utility Cargo Trousers 047,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-048,WYD-CLO-0048,Straight Fit Jeans 048,clothing,placeholder,,Straight Fit Jeans,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-049,WYD-CLO-0049,Wrap Dress 049,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-050,WYD-CLO-0050,Knit Cardigan 050,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-051,WYD-CLO-0051,Polo Shirt 051,clothing,placeholder,,Polo Shirt,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-052,WYD-CLO-0052,Track Jacket 052,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-053,WYD-CLO-0053,Cotton Shorts 053,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-054,WYD-CLO-0054,Pleated Trousers 054,clothing,placeholder,,Pleated Trousers,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-055,WYD-CLO-0055,Cropped Jacket 055,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-056,WYD-CLO-0056,Ribbed Tank Top 056,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-057,WYD-CLO-0057,Longline Shirt 057,clothing,placeholder,,Longline Shirt,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-058,WYD-CLO-0058,Bomber Jacket 058,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-059,WYD-CLO-0059,Printed Kurta 059,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-060,WYD-CLO-0060,Relaxed Co-ord Set 060,clothing,placeholder,,Relaxed Co-ord Set,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-061,WYD-CLO-0061,Classic Crew T-Shirt 061,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-062,WYD-CLO-0062,Oversized Graphic Tee 062,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-063,WYD-CLO-0063,Premium Hoodie 063,clothing,placeholder,,Premium Hoodie,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-064,WYD-CLO-0064,Relaxed Sweatshirt 064,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-065,WYD-CLO-0065,Denim Jacket 065,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-066,WYD-CLO-0066,Linen Shirt 066,clothing,placeholder,,Linen Shirt,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-067,WYD-CLO-0067,Utility Cargo Trousers 067,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-068,WYD-CLO-0068,Straight Fit Jeans 068,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-069,WYD-CLO-0069,Wrap Dress 069,clothing,placeholder,,Wrap Dress,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-070,WYD-CLO-0070,Knit Cardigan 070,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-071,WYD-CLO-0071,Polo Shirt 071,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-072,WYD-CLO-0072,Track Jacket 072,clothing,placeholder,,Track Jacket,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-073,WYD-CLO-0073,Cotton Shorts 073,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-074,WYD-CLO-0074,Pleated Trousers 074,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-075,WYD-CLO-0075,Cropped Jacket 075,clothing,placeholder,,Cropped Jacket,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-076,WYD-CLO-0076,Ribbed Tank Top 076,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-077,WYD-CLO-0077,Longline Shirt 077,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-078,WYD-CLO-0078,Bomber Jacket 078,clothing,placeholder,,Bomber Jacket,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-079,WYD-CLO-0079,Printed Kurta 079,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-080,WYD-CLO-0080,Relaxed Co-ord Set 080,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-081,WYD-CLO-0081,Classic Crew T-Shirt 081,clothing,placeholder,,Classic Crew T-Shirt,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-082,WYD-CLO-0082,Oversized Graphic Tee 082,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-083,WYD-CLO-0083,Premium Hoodie 083,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-084,WYD-CLO-0084,Relaxed Sweatshirt 084,clothing,placeholder,,Relaxed Sweatshirt,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-085,WYD-CLO-0085,Denim Jacket 085,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-086,WYD-CLO-0086,Linen Shirt 086,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-087,WYD-CLO-0087,Utility Cargo Trousers 087,clothing,placeholder,,Utility Cargo Trousers,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-088,WYD-CLO-0088,Straight Fit Jeans 088,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-clo-089,WYD-CLO-0089,Wrap Dress 089,clothing,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-090,WYD-CLO-0090,Knit Cardigan 090,clothing,placeholder,,Knit Cardigan,from-[#d8c3a5] to-[#a98a63]
+wyd-clo-091,WYD-CLO-0091,Polo Shirt 091,clothing,local_asset,/images/products/clothing/jacket-front.svg,,
+wyd-clo-092,WYD-CLO-0092,Track Jacket 092,clothing,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-093,WYD-CLO-0093,Cotton Shorts 093,clothing,placeholder,,Cotton Shorts,from-[#e9dfd0] to-[#c8b397]
+wyd-clo-094,WYD-CLO-0094,Pleated Trousers 094,clothing,local_asset,/images/products/clothing/hoodie-front.svg,,
+wyd-clo-095,WYD-CLO-0095,Cropped Jacket 095,clothing,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-096,WYD-CLO-0096,Ribbed Tank Top 096,clothing,placeholder,,Ribbed Tank Top,from-[#cbb89e] to-[#8f7a5c]
+wyd-clo-097,WYD-CLO-0097,Longline Shirt 097,clothing,local_asset,/images/products/clothing/tshirt-front.svg,,
+wyd-clo-098,WYD-CLO-0098,Bomber Jacket 098,clothing,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-clo-099,WYD-CLO-0099,Printed Kurta 099,clothing,placeholder,,Printed Kurta,from-[#e0d4bd] to-[#b58b62]
+wyd-clo-100,WYD-CLO-0100,Relaxed Co-ord Set 100,clothing,local_asset,/images/products/clothing/shirt.svg,,
+wyd-acc-001,WYD-ACC-0001,Structured Tote Bag 001,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-002,WYD-ACC-0002,Everyday Crossbody Bag 002,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-003,WYD-ACC-0003,Leather Wallet 003,accessories,placeholder,,Leather Wallet,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-004,WYD-ACC-0004,Classic Belt 004,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-005,WYD-ACC-0005,Canvas Cap 005,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-006,WYD-ACC-0006,Silk Scarf 006,accessories,placeholder,,Silk Scarf,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-007,WYD-ACC-0007,UV400 Sunglasses 007,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-008,WYD-ACC-0008,Minimal Wristwatch 008,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-009,WYD-ACC-0009,Travel Pouch 009,accessories,placeholder,,Travel Pouch,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-010,WYD-ACC-0010,Laptop Sleeve 010,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-011,WYD-ACC-0011,Keychain 011,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-012,WYD-ACC-0012,Bucket Hat 012,accessories,placeholder,,Bucket Hat,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-013,WYD-ACC-0013,Card Holder 013,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-014,WYD-ACC-0014,Leather Sling Bag 014,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-015,WYD-ACC-0015,Duffel Bag 015,accessories,placeholder,,Duffel Bag,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-016,WYD-ACC-0016,Phone Sling 016,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-017,WYD-ACC-0017,Beanie 017,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-018,WYD-ACC-0018,Passport Cover 018,accessories,placeholder,,Passport Cover,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-019,WYD-ACC-0019,Hair Clip Set 019,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-020,WYD-ACC-0020,Canvas Backpack 020,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-021,WYD-ACC-0021,Structured Tote Bag 021,accessories,placeholder,,Structured Tote Bag,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-022,WYD-ACC-0022,Everyday Crossbody Bag 022,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-023,WYD-ACC-0023,Leather Wallet 023,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-024,WYD-ACC-0024,Classic Belt 024,accessories,placeholder,,Classic Belt,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-025,WYD-ACC-0025,Canvas Cap 025,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-026,WYD-ACC-0026,Silk Scarf 026,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-027,WYD-ACC-0027,UV400 Sunglasses 027,accessories,placeholder,,UV400 Sunglasses,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-028,WYD-ACC-0028,Minimal Wristwatch 028,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-029,WYD-ACC-0029,Travel Pouch 029,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-030,WYD-ACC-0030,Laptop Sleeve 030,accessories,placeholder,,Laptop Sleeve,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-031,WYD-ACC-0031,Keychain 031,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-032,WYD-ACC-0032,Bucket Hat 032,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-033,WYD-ACC-0033,Card Holder 033,accessories,placeholder,,Card Holder,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-034,WYD-ACC-0034,Leather Sling Bag 034,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-035,WYD-ACC-0035,Duffel Bag 035,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-036,WYD-ACC-0036,Phone Sling 036,accessories,placeholder,,Phone Sling,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-037,WYD-ACC-0037,Beanie 037,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-038,WYD-ACC-0038,Passport Cover 038,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-039,WYD-ACC-0039,Hair Clip Set 039,accessories,placeholder,,Hair Clip Set,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-040,WYD-ACC-0040,Canvas Backpack 040,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-041,WYD-ACC-0041,Structured Tote Bag 041,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-042,WYD-ACC-0042,Everyday Crossbody Bag 042,accessories,placeholder,,Everyday Crossbody Bag,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-043,WYD-ACC-0043,Leather Wallet 043,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-044,WYD-ACC-0044,Classic Belt 044,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-045,WYD-ACC-0045,Canvas Cap 045,accessories,placeholder,,Canvas Cap,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-046,WYD-ACC-0046,Silk Scarf 046,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-047,WYD-ACC-0047,UV400 Sunglasses 047,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-048,WYD-ACC-0048,Minimal Wristwatch 048,accessories,placeholder,,Minimal Wristwatch,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-049,WYD-ACC-0049,Travel Pouch 049,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-050,WYD-ACC-0050,Laptop Sleeve 050,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-051,WYD-ACC-0051,Keychain 051,accessories,placeholder,,Keychain,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-052,WYD-ACC-0052,Bucket Hat 052,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-053,WYD-ACC-0053,Card Holder 053,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-054,WYD-ACC-0054,Leather Sling Bag 054,accessories,placeholder,,Leather Sling Bag,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-055,WYD-ACC-0055,Duffel Bag 055,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-056,WYD-ACC-0056,Phone Sling 056,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-057,WYD-ACC-0057,Beanie 057,accessories,placeholder,,Beanie,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-058,WYD-ACC-0058,Passport Cover 058,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-059,WYD-ACC-0059,Hair Clip Set 059,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-060,WYD-ACC-0060,Canvas Backpack 060,accessories,placeholder,,Canvas Backpack,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-061,WYD-ACC-0061,Structured Tote Bag 061,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-062,WYD-ACC-0062,Everyday Crossbody Bag 062,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-063,WYD-ACC-0063,Leather Wallet 063,accessories,placeholder,,Leather Wallet,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-064,WYD-ACC-0064,Classic Belt 064,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-065,WYD-ACC-0065,Canvas Cap 065,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-066,WYD-ACC-0066,Silk Scarf 066,accessories,placeholder,,Silk Scarf,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-067,WYD-ACC-0067,UV400 Sunglasses 067,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-068,WYD-ACC-0068,Minimal Wristwatch 068,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-069,WYD-ACC-0069,Travel Pouch 069,accessories,placeholder,,Travel Pouch,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-070,WYD-ACC-0070,Laptop Sleeve 070,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-071,WYD-ACC-0071,Keychain 071,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-072,WYD-ACC-0072,Bucket Hat 072,accessories,placeholder,,Bucket Hat,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-073,WYD-ACC-0073,Card Holder 073,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-074,WYD-ACC-0074,Leather Sling Bag 074,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-075,WYD-ACC-0075,Duffel Bag 075,accessories,placeholder,,Duffel Bag,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-076,WYD-ACC-0076,Phone Sling 076,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-077,WYD-ACC-0077,Beanie 077,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-078,WYD-ACC-0078,Passport Cover 078,accessories,placeholder,,Passport Cover,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-079,WYD-ACC-0079,Hair Clip Set 079,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-080,WYD-ACC-0080,Canvas Backpack 080,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-081,WYD-ACC-0081,Structured Tote Bag 081,accessories,placeholder,,Structured Tote Bag,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-082,WYD-ACC-0082,Everyday Crossbody Bag 082,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-083,WYD-ACC-0083,Leather Wallet 083,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-084,WYD-ACC-0084,Classic Belt 084,accessories,placeholder,,Classic Belt,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-085,WYD-ACC-0085,Canvas Cap 085,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-086,WYD-ACC-0086,Silk Scarf 086,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-087,WYD-ACC-0087,UV400 Sunglasses 087,accessories,placeholder,,UV400 Sunglasses,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-088,WYD-ACC-0088,Minimal Wristwatch 088,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-acc-089,WYD-ACC-0089,Travel Pouch 089,accessories,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-090,WYD-ACC-0090,Laptop Sleeve 090,accessories,placeholder,,Laptop Sleeve,from-[#d8c3a5] to-[#a98a63]
+wyd-acc-091,WYD-ACC-0091,Keychain 091,accessories,local_asset,/images/products/accessories/cap.svg,,
+wyd-acc-092,WYD-ACC-0092,Bucket Hat 092,accessories,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-093,WYD-ACC-0093,Card Holder 093,accessories,placeholder,,Card Holder,from-[#e9dfd0] to-[#c8b397]
+wyd-acc-094,WYD-ACC-0094,Leather Sling Bag 094,accessories,local_asset,/images/products/accessories/belt.svg,,
+wyd-acc-095,WYD-ACC-0095,Duffel Bag 095,accessories,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-096,WYD-ACC-0096,Phone Sling 096,accessories,placeholder,,Phone Sling,from-[#cbb89e] to-[#8f7a5c]
+wyd-acc-097,WYD-ACC-0097,Beanie 097,accessories,local_asset,/images/products/accessories/handbag.svg,,
+wyd-acc-098,WYD-ACC-0098,Passport Cover 098,accessories,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-acc-099,WYD-ACC-0099,Hair Clip Set 099,accessories,placeholder,,Hair Clip Set,from-[#e0d4bd] to-[#b58b62]
+wyd-acc-100,WYD-ACC-0100,Canvas Backpack 100,accessories,local_asset,/images/products/accessories/wallet.svg,,
+wyd-jew-001,WYD-JEW-0001,Minimal Pendant Necklace 001,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-002,WYD-JEW-0002,Stacking Ring 002,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-003,WYD-JEW-0003,Sculpted Cuff Bracelet 003,jewellery,placeholder,,Sculpted Cuff Bracelet,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-004,WYD-JEW-0004,Hoop Earrings 004,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-005,WYD-JEW-0005,Stud Earrings 005,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-006,WYD-JEW-0006,Layered Chain Necklace 006,jewellery,placeholder,,Layered Chain Necklace,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-007,WYD-JEW-0007,Signet Ring 007,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-008,WYD-JEW-0008,Charm Bracelet 008,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-009,WYD-JEW-0009,Drop Earrings 009,jewellery,placeholder,,Drop Earrings,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-010,WYD-JEW-0010,Anklet 010,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-011,WYD-JEW-0011,Initial Pendant 011,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-012,WYD-JEW-0012,Statement Ring 012,jewellery,placeholder,,Statement Ring,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-013,WYD-JEW-0013,Pearl Necklace 013,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-014,WYD-JEW-0014,Chain Bracelet 014,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-015,WYD-JEW-0015,Ear Cuff 015,jewellery,placeholder,,Ear Cuff,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-016,WYD-JEW-0016,Geometric Pendant 016,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-017,WYD-JEW-0017,Gemstone Ring 017,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-018,WYD-JEW-0018,Bangle Set 018,jewellery,placeholder,,Bangle Set,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-019,WYD-JEW-0019,Bar Necklace 019,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-020,WYD-JEW-0020,Threader Earrings 020,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-021,WYD-JEW-0021,Minimal Pendant Necklace 021,jewellery,placeholder,,Minimal Pendant Necklace,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-022,WYD-JEW-0022,Stacking Ring 022,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-023,WYD-JEW-0023,Sculpted Cuff Bracelet 023,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-024,WYD-JEW-0024,Hoop Earrings 024,jewellery,placeholder,,Hoop Earrings,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-025,WYD-JEW-0025,Stud Earrings 025,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-026,WYD-JEW-0026,Layered Chain Necklace 026,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-027,WYD-JEW-0027,Signet Ring 027,jewellery,placeholder,,Signet Ring,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-028,WYD-JEW-0028,Charm Bracelet 028,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-029,WYD-JEW-0029,Drop Earrings 029,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-030,WYD-JEW-0030,Anklet 030,jewellery,placeholder,,Anklet,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-031,WYD-JEW-0031,Initial Pendant 031,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-032,WYD-JEW-0032,Statement Ring 032,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-033,WYD-JEW-0033,Pearl Necklace 033,jewellery,placeholder,,Pearl Necklace,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-034,WYD-JEW-0034,Chain Bracelet 034,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-035,WYD-JEW-0035,Ear Cuff 035,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-036,WYD-JEW-0036,Geometric Pendant 036,jewellery,placeholder,,Geometric Pendant,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-037,WYD-JEW-0037,Gemstone Ring 037,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-038,WYD-JEW-0038,Bangle Set 038,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-039,WYD-JEW-0039,Bar Necklace 039,jewellery,placeholder,,Bar Necklace,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-040,WYD-JEW-0040,Threader Earrings 040,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-041,WYD-JEW-0041,Minimal Pendant Necklace 041,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-042,WYD-JEW-0042,Stacking Ring 042,jewellery,placeholder,,Stacking Ring,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-043,WYD-JEW-0043,Sculpted Cuff Bracelet 043,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-044,WYD-JEW-0044,Hoop Earrings 044,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-045,WYD-JEW-0045,Stud Earrings 045,jewellery,placeholder,,Stud Earrings,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-046,WYD-JEW-0046,Layered Chain Necklace 046,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-047,WYD-JEW-0047,Signet Ring 047,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-048,WYD-JEW-0048,Charm Bracelet 048,jewellery,placeholder,,Charm Bracelet,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-049,WYD-JEW-0049,Drop Earrings 049,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-050,WYD-JEW-0050,Anklet 050,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-051,WYD-JEW-0051,Initial Pendant 051,jewellery,placeholder,,Initial Pendant,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-052,WYD-JEW-0052,Statement Ring 052,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-053,WYD-JEW-0053,Pearl Necklace 053,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-054,WYD-JEW-0054,Chain Bracelet 054,jewellery,placeholder,,Chain Bracelet,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-055,WYD-JEW-0055,Ear Cuff 055,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-056,WYD-JEW-0056,Geometric Pendant 056,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-057,WYD-JEW-0057,Gemstone Ring 057,jewellery,placeholder,,Gemstone Ring,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-058,WYD-JEW-0058,Bangle Set 058,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-059,WYD-JEW-0059,Bar Necklace 059,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-060,WYD-JEW-0060,Threader Earrings 060,jewellery,placeholder,,Threader Earrings,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-061,WYD-JEW-0061,Minimal Pendant Necklace 061,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-062,WYD-JEW-0062,Stacking Ring 062,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-063,WYD-JEW-0063,Sculpted Cuff Bracelet 063,jewellery,placeholder,,Sculpted Cuff Bracelet,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-064,WYD-JEW-0064,Hoop Earrings 064,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-065,WYD-JEW-0065,Stud Earrings 065,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-066,WYD-JEW-0066,Layered Chain Necklace 066,jewellery,placeholder,,Layered Chain Necklace,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-067,WYD-JEW-0067,Signet Ring 067,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-068,WYD-JEW-0068,Charm Bracelet 068,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-069,WYD-JEW-0069,Drop Earrings 069,jewellery,placeholder,,Drop Earrings,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-070,WYD-JEW-0070,Anklet 070,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-071,WYD-JEW-0071,Initial Pendant 071,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-072,WYD-JEW-0072,Statement Ring 072,jewellery,placeholder,,Statement Ring,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-073,WYD-JEW-0073,Pearl Necklace 073,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-074,WYD-JEW-0074,Chain Bracelet 074,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-075,WYD-JEW-0075,Ear Cuff 075,jewellery,placeholder,,Ear Cuff,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-076,WYD-JEW-0076,Geometric Pendant 076,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-077,WYD-JEW-0077,Gemstone Ring 077,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-078,WYD-JEW-0078,Bangle Set 078,jewellery,placeholder,,Bangle Set,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-079,WYD-JEW-0079,Bar Necklace 079,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-080,WYD-JEW-0080,Threader Earrings 080,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-081,WYD-JEW-0081,Minimal Pendant Necklace 081,jewellery,placeholder,,Minimal Pendant Necklace,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-082,WYD-JEW-0082,Stacking Ring 082,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-083,WYD-JEW-0083,Sculpted Cuff Bracelet 083,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-084,WYD-JEW-0084,Hoop Earrings 084,jewellery,placeholder,,Hoop Earrings,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-085,WYD-JEW-0085,Stud Earrings 085,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-086,WYD-JEW-0086,Layered Chain Necklace 086,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-087,WYD-JEW-0087,Signet Ring 087,jewellery,placeholder,,Signet Ring,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-088,WYD-JEW-0088,Charm Bracelet 088,jewellery,local_asset,/images/products/jewellery/earrings.svg,,
+wyd-jew-089,WYD-JEW-0089,Drop Earrings 089,jewellery,remote_demo,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-090,WYD-JEW-0090,Anklet 090,jewellery,placeholder,,Anklet,from-[#d8c3a5] to-[#a98a63]
+wyd-jew-091,WYD-JEW-0091,Initial Pendant 091,jewellery,local_asset,/images/products/jewellery/bracelet.svg,,
+wyd-jew-092,WYD-JEW-0092,Statement Ring 092,jewellery,remote_demo,https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-093,WYD-JEW-0093,Pearl Necklace 093,jewellery,placeholder,,Pearl Necklace,from-[#e9dfd0] to-[#c8b397]
+wyd-jew-094,WYD-JEW-0094,Chain Bracelet 094,jewellery,local_asset,/images/products/jewellery/necklace.svg,,
+wyd-jew-095,WYD-JEW-0095,Ear Cuff 095,jewellery,remote_demo,https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-096,WYD-JEW-0096,Geometric Pendant 096,jewellery,placeholder,,Geometric Pendant,from-[#cbb89e] to-[#8f7a5c]
+wyd-jew-097,WYD-JEW-0097,Gemstone Ring 097,jewellery,local_asset,/images/products/jewellery/ring.svg,,
+wyd-jew-098,WYD-JEW-0098,Bangle Set 098,jewellery,remote_demo,https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80,,
+wyd-jew-099,WYD-JEW-0099,Bar Necklace 099,jewellery,placeholder,,Bar Necklace,from-[#e0d4bd] to-[#b58b62]
+wyd-jew-100,WYD-JEW-0100,Threader Earrings 100,jewellery,local_asset,/images/products/jewellery/earrings.svg,,

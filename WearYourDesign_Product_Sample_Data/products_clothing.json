@@ -1,0 +1,3635 @@
+[
+  {
+    "id": "wyd-clo-001",
+    "slug": "classic-crew-t-shirt-001",
+    "name": "Classic Crew T-Shirt 001",
+    "category": "clothing",
+    "price": 1290,
+    "compareAtPrice": 1290,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #1.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 38,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-08-28",
+    "sku": "WYD-CLO-0001",
+    "stockQuantity": 120,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-002",
+    "slug": "oversized-graphic-tee-002",
+    "name": "Oversized Graphic Tee 002",
+    "category": "clothing",
+    "price": 1607,
+    "compareAtPrice": 1807,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #2.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 103,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-09-29",
+    "sku": "WYD-CLO-0002",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-003",
+    "slug": "premium-hoodie-003",
+    "name": "Premium Hoodie 003",
+    "category": "clothing",
+    "price": 1924,
+    "compareAtPrice": 2124,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #3.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 3.8,
+    "reviewCount": 265,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Premium Hoodie",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-03-22",
+    "sku": "WYD-CLO-0003",
+    "stockQuantity": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-004",
+    "slug": "relaxed-sweatshirt-004",
+    "name": "Relaxed Sweatshirt 004",
+    "category": "clothing",
+    "price": 2241,
+    "compareAtPrice": 2741,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #4.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 41,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2025-07-01",
+    "sku": "WYD-CLO-0004",
+    "stockQuantity": 55,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-005",
+    "slug": "denim-jacket-005",
+    "name": "Denim Jacket 005",
+    "category": "clothing",
+    "price": 2558,
+    "compareAtPrice": 2758,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #5.",
+    "material": "Full-grain leather",
+    "badge": null,
+    "rating": 4.2,
+    "reviewCount": 272,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-17",
+    "sku": "WYD-CLO-0005",
+    "stockQuantity": 18,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-006",
+    "slug": "linen-shirt-006",
+    "name": "Linen Shirt 006",
+    "category": "clothing",
+    "price": 2875,
+    "compareAtPrice": 3075,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #6.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.8,
+    "reviewCount": 123,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Linen Shirt",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-01-01",
+    "sku": "WYD-CLO-0006",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-007",
+    "slug": "utility-cargo-trousers-007",
+    "name": "Utility Cargo Trousers 007",
+    "category": "clothing",
+    "price": 3192,
+    "compareAtPrice": 3192,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #7.",
+    "material": "Sterling silver",
+    "badge": "limited",
+    "rating": 4.6,
+    "reviewCount": 88,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2025-03-14",
+    "sku": "WYD-CLO-0007",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-008",
+    "slug": "straight-fit-jeans-008",
+    "name": "Straight Fit Jeans 008",
+    "category": "clothing",
+    "price": 3509,
+    "compareAtPrice": 3709,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #8.",
+    "material": "Recycled brass",
+    "badge": "limited",
+    "rating": 4.7,
+    "reviewCount": 80,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-09-06",
+    "sku": "WYD-CLO-0008",
+    "stockQuantity": 84,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-009",
+    "slug": "wrap-dress-009",
+    "name": "Wrap Dress 009",
+    "category": "clothing",
+    "price": 3826,
+    "compareAtPrice": 4176,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #9.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 258,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Wrap Dress",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-03-26",
+    "sku": "WYD-CLO-0009",
+    "stockQuantity": 107,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-010",
+    "slug": "knit-cardigan-010",
+    "name": "Knit Cardigan 010",
+    "category": "clothing",
+    "price": 4143,
+    "compareAtPrice": 4493,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #10.",
+    "material": "Silk blend",
+    "badge": "limited",
+    "rating": 4.1,
+    "reviewCount": 148,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2025-07-01",
+    "sku": "WYD-CLO-0010",
+    "stockQuantity": 91,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-011",
+    "slug": "polo-shirt-011",
+    "name": "Polo Shirt 011",
+    "category": "clothing",
+    "price": 4460,
+    "compareAtPrice": 4810,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #11.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 250,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-09-09",
+    "sku": "WYD-CLO-0011",
+    "stockQuantity": 103,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-012",
+    "slug": "track-jacket-012",
+    "name": "Track Jacket 012",
+    "category": "clothing",
+    "price": 4777,
+    "compareAtPrice": 4977,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #12.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 4.3,
+    "reviewCount": 52,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Track Jacket",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-02-20",
+    "sku": "WYD-CLO-0012",
+    "stockQuantity": 9,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-013",
+    "slug": "cotton-shorts-013",
+    "name": "Cotton Shorts 013",
+    "category": "clothing",
+    "price": 5094,
+    "compareAtPrice": 5594,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #13.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 3.8,
+    "reviewCount": 279,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2026-10-09",
+    "sku": "WYD-CLO-0013",
+    "stockQuantity": 8,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-014",
+    "slug": "pleated-trousers-014",
+    "name": "Pleated Trousers 014",
+    "category": "clothing",
+    "price": 5411,
+    "compareAtPrice": 5911,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #14.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 74,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-06-09",
+    "sku": "WYD-CLO-0014",
+    "stockQuantity": 92,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-015",
+    "slug": "cropped-jacket-015",
+    "name": "Cropped Jacket 015",
+    "category": "clothing",
+    "price": 5728,
+    "compareAtPrice": 5728,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #15.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 3.8,
+    "reviewCount": 118,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Cropped Jacket",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-02-25",
+    "sku": "WYD-CLO-0015",
+    "stockQuantity": 94,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-016",
+    "slug": "ribbed-tank-top-016",
+    "name": "Ribbed Tank Top 016",
+    "category": "clothing",
+    "price": 6045,
+    "compareAtPrice": 6545,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #16.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 192,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2025-10-05",
+    "sku": "WYD-CLO-0016",
+    "stockQuantity": 117,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-017",
+    "slug": "longline-shirt-017",
+    "name": "Longline Shirt 017",
+    "category": "clothing",
+    "price": 6362,
+    "compareAtPrice": 6362,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #17.",
+    "material": "Sterling silver",
+    "badge": null,
+    "rating": 4.5,
+    "reviewCount": 97,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-01-06",
+    "sku": "WYD-CLO-0017",
+    "stockQuantity": 108,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-018",
+    "slug": "bomber-jacket-018",
+    "name": "Bomber Jacket 018",
+    "category": "clothing",
+    "price": 1479,
+    "compareAtPrice": 1679,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #18.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 60,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bomber Jacket",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-06-12",
+    "sku": "WYD-CLO-0018",
+    "stockQuantity": 24,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-019",
+    "slug": "printed-kurta-019",
+    "name": "Printed Kurta 019",
+    "category": "clothing",
+    "price": 1796,
+    "compareAtPrice": 1796,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #19.",
+    "material": "Stainless steel",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 54,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2025-03-07",
+    "sku": "WYD-CLO-0019",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-020",
+    "slug": "relaxed-co-ord-set-020",
+    "name": "Relaxed Co-ord Set 020",
+    "category": "clothing",
+    "price": 2113,
+    "compareAtPrice": 2113,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #20.",
+    "material": "Silk blend",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 68,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-08",
+    "sku": "WYD-CLO-0020",
+    "stockQuantity": 116,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-021",
+    "slug": "classic-crew-t-shirt-021",
+    "name": "Classic Crew T-Shirt 021",
+    "category": "clothing",
+    "price": 2430,
+    "compareAtPrice": 2630,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #21.",
+    "material": "Organic cotton",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 104,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Classic Crew T-Shirt",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-01-20",
+    "sku": "WYD-CLO-0021",
+    "stockQuantity": 55,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-022",
+    "slug": "oversized-graphic-tee-022",
+    "name": "Oversized Graphic Tee 022",
+    "category": "clothing",
+    "price": 2747,
+    "compareAtPrice": 3097,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #22.",
+    "material": "Combed cotton",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 110,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2026-01-30",
+    "sku": "WYD-CLO-0022",
+    "stockQuantity": 65,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-023",
+    "slug": "premium-hoodie-023",
+    "name": "Premium Hoodie 023",
+    "category": "clothing",
+    "price": 3064,
+    "compareAtPrice": 3564,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #23.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 147,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-03-16",
+    "sku": "WYD-CLO-0023",
+    "stockQuantity": 113,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-024",
+    "slug": "relaxed-sweatshirt-024",
+    "name": "Relaxed Sweatshirt 024",
+    "category": "clothing",
+    "price": 3381,
+    "compareAtPrice": 3381,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #24.",
+    "material": "Cotton-linen blend",
+    "badge": "limited",
+    "rating": 4.9,
+    "reviewCount": 123,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Relaxed Sweatshirt",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-05-17",
+    "sku": "WYD-CLO-0024",
+    "stockQuantity": 10,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-025",
+    "slug": "denim-jacket-025",
+    "name": "Denim Jacket 025",
+    "category": "clothing",
+    "price": 3698,
+    "compareAtPrice": 3698,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #25.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 3.9,
+    "reviewCount": 36,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-02-12",
+    "sku": "WYD-CLO-0025",
+    "stockQuantity": 92,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-026",
+    "slug": "linen-shirt-026",
+    "name": "Linen Shirt 026",
+    "category": "clothing",
+    "price": 4015,
+    "compareAtPrice": 4515,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #26.",
+    "material": "Vegan leather",
+    "badge": "customizable",
+    "rating": 4.2,
+    "reviewCount": 204,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-13",
+    "sku": "WYD-CLO-0026",
+    "stockQuantity": 51,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-027",
+    "slug": "utility-cargo-trousers-027",
+    "name": "Utility Cargo Trousers 027",
+    "category": "clothing",
+    "price": 4332,
+    "compareAtPrice": 4332,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #27.",
+    "material": "Sterling silver",
+    "badge": "customizable",
+    "rating": 4.4,
+    "reviewCount": 72,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Utility Cargo Trousers",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-09-05",
+    "sku": "WYD-CLO-0027",
+    "stockQuantity": 31,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-028",
+    "slug": "straight-fit-jeans-028",
+    "name": "Straight Fit Jeans 028",
+    "category": "clothing",
+    "price": 4649,
+    "compareAtPrice": 4649,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #28.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.6,
+    "reviewCount": 88,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2025-07-10",
+    "sku": "WYD-CLO-0028",
+    "stockQuantity": 112,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-029",
+    "slug": "wrap-dress-029",
+    "name": "Wrap Dress 029",
+    "category": "clothing",
+    "price": 4966,
+    "compareAtPrice": 4966,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #29.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 4.7,
+    "reviewCount": 85,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-10-31",
+    "sku": "WYD-CLO-0029",
+    "stockQuantity": 2,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-030",
+    "slug": "knit-cardigan-030",
+    "name": "Knit Cardigan 030",
+    "category": "clothing",
+    "price": 5283,
+    "compareAtPrice": 5633,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #30.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 28,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Knit Cardigan",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-07-12",
+    "sku": "WYD-CLO-0030",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-031",
+    "slug": "polo-shirt-031",
+    "name": "Polo Shirt 031",
+    "category": "clothing",
+    "price": 5600,
+    "compareAtPrice": 6100,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #31.",
+    "material": "Organic cotton",
+    "badge": null,
+    "rating": 4.3,
+    "reviewCount": 82,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2026-04-16",
+    "sku": "WYD-CLO-0031",
+    "stockQuantity": 109,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-032",
+    "slug": "track-jacket-032",
+    "name": "Track Jacket 032",
+    "category": "clothing",
+    "price": 5917,
+    "compareAtPrice": 6267,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #32.",
+    "material": "Combed cotton",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 268,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-02-27",
+    "sku": "WYD-CLO-0032",
+    "stockQuantity": 85,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-033",
+    "slug": "cotton-shorts-033",
+    "name": "Cotton Shorts 033",
+    "category": "clothing",
+    "price": 6234,
+    "compareAtPrice": 6434,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #33.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 90,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Cotton Shorts",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-12-10",
+    "sku": "WYD-CLO-0033",
+    "stockQuantity": 41,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-034",
+    "slug": "pleated-trousers-034",
+    "name": "Pleated Trousers 034",
+    "category": "clothing",
+    "price": 1351,
+    "compareAtPrice": 1351,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #34.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.2,
+    "reviewCount": 219,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2025-12-15",
+    "sku": "WYD-CLO-0034",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-035",
+    "slug": "cropped-jacket-035",
+    "name": "Cropped Jacket 035",
+    "category": "clothing",
+    "price": 1668,
+    "compareAtPrice": 2168,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #35.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 135,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-20",
+    "sku": "WYD-CLO-0035",
+    "stockQuantity": 33,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-036",
+    "slug": "ribbed-tank-top-036",
+    "name": "Ribbed Tank Top 036",
+    "category": "clothing",
+    "price": 1985,
+    "compareAtPrice": 2335,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #36.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 4.7,
+    "reviewCount": 56,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Ribbed Tank Top",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-10-01",
+    "sku": "WYD-CLO-0036",
+    "stockQuantity": 103,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-037",
+    "slug": "longline-shirt-037",
+    "name": "Longline Shirt 037",
+    "category": "clothing",
+    "price": 2302,
+    "compareAtPrice": 2802,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #37.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 67,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-11-30",
+    "sku": "WYD-CLO-0037",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-038",
+    "slug": "bomber-jacket-038",
+    "name": "Bomber Jacket 038",
+    "category": "clothing",
+    "price": 2619,
+    "compareAtPrice": 2619,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #38.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 104,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-04-19",
+    "sku": "WYD-CLO-0038",
+    "stockQuantity": 117,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-039",
+    "slug": "printed-kurta-039",
+    "name": "Printed Kurta 039",
+    "category": "clothing",
+    "price": 2936,
+    "compareAtPrice": 3436,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #39.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 258,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Printed Kurta",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-01-21",
+    "sku": "WYD-CLO-0039",
+    "stockQuantity": 46,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-040",
+    "slug": "relaxed-co-ord-set-040",
+    "name": "Relaxed Co-ord Set 040",
+    "category": "clothing",
+    "price": 3253,
+    "compareAtPrice": 3603,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #40.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 4.5,
+    "reviewCount": 211,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2026-05-18",
+    "sku": "WYD-CLO-0040",
+    "stockQuantity": 104,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-041",
+    "slug": "classic-crew-t-shirt-041",
+    "name": "Classic Crew T-Shirt 041",
+    "category": "clothing",
+    "price": 3570,
+    "compareAtPrice": 3920,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #41.",
+    "material": "Organic cotton",
+    "badge": null,
+    "rating": 3.8,
+    "reviewCount": 29,
+    "customizable": false,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-27",
+    "sku": "WYD-CLO-0041",
+    "stockQuantity": 60,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-042",
+    "slug": "oversized-graphic-tee-042",
+    "name": "Oversized Graphic Tee 042",
+    "category": "clothing",
+    "price": 3887,
+    "compareAtPrice": 3887,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #42.",
+    "material": "Combed cotton",
+    "badge": "limited",
+    "rating": 4.6,
+    "reviewCount": 12,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Oversized Graphic Tee",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-02-08",
+    "sku": "WYD-CLO-0042",
+    "stockQuantity": 100,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-043",
+    "slug": "premium-hoodie-043",
+    "name": "Premium Hoodie 043",
+    "category": "clothing",
+    "price": 4204,
+    "compareAtPrice": 4204,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #43.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 149,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2026-07-31",
+    "sku": "WYD-CLO-0043",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-044",
+    "slug": "relaxed-sweatshirt-044",
+    "name": "Relaxed Sweatshirt 044",
+    "category": "clothing",
+    "price": 4521,
+    "compareAtPrice": 4721,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #44.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.8,
+    "reviewCount": 16,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-05",
+    "sku": "WYD-CLO-0044",
+    "stockQuantity": 90,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-045",
+    "slug": "denim-jacket-045",
+    "name": "Denim Jacket 045",
+    "category": "clothing",
+    "price": 4838,
+    "compareAtPrice": 5038,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #45.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 138,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Denim Jacket",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-07-31",
+    "sku": "WYD-CLO-0045",
+    "stockQuantity": 11,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-046",
+    "slug": "linen-shirt-046",
+    "name": "Linen Shirt 046",
+    "category": "clothing",
+    "price": 5155,
+    "compareAtPrice": 5505,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #46.",
+    "material": "Vegan leather",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 174,
+    "customizable": false,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2025-12-11",
+    "sku": "WYD-CLO-0046",
+    "stockQuantity": 11,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-047",
+    "slug": "utility-cargo-trousers-047",
+    "name": "Utility Cargo Trousers 047",
+    "category": "clothing",
+    "price": 5472,
+    "compareAtPrice": 5972,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #47.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 9,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-22",
+    "sku": "WYD-CLO-0047",
+    "stockQuantity": 93,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-048",
+    "slug": "straight-fit-jeans-048",
+    "name": "Straight Fit Jeans 048",
+    "category": "clothing",
+    "price": 5789,
+    "compareAtPrice": 6289,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #48.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 206,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Straight Fit Jeans",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-01-05",
+    "sku": "WYD-CLO-0048",
+    "stockQuantity": 22,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-049",
+    "slug": "wrap-dress-049",
+    "name": "Wrap Dress 049",
+    "category": "clothing",
+    "price": 6106,
+    "compareAtPrice": 6306,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #49.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 65,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-11-19",
+    "sku": "WYD-CLO-0049",
+    "stockQuantity": 21,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-050",
+    "slug": "knit-cardigan-050",
+    "name": "Knit Cardigan 050",
+    "category": "clothing",
+    "price": 6423,
+    "compareAtPrice": 6773,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #50.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 6,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-27",
+    "sku": "WYD-CLO-0050",
+    "stockQuantity": 88,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-051",
+    "slug": "polo-shirt-051",
+    "name": "Polo Shirt 051",
+    "category": "clothing",
+    "price": 1540,
+    "compareAtPrice": 2040,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #51.",
+    "material": "Organic cotton",
+    "badge": null,
+    "rating": 4.6,
+    "reviewCount": 31,
+    "customizable": false,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Polo Shirt",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-09-20",
+    "sku": "WYD-CLO-0051",
+    "stockQuantity": 31,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-052",
+    "slug": "track-jacket-052",
+    "name": "Track Jacket 052",
+    "category": "clothing",
+    "price": 1857,
+    "compareAtPrice": 2057,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #52.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 264,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2026-03-22",
+    "sku": "WYD-CLO-0052",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-053",
+    "slug": "cotton-shorts-053",
+    "name": "Cotton Shorts 053",
+    "category": "clothing",
+    "price": 2174,
+    "compareAtPrice": 2524,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #53.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 175,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-13",
+    "sku": "WYD-CLO-0053",
+    "stockQuantity": 86,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-054",
+    "slug": "pleated-trousers-054",
+    "name": "Pleated Trousers 054",
+    "category": "clothing",
+    "price": 2491,
+    "compareAtPrice": 2841,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #54.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 12,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Pleated Trousers",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-11-07",
+    "sku": "WYD-CLO-0054",
+    "stockQuantity": 104,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-055",
+    "slug": "cropped-jacket-055",
+    "name": "Cropped Jacket 055",
+    "category": "clothing",
+    "price": 2808,
+    "compareAtPrice": 2808,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #55.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 4.4,
+    "reviewCount": 262,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2025-03-27",
+    "sku": "WYD-CLO-0055",
+    "stockQuantity": 107,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-056",
+    "slug": "ribbed-tank-top-056",
+    "name": "Ribbed Tank Top 056",
+    "category": "clothing",
+    "price": 3125,
+    "compareAtPrice": 3325,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #56.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 280,
+    "customizable": false,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-16",
+    "sku": "WYD-CLO-0056",
+    "stockQuantity": 108,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-057",
+    "slug": "longline-shirt-057",
+    "name": "Longline Shirt 057",
+    "category": "clothing",
+    "price": 3442,
+    "compareAtPrice": 3792,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #57.",
+    "material": "Sterling silver",
+    "badge": null,
+    "rating": 4.6,
+    "reviewCount": 51,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Longline Shirt",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-07-02",
+    "sku": "WYD-CLO-0057",
+    "stockQuantity": 102,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-058",
+    "slug": "bomber-jacket-058",
+    "name": "Bomber Jacket 058",
+    "category": "clothing",
+    "price": 3759,
+    "compareAtPrice": 4109,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #58.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 52,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2026-07-14",
+    "sku": "WYD-CLO-0058",
+    "stockQuantity": 98,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-059",
+    "slug": "printed-kurta-059",
+    "name": "Printed Kurta 059",
+    "category": "clothing",
+    "price": 4076,
+    "compareAtPrice": 4276,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #59.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 176,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-29",
+    "sku": "WYD-CLO-0059",
+    "stockQuantity": 96,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-060",
+    "slug": "relaxed-co-ord-set-060",
+    "name": "Relaxed Co-ord Set 060",
+    "category": "clothing",
+    "price": 4393,
+    "compareAtPrice": 4593,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #60.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 176,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Relaxed Co-ord Set",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-07-24",
+    "sku": "WYD-CLO-0060",
+    "stockQuantity": 106,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-061",
+    "slug": "classic-crew-t-shirt-061",
+    "name": "Classic Crew T-Shirt 061",
+    "category": "clothing",
+    "price": 4710,
+    "compareAtPrice": 4710,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #61.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 94,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-02-03",
+    "sku": "WYD-CLO-0061",
+    "stockQuantity": 0,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-062",
+    "slug": "oversized-graphic-tee-062",
+    "name": "Oversized Graphic Tee 062",
+    "category": "clothing",
+    "price": 5027,
+    "compareAtPrice": 5227,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #62.",
+    "material": "Combed cotton",
+    "badge": "new",
+    "rating": 4.4,
+    "reviewCount": 146,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-02-19",
+    "sku": "WYD-CLO-0062",
+    "stockQuantity": 118,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-063",
+    "slug": "premium-hoodie-063",
+    "name": "Premium Hoodie 063",
+    "category": "clothing",
+    "price": 5344,
+    "compareAtPrice": 5844,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #63.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 4.3,
+    "reviewCount": 146,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Premium Hoodie",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-04-29",
+    "sku": "WYD-CLO-0063",
+    "stockQuantity": 113,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-064",
+    "slug": "relaxed-sweatshirt-064",
+    "name": "Relaxed Sweatshirt 064",
+    "category": "clothing",
+    "price": 5661,
+    "compareAtPrice": 5861,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #64.",
+    "material": "Cotton-linen blend",
+    "badge": "limited",
+    "rating": 4.6,
+    "reviewCount": 121,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2026-04-15",
+    "sku": "WYD-CLO-0064",
+    "stockQuantity": 100,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-065",
+    "slug": "denim-jacket-065",
+    "name": "Denim Jacket 065",
+    "category": "clothing",
+    "price": 5978,
+    "compareAtPrice": 5978,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #65.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 4.4,
+    "reviewCount": 246,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-10-27",
+    "sku": "WYD-CLO-0065",
+    "stockQuantity": 102,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-066",
+    "slug": "linen-shirt-066",
+    "name": "Linen Shirt 066",
+    "category": "clothing",
+    "price": 6295,
+    "compareAtPrice": 6295,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #66.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 4.9,
+    "reviewCount": 82,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Linen Shirt",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-05-09",
+    "sku": "WYD-CLO-0066",
+    "stockQuantity": 17,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-067",
+    "slug": "utility-cargo-trousers-067",
+    "name": "Utility Cargo Trousers 067",
+    "category": "clothing",
+    "price": 1412,
+    "compareAtPrice": 1412,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #67.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 65,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2025-06-07",
+    "sku": "WYD-CLO-0067",
+    "stockQuantity": 62,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-068",
+    "slug": "straight-fit-jeans-068",
+    "name": "Straight Fit Jeans 068",
+    "category": "clothing",
+    "price": 1729,
+    "compareAtPrice": 1729,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #68.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.2,
+    "reviewCount": 84,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-10-26",
+    "sku": "WYD-CLO-0068",
+    "stockQuantity": 75,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-069",
+    "slug": "wrap-dress-069",
+    "name": "Wrap Dress 069",
+    "category": "clothing",
+    "price": 2046,
+    "compareAtPrice": 2046,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #69.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 29,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Wrap Dress",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-11-04",
+    "sku": "WYD-CLO-0069",
+    "stockQuantity": 66,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-070",
+    "slug": "knit-cardigan-070",
+    "name": "Knit Cardigan 070",
+    "category": "clothing",
+    "price": 2363,
+    "compareAtPrice": 2363,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #70.",
+    "material": "Silk blend",
+    "badge": "limited",
+    "rating": 4.9,
+    "reviewCount": 49,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2026-09-24",
+    "sku": "WYD-CLO-0070",
+    "stockQuantity": 5,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-071",
+    "slug": "polo-shirt-071",
+    "name": "Polo Shirt 071",
+    "category": "clothing",
+    "price": 2680,
+    "compareAtPrice": 3030,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #71.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 200,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-24",
+    "sku": "WYD-CLO-0071",
+    "stockQuantity": 67,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-072",
+    "slug": "track-jacket-072",
+    "name": "Track Jacket 072",
+    "category": "clothing",
+    "price": 2997,
+    "compareAtPrice": 3347,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #72.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 55,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Track Jacket",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-10-10",
+    "sku": "WYD-CLO-0072",
+    "stockQuantity": 36,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-073",
+    "slug": "cotton-shorts-073",
+    "name": "Cotton Shorts 073",
+    "category": "clothing",
+    "price": 3314,
+    "compareAtPrice": 3514,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #73.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.7,
+    "reviewCount": 268,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2026-10-23",
+    "sku": "WYD-CLO-0073",
+    "stockQuantity": 8,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-074",
+    "slug": "pleated-trousers-074",
+    "name": "Pleated Trousers 074",
+    "category": "clothing",
+    "price": 3631,
+    "compareAtPrice": 3831,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #74.",
+    "material": "Cotton-linen blend",
+    "badge": "limited",
+    "rating": 4.1,
+    "reviewCount": 151,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-07-09",
+    "sku": "WYD-CLO-0074",
+    "stockQuantity": 29,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-075",
+    "slug": "cropped-jacket-075",
+    "name": "Cropped Jacket 075",
+    "category": "clothing",
+    "price": 3948,
+    "compareAtPrice": 3948,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #75.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 40,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Cropped Jacket",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-11-05",
+    "sku": "WYD-CLO-0075",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-076",
+    "slug": "ribbed-tank-top-076",
+    "name": "Ribbed Tank Top 076",
+    "category": "clothing",
+    "price": 4265,
+    "compareAtPrice": 4465,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #76.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 3.9,
+    "reviewCount": 187,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2025-06-05",
+    "sku": "WYD-CLO-0076",
+    "stockQuantity": 8,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-077",
+    "slug": "longline-shirt-077",
+    "name": "Longline Shirt 077",
+    "category": "clothing",
+    "price": 4582,
+    "compareAtPrice": 4782,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #77.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 5.0,
+    "reviewCount": 79,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-03-23",
+    "sku": "WYD-CLO-0077",
+    "stockQuantity": 39,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-078",
+    "slug": "bomber-jacket-078",
+    "name": "Bomber Jacket 078",
+    "category": "clothing",
+    "price": 4899,
+    "compareAtPrice": 5249,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #78.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 3.7,
+    "reviewCount": 164,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bomber Jacket",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-03-17",
+    "sku": "WYD-CLO-0078",
+    "stockQuantity": 87,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-079",
+    "slug": "printed-kurta-079",
+    "name": "Printed Kurta 079",
+    "category": "clothing",
+    "price": 5216,
+    "compareAtPrice": 5416,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #79.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 4.7,
+    "reviewCount": 16,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2026-08-27",
+    "sku": "WYD-CLO-0079",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-080",
+    "slug": "relaxed-co-ord-set-080",
+    "name": "Relaxed Co-ord Set 080",
+    "category": "clothing",
+    "price": 5533,
+    "compareAtPrice": 5733,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #80.",
+    "material": "Silk blend",
+    "badge": null,
+    "rating": 4.5,
+    "reviewCount": 94,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-05-17",
+    "sku": "WYD-CLO-0080",
+    "stockQuantity": 21,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-081",
+    "slug": "classic-crew-t-shirt-081",
+    "name": "Classic Crew T-Shirt 081",
+    "category": "clothing",
+    "price": 5850,
+    "compareAtPrice": 6350,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #81.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 142,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Classic Crew T-Shirt",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-05-21",
+    "sku": "WYD-CLO-0081",
+    "stockQuantity": 70,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-082",
+    "slug": "oversized-graphic-tee-082",
+    "name": "Oversized Graphic Tee 082",
+    "category": "clothing",
+    "price": 6167,
+    "compareAtPrice": 6517,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #82.",
+    "material": "Combed cotton",
+    "badge": "limited",
+    "rating": 4.9,
+    "reviewCount": 79,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2025-03-24",
+    "sku": "WYD-CLO-0082",
+    "stockQuantity": 8,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-083",
+    "slug": "premium-hoodie-083",
+    "name": "Premium Hoodie 083",
+    "category": "clothing",
+    "price": 6484,
+    "compareAtPrice": 6684,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #83.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.7,
+    "reviewCount": 60,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-01-07",
+    "sku": "WYD-CLO-0083",
+    "stockQuantity": 23,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-084",
+    "slug": "relaxed-sweatshirt-084",
+    "name": "Relaxed Sweatshirt 084",
+    "category": "clothing",
+    "price": 1601,
+    "compareAtPrice": 1801,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #84.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 127,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Relaxed Sweatshirt",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-06-21",
+    "sku": "WYD-CLO-0084",
+    "stockQuantity": 29,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-085",
+    "slug": "denim-jacket-085",
+    "name": "Denim Jacket 085",
+    "category": "clothing",
+    "price": 1918,
+    "compareAtPrice": 2268,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #85.",
+    "material": "Full-grain leather",
+    "badge": null,
+    "rating": 4.6,
+    "reviewCount": 206,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2025-09-22",
+    "sku": "WYD-CLO-0085",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-086",
+    "slug": "linen-shirt-086",
+    "name": "Linen Shirt 086",
+    "category": "clothing",
+    "price": 2235,
+    "compareAtPrice": 2235,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #86.",
+    "material": "Vegan leather",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 254,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-05",
+    "sku": "WYD-CLO-0086",
+    "stockQuantity": 72,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-087",
+    "slug": "utility-cargo-trousers-087",
+    "name": "Utility Cargo Trousers 087",
+    "category": "clothing",
+    "price": 2552,
+    "compareAtPrice": 2752,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #87.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 158,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Utility Cargo Trousers",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-06-26",
+    "sku": "WYD-CLO-0087",
+    "stockQuantity": 75,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-088",
+    "slug": "straight-fit-jeans-088",
+    "name": "Straight Fit Jeans 088",
+    "category": "clothing",
+    "price": 2869,
+    "compareAtPrice": 3369,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #88.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 212,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2025-08-15",
+    "sku": "WYD-CLO-0088",
+    "stockQuantity": 5,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-089",
+    "slug": "wrap-dress-089",
+    "name": "Wrap Dress 089",
+    "category": "clothing",
+    "price": 3186,
+    "compareAtPrice": 3536,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #89.",
+    "material": "Stainless steel",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 102,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-07-24",
+    "sku": "WYD-CLO-0089",
+    "stockQuantity": 109,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-090",
+    "slug": "knit-cardigan-090",
+    "name": "Knit Cardigan 090",
+    "category": "clothing",
+    "price": 3503,
+    "compareAtPrice": 3503,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #90.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.4,
+    "reviewCount": 125,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Knit Cardigan",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-03-20",
+    "sku": "WYD-CLO-0090",
+    "stockQuantity": 95,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-091",
+    "slug": "polo-shirt-091",
+    "name": "Polo Shirt 091",
+    "category": "clothing",
+    "price": 3820,
+    "compareAtPrice": 4320,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #91.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 64,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/jacket-front.svg"
+    },
+    "createdAt": "2026-02-05",
+    "sku": "WYD-CLO-0091",
+    "stockQuantity": 7,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-clo-092",
+    "slug": "track-jacket-092",
+    "name": "Track Jacket 092",
+    "category": "clothing",
+    "price": 4137,
+    "compareAtPrice": 4487,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #92.",
+    "material": "Combed cotton",
+    "badge": "new",
+    "rating": 4.8,
+    "reviewCount": 13,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-05-30",
+    "sku": "WYD-CLO-0092",
+    "stockQuantity": 18,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-093",
+    "slug": "cotton-shorts-093",
+    "name": "Cotton Shorts 093",
+    "category": "clothing",
+    "price": 4454,
+    "compareAtPrice": 4454,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #93.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 44,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Cotton Shorts",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-01-21",
+    "sku": "WYD-CLO-0093",
+    "stockQuantity": 36,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-094",
+    "slug": "pleated-trousers-094",
+    "name": "Pleated Trousers 094",
+    "category": "clothing",
+    "price": 4771,
+    "compareAtPrice": 5121,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #94.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 159,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/hoodie-front.svg"
+    },
+    "createdAt": "2026-07-05",
+    "sku": "WYD-CLO-0094",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-095",
+    "slug": "cropped-jacket-095",
+    "name": "Cropped Jacket 095",
+    "category": "clothing",
+    "price": 5088,
+    "compareAtPrice": 5288,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #95.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 5.0,
+    "reviewCount": 259,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-01-01",
+    "sku": "WYD-CLO-0095",
+    "stockQuantity": 45,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-096",
+    "slug": "ribbed-tank-top-096",
+    "name": "Ribbed Tank Top 096",
+    "category": "clothing",
+    "price": 5405,
+    "compareAtPrice": 5605,
+    "description": "A versatile everyday essential with considered detailing. Clothing collection piece #96.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.0,
+    "reviewCount": 211,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Ribbed Tank Top",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-01-17",
+    "sku": "WYD-CLO-0096",
+    "stockQuantity": 66,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-097",
+    "slug": "longline-shirt-097",
+    "name": "Longline Shirt 097",
+    "category": "clothing",
+    "price": 5722,
+    "compareAtPrice": 5922,
+    "description": "Designed for comfort, durability and personal expression. Clothing collection piece #97.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 35,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/tshirt-front.svg"
+    },
+    "createdAt": "2026-07-05",
+    "sku": "WYD-CLO-0097",
+    "stockQuantity": 109,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-098",
+    "slug": "bomber-jacket-098",
+    "name": "Bomber Jacket 098",
+    "category": "clothing",
+    "price": 6039,
+    "compareAtPrice": 6389,
+    "description": "A clean silhouette made for everyday styling and creative customization. Clothing collection piece #98.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 3.9,
+    "reviewCount": 62,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-07-24",
+    "sku": "WYD-CLO-0098",
+    "stockQuantity": 118,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-099",
+    "slug": "printed-kurta-099",
+    "name": "Printed Kurta 099",
+    "category": "clothing",
+    "price": 6356,
+    "compareAtPrice": 6856,
+    "description": "Crafted with a focus on material quality and lasting wear. Clothing collection piece #99.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.7,
+    "reviewCount": 202,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Printed Kurta",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-08-22",
+    "sku": "WYD-CLO-0099",
+    "stockQuantity": 15,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-clo-100",
+    "slug": "relaxed-co-ord-set-100",
+    "name": "Relaxed Co-ord Set 100",
+    "category": "clothing",
+    "price": 1473,
+    "compareAtPrice": 1973,
+    "description": "A modern staple that works across seasons and personal styles. Clothing collection piece #100.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 24,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/clothing/shirt.svg"
+    },
+    "createdAt": "2026-07-01",
+    "sku": "WYD-CLO-0100",
+    "stockQuantity": 101,
+    "isActive": true,
+    "isFeatured": false
+  }
+]

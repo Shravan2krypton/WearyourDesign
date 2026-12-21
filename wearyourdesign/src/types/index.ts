@@ -64,6 +64,9 @@ export interface Product {
   sizes?: string[];
   image: ImagePlaceholder;
   createdAt: string;
+  sku?: string;
+  stockQuantity?: number;
+  isFeatured?: boolean;
 }
 
 export interface Category {

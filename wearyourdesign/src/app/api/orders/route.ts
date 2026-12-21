@@ -100,12 +100,28 @@ export async function POST(request: Request) {
   const rows = await db.select().from(products).where(inArray(products.id, productIds));
   const byId = new Map(rows.map((r) => [r.id, r]));
 
+  // Aggregate requested quantities per product for stock validation.
+  const requested = new Map<string, number>();
+  for (const line of incoming) {
+    if (!line.productId) continue;
+    const qty = Math.floor(Number(line.qty));
+    if (Number.isFinite(qty) && qty > 0) {
+      requested.set(line.productId, (requested.get(line.productId) ?? 0) + qty);
+    }
+  }
+  for (const [pid, qty] of requested) {
+    const product = byId.get(pid);
+    if (product && product.stockQuantity != null && qty > product.stockQuantity) {
+      return jsonError(`Insufficient stock for ${product.name} (only ${product.stockQuantity} left)`, 409);
+    }
+  }
+
   const orderLines: { item: OrderItem; snapshot: Record<string, unknown> }[] = [];
   let subtotal = 0;
 
   for (const line of incoming) {
     const product = line.productId ? byId.get(line.productId) : undefined;
-    if (!product) return jsonError(`Unknown product: ${line.productId}`, 400);
+    if (!product || !product.isActive) return jsonError(`Unknown product: ${line.productId}`, 400);
     const qty = Math.floor(Number(line.qty));
     if (!Number.isFinite(qty) || qty < 1 || qty > MAX_QTY) {
       return jsonError(`Invalid quantity for ${product.name}`, 400);
@@ -143,29 +159,49 @@ export async function POST(request: Request) {
   const orderId = crypto.randomUUID();
   const number = `WYD-${Date.now().toString(36).toUpperCase()}`;
 
-  await db.insert(orders).values({
-    id: orderId,
-    number,
-    userId: (user as ApiUser).id,
-    status: "placed",
-    total,
-    address: body.address,
+  const created = await db.transaction(async (tx) => {
+    const [order] = await tx
+      .insert(orders)
+      .values({
+        id: orderId,
+        number,
+        userId: (user as ApiUser).id,
+        status: "placed",
+        total,
+        address: body.address,
+      })
+      .returning();
+
+    await tx.insert(orderItems).values(
+      orderLines.map(({ item, snapshot }) => ({
+        orderId,
+        productId: item.productId,
+        name: item.name,
+        unitPrice: item.unitPrice,
+        qty: item.qty,
+        designId: item.designId ?? null,
+        designTitle: item.designTitle ?? null,
+        snapshot,
+      })),
+    );
+
+    // Decrement stock for tracked products.
+    for (const [pid, qty] of requested) {
+      const product = byId.get(pid);
+      if (product?.stockQuantity != null) {
+        await tx
+          .update(products)
+          .set({ stockQuantity: product.stockQuantity - qty })
+          .where(eq(products.id, pid));
+      }
+    }
+
+    const items = await tx.select().from(orderItems).where(eq(orderItems.orderId, orderId));
+    return { order, items };
   });
 
-  await db.insert(orderItems).values(
-    orderLines.map(({ item, snapshot }) => ({
-      orderId,
-      productId: item.productId,
-      name: item.name,
-      unitPrice: item.unitPrice,
-      qty: item.qty,
-      designId: item.designId ?? null,
-      designTitle: item.designTitle ?? null,
-      snapshot,
-    })),
+  return NextResponse.json(
+    { ok: true, order: rowToOrder(created.order, created.items) },
+    { status: 201 },
   );
-
-  const created = await db.select().from(orders).where(eq(orders.id, orderId)).limit(1);
-  const items = await db.select().from(orderItems).where(eq(orderItems.orderId, orderId));
-  return NextResponse.json({ ok: true, order: rowToOrder(created[0], items) }, { status: 201 });
 }

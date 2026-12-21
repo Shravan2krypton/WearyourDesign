@@ -1,0 +1,3135 @@
+[
+  {
+    "id": "wyd-acc-001",
+    "slug": "structured-tote-bag-001",
+    "name": "Structured Tote Bag 001",
+    "category": "accessories",
+    "price": 790,
+    "compareAtPrice": 1140,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #1.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.2,
+    "reviewCount": 34,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2026-07-22",
+    "sku": "WYD-ACC-0001",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-002",
+    "slug": "everyday-crossbody-bag-002",
+    "name": "Everyday Crossbody Bag 002",
+    "category": "accessories",
+    "price": 1107,
+    "compareAtPrice": 1457,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #2.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.3,
+    "reviewCount": 108,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-08",
+    "sku": "WYD-ACC-0002",
+    "stockQuantity": 66,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-003",
+    "slug": "leather-wallet-003",
+    "name": "Leather Wallet 003",
+    "category": "accessories",
+    "price": 1424,
+    "compareAtPrice": 1424,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #3.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 4.7,
+    "reviewCount": 49,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Leather Wallet",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-01-15",
+    "sku": "WYD-ACC-0003",
+    "stockQuantity": 42,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-004",
+    "slug": "classic-belt-004",
+    "name": "Classic Belt 004",
+    "category": "accessories",
+    "price": 1741,
+    "compareAtPrice": 1741,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #4.",
+    "material": "Recycled brass",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 129,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2025-01-31",
+    "sku": "WYD-ACC-0004",
+    "stockQuantity": 110,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-005",
+    "slug": "canvas-cap-005",
+    "name": "Canvas Cap 005",
+    "category": "accessories",
+    "price": 2058,
+    "compareAtPrice": 2408,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #5.",
+    "material": "Stainless steel",
+    "badge": "limited",
+    "rating": 4.6,
+    "reviewCount": 167,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-04",
+    "sku": "WYD-ACC-0005",
+    "stockQuantity": 80,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-006",
+    "slug": "silk-scarf-006",
+    "name": "Silk Scarf 006",
+    "category": "accessories",
+    "price": 2375,
+    "compareAtPrice": 2725,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #6.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 72,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Silk Scarf",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-04-20",
+    "sku": "WYD-ACC-0006",
+    "stockQuantity": 12,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-007",
+    "slug": "uv400-sunglasses-007",
+    "name": "UV400 Sunglasses 007",
+    "category": "accessories",
+    "price": 2692,
+    "compareAtPrice": 3042,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #7.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 30,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2025-12-05",
+    "sku": "WYD-ACC-0007",
+    "stockQuantity": 62,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-008",
+    "slug": "minimal-wristwatch-008",
+    "name": "Minimal Wristwatch 008",
+    "category": "accessories",
+    "price": 3009,
+    "compareAtPrice": 3009,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #8.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 24,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-05",
+    "sku": "WYD-ACC-0008",
+    "stockQuantity": 104,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-009",
+    "slug": "travel-pouch-009",
+    "name": "Travel Pouch 009",
+    "category": "accessories",
+    "price": 3326,
+    "compareAtPrice": 3676,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #9.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 3.8,
+    "reviewCount": 208,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Travel Pouch",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-05-10",
+    "sku": "WYD-ACC-0009",
+    "stockQuantity": 26,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-010",
+    "slug": "laptop-sleeve-010",
+    "name": "Laptop Sleeve 010",
+    "category": "accessories",
+    "price": 3643,
+    "compareAtPrice": 3843,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #10.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 280,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2025-09-18",
+    "sku": "WYD-ACC-0010",
+    "stockQuantity": 0,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-011",
+    "slug": "keychain-011",
+    "name": "Keychain 011",
+    "category": "accessories",
+    "price": 3960,
+    "compareAtPrice": 3960,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #11.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 153,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-28",
+    "sku": "WYD-ACC-0011",
+    "stockQuantity": 36,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-012",
+    "slug": "bucket-hat-012",
+    "name": "Bucket Hat 012",
+    "category": "accessories",
+    "price": 4277,
+    "compareAtPrice": 4627,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #12.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 4.3,
+    "reviewCount": 79,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bucket Hat",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-04-11",
+    "sku": "WYD-ACC-0012",
+    "stockQuantity": 54,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-013",
+    "slug": "card-holder-013",
+    "name": "Card Holder 013",
+    "category": "accessories",
+    "price": 4594,
+    "compareAtPrice": 5094,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #13.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 4.1,
+    "reviewCount": 15,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2026-04-20",
+    "sku": "WYD-ACC-0013",
+    "stockQuantity": 113,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-014",
+    "slug": "leather-sling-bag-014",
+    "name": "Leather Sling Bag 014",
+    "category": "accessories",
+    "price": 811,
+    "compareAtPrice": 1311,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #14.",
+    "material": "Recycled brass",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 235,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-04-25",
+    "sku": "WYD-ACC-0014",
+    "stockQuantity": 103,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-015",
+    "slug": "duffel-bag-015",
+    "name": "Duffel Bag 015",
+    "category": "accessories",
+    "price": 1128,
+    "compareAtPrice": 1628,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #15.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 164,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Duffel Bag",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-04-17",
+    "sku": "WYD-ACC-0015",
+    "stockQuantity": 20,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-016",
+    "slug": "phone-sling-016",
+    "name": "Phone Sling 016",
+    "category": "accessories",
+    "price": 1445,
+    "compareAtPrice": 1795,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #16.",
+    "material": "Silk blend",
+    "badge": null,
+    "rating": 4.9,
+    "reviewCount": 237,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2025-10-23",
+    "sku": "WYD-ACC-0016",
+    "stockQuantity": 19,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-017",
+    "slug": "beanie-017",
+    "name": "Beanie 017",
+    "category": "accessories",
+    "price": 1762,
+    "compareAtPrice": 1762,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #17.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.7,
+    "reviewCount": 131,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-05",
+    "sku": "WYD-ACC-0017",
+    "stockQuantity": 116,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-018",
+    "slug": "passport-cover-018",
+    "name": "Passport Cover 018",
+    "category": "accessories",
+    "price": 2079,
+    "compareAtPrice": 2429,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #18.",
+    "material": "Combed cotton",
+    "badge": "limited",
+    "rating": 4.3,
+    "reviewCount": 193,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Passport Cover",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-03-16",
+    "sku": "WYD-ACC-0018",
+    "stockQuantity": 63,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-019",
+    "slug": "hair-clip-set-019",
+    "name": "Hair Clip Set 019",
+    "category": "accessories",
+    "price": 2396,
+    "compareAtPrice": 2896,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #19.",
+    "material": "Recycled polyester",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 9,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2025-12-26",
+    "sku": "WYD-ACC-0019",
+    "stockQuantity": 43,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-020",
+    "slug": "canvas-backpack-020",
+    "name": "Canvas Backpack 020",
+    "category": "accessories",
+    "price": 2713,
+    "compareAtPrice": 3063,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #20.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 153,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-01-08",
+    "sku": "WYD-ACC-0020",
+    "stockQuantity": 79,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-021",
+    "slug": "structured-tote-bag-021",
+    "name": "Structured Tote Bag 021",
+    "category": "accessories",
+    "price": 3030,
+    "compareAtPrice": 3230,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #21.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 4.0,
+    "reviewCount": 122,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Structured Tote Bag",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-09-26",
+    "sku": "WYD-ACC-0021",
+    "stockQuantity": 77,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-022",
+    "slug": "everyday-crossbody-bag-022",
+    "name": "Everyday Crossbody Bag 022",
+    "category": "accessories",
+    "price": 3347,
+    "compareAtPrice": 3347,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #22.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 3.7,
+    "reviewCount": 60,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-08-12",
+    "sku": "WYD-ACC-0022",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-023",
+    "slug": "leather-wallet-023",
+    "name": "Leather Wallet 023",
+    "category": "accessories",
+    "price": 3664,
+    "compareAtPrice": 3664,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #23.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 171,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-06-24",
+    "sku": "WYD-ACC-0023",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-024",
+    "slug": "classic-belt-024",
+    "name": "Classic Belt 024",
+    "category": "accessories",
+    "price": 3981,
+    "compareAtPrice": 4331,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #24.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 4.8,
+    "reviewCount": 174,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Classic Belt",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-06-21",
+    "sku": "WYD-ACC-0024",
+    "stockQuantity": 22,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-025",
+    "slug": "canvas-cap-025",
+    "name": "Canvas Cap 025",
+    "category": "accessories",
+    "price": 4298,
+    "compareAtPrice": 4648,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #25.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.8,
+    "reviewCount": 104,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2025-07-26",
+    "sku": "WYD-ACC-0025",
+    "stockQuantity": 88,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-026",
+    "slug": "silk-scarf-026",
+    "name": "Silk Scarf 026",
+    "category": "accessories",
+    "price": 4615,
+    "compareAtPrice": 4965,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #26.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 24,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-25",
+    "sku": "WYD-ACC-0026",
+    "stockQuantity": 92,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-027",
+    "slug": "uv400-sunglasses-027",
+    "name": "UV400 Sunglasses 027",
+    "category": "accessories",
+    "price": 832,
+    "compareAtPrice": 1032,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #27.",
+    "material": "Organic cotton",
+    "badge": "limited",
+    "rating": 4.5,
+    "reviewCount": 131,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "UV400 Sunglasses",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-08-09",
+    "sku": "WYD-ACC-0027",
+    "stockQuantity": 103,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-028",
+    "slug": "minimal-wristwatch-028",
+    "name": "Minimal Wristwatch 028",
+    "category": "accessories",
+    "price": 1149,
+    "compareAtPrice": 1649,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #28.",
+    "material": "Combed cotton",
+    "badge": "limited",
+    "rating": 4.5,
+    "reviewCount": 171,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2025-11-01",
+    "sku": "WYD-ACC-0028",
+    "stockQuantity": 100,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-029",
+    "slug": "travel-pouch-029",
+    "name": "Travel Pouch 029",
+    "category": "accessories",
+    "price": 1466,
+    "compareAtPrice": 1666,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #29.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 3.7,
+    "reviewCount": 265,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-01-05",
+    "sku": "WYD-ACC-0029",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-030",
+    "slug": "laptop-sleeve-030",
+    "name": "Laptop Sleeve 030",
+    "category": "accessories",
+    "price": 1783,
+    "compareAtPrice": 1783,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #30.",
+    "material": "Cotton-linen blend",
+    "badge": "limited",
+    "rating": 3.8,
+    "reviewCount": 243,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Laptop Sleeve",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-12-11",
+    "sku": "WYD-ACC-0030",
+    "stockQuantity": 68,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-031",
+    "slug": "keychain-031",
+    "name": "Keychain 031",
+    "category": "accessories",
+    "price": 2100,
+    "compareAtPrice": 2450,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #31.",
+    "material": "Full-grain leather",
+    "badge": "limited",
+    "rating": 3.9,
+    "reviewCount": 234,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2025-10-09",
+    "sku": "WYD-ACC-0031",
+    "stockQuantity": 12,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-032",
+    "slug": "bucket-hat-032",
+    "name": "Bucket Hat 032",
+    "category": "accessories",
+    "price": 2417,
+    "compareAtPrice": 2767,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #32.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.0,
+    "reviewCount": 107,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-29",
+    "sku": "WYD-ACC-0032",
+    "stockQuantity": 76,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-033",
+    "slug": "card-holder-033",
+    "name": "Card Holder 033",
+    "category": "accessories",
+    "price": 2734,
+    "compareAtPrice": 3084,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #33.",
+    "material": "Sterling silver",
+    "badge": "customizable",
+    "rating": 3.8,
+    "reviewCount": 249,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Card Holder",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-11-22",
+    "sku": "WYD-ACC-0033",
+    "stockQuantity": 11,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-034",
+    "slug": "leather-sling-bag-034",
+    "name": "Leather Sling Bag 034",
+    "category": "accessories",
+    "price": 3051,
+    "compareAtPrice": 3251,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #34.",
+    "material": "Recycled brass",
+    "badge": "limited",
+    "rating": 4.3,
+    "reviewCount": 129,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-10-19",
+    "sku": "WYD-ACC-0034",
+    "stockQuantity": 14,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-035",
+    "slug": "duffel-bag-035",
+    "name": "Duffel Bag 035",
+    "category": "accessories",
+    "price": 3368,
+    "compareAtPrice": 3718,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #35.",
+    "material": "Stainless steel",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 144,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-07-16",
+    "sku": "WYD-ACC-0035",
+    "stockQuantity": 110,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-036",
+    "slug": "phone-sling-036",
+    "name": "Phone Sling 036",
+    "category": "accessories",
+    "price": 3685,
+    "compareAtPrice": 3885,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #36.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.6,
+    "reviewCount": 267,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Phone Sling",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-03-24",
+    "sku": "WYD-ACC-0036",
+    "stockQuantity": 78,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-037",
+    "slug": "beanie-037",
+    "name": "Beanie 037",
+    "category": "accessories",
+    "price": 4002,
+    "compareAtPrice": 4352,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #37.",
+    "material": "Organic cotton",
+    "badge": null,
+    "rating": 5.0,
+    "reviewCount": 113,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2025-10-15",
+    "sku": "WYD-ACC-0037",
+    "stockQuantity": 71,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-038",
+    "slug": "passport-cover-038",
+    "name": "Passport Cover 038",
+    "category": "accessories",
+    "price": 4319,
+    "compareAtPrice": 4519,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #38.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 56,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-02-02",
+    "sku": "WYD-ACC-0038",
+    "stockQuantity": 5,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-039",
+    "slug": "hair-clip-set-039",
+    "name": "Hair Clip Set 039",
+    "category": "accessories",
+    "price": 4636,
+    "compareAtPrice": 4986,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #39.",
+    "material": "Recycled polyester",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 251,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Hair Clip Set",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-08-18",
+    "sku": "WYD-ACC-0039",
+    "stockQuantity": 79,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-040",
+    "slug": "canvas-backpack-040",
+    "name": "Canvas Backpack 040",
+    "category": "accessories",
+    "price": 853,
+    "compareAtPrice": 1353,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #40.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 164,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2025-03-28",
+    "sku": "WYD-ACC-0040",
+    "stockQuantity": 90,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-041",
+    "slug": "structured-tote-bag-041",
+    "name": "Structured Tote Bag 041",
+    "category": "accessories",
+    "price": 1170,
+    "compareAtPrice": 1520,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #41.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.4,
+    "reviewCount": 173,
+    "customizable": false,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-04-14",
+    "sku": "WYD-ACC-0041",
+    "stockQuantity": 112,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-042",
+    "slug": "everyday-crossbody-bag-042",
+    "name": "Everyday Crossbody Bag 042",
+    "category": "accessories",
+    "price": 1487,
+    "compareAtPrice": 1837,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #42.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 245,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Everyday Crossbody Bag",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-06-28",
+    "sku": "WYD-ACC-0042",
+    "stockQuantity": 109,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-043",
+    "slug": "leather-wallet-043",
+    "name": "Leather Wallet 043",
+    "category": "accessories",
+    "price": 1804,
+    "compareAtPrice": 2154,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #43.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 3.9,
+    "reviewCount": 145,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2026-07-10",
+    "sku": "WYD-ACC-0043",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-044",
+    "slug": "classic-belt-044",
+    "name": "Classic Belt 044",
+    "category": "accessories",
+    "price": 2121,
+    "compareAtPrice": 2121,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #44.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 164,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-30",
+    "sku": "WYD-ACC-0044",
+    "stockQuantity": 44,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-045",
+    "slug": "canvas-cap-045",
+    "name": "Canvas Cap 045",
+    "category": "accessories",
+    "price": 2438,
+    "compareAtPrice": 2788,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #45.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 4.5,
+    "reviewCount": 207,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Canvas Cap",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-08-20",
+    "sku": "WYD-ACC-0045",
+    "stockQuantity": 85,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-046",
+    "slug": "silk-scarf-046",
+    "name": "Silk Scarf 046",
+    "category": "accessories",
+    "price": 2755,
+    "compareAtPrice": 2955,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #46.",
+    "material": "Silk blend",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 265,
+    "customizable": false,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-01-11",
+    "sku": "WYD-ACC-0046",
+    "stockQuantity": 97,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-047",
+    "slug": "uv400-sunglasses-047",
+    "name": "UV400 Sunglasses 047",
+    "category": "accessories",
+    "price": 3072,
+    "compareAtPrice": 3572,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #47.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 114,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-07-07",
+    "sku": "WYD-ACC-0047",
+    "stockQuantity": 58,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-048",
+    "slug": "minimal-wristwatch-048",
+    "name": "Minimal Wristwatch 048",
+    "category": "accessories",
+    "price": 3389,
+    "compareAtPrice": 3739,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #48.",
+    "material": "Combed cotton",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 271,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Minimal Wristwatch",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-03-27",
+    "sku": "WYD-ACC-0048",
+    "stockQuantity": 22,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-049",
+    "slug": "travel-pouch-049",
+    "name": "Travel Pouch 049",
+    "category": "accessories",
+    "price": 3706,
+    "compareAtPrice": 3706,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #49.",
+    "material": "Recycled polyester",
+    "badge": null,
+    "rating": 4.2,
+    "reviewCount": 153,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2025-07-11",
+    "sku": "WYD-ACC-0049",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-050",
+    "slug": "laptop-sleeve-050",
+    "name": "Laptop Sleeve 050",
+    "category": "accessories",
+    "price": 4023,
+    "compareAtPrice": 4523,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #50.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.7,
+    "reviewCount": 137,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-10-12",
+    "sku": "WYD-ACC-0050",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-051",
+    "slug": "keychain-051",
+    "name": "Keychain 051",
+    "category": "accessories",
+    "price": 4340,
+    "compareAtPrice": 4840,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #51.",
+    "material": "Full-grain leather",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 273,
+    "customizable": false,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Keychain",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-02-24",
+    "sku": "WYD-ACC-0051",
+    "stockQuantity": 11,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-052",
+    "slug": "bucket-hat-052",
+    "name": "Bucket Hat 052",
+    "category": "accessories",
+    "price": 4657,
+    "compareAtPrice": 5157,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #52.",
+    "material": "Vegan leather",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 115,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2025-05-17",
+    "sku": "WYD-ACC-0052",
+    "stockQuantity": 10,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-053",
+    "slug": "card-holder-053",
+    "name": "Card Holder 053",
+    "category": "accessories",
+    "price": 874,
+    "compareAtPrice": 1074,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #53.",
+    "material": "Sterling silver",
+    "badge": null,
+    "rating": 4.5,
+    "reviewCount": 222,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-13",
+    "sku": "WYD-ACC-0053",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-054",
+    "slug": "leather-sling-bag-054",
+    "name": "Leather Sling Bag 054",
+    "category": "accessories",
+    "price": 1191,
+    "compareAtPrice": 1191,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #54.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.5,
+    "reviewCount": 221,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Leather Sling Bag",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-10-13",
+    "sku": "WYD-ACC-0054",
+    "stockQuantity": 110,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-055",
+    "slug": "duffel-bag-055",
+    "name": "Duffel Bag 055",
+    "category": "accessories",
+    "price": 1508,
+    "compareAtPrice": 1508,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #55.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 3.7,
+    "reviewCount": 100,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2025-05-30",
+    "sku": "WYD-ACC-0055",
+    "stockQuantity": 90,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-056",
+    "slug": "phone-sling-056",
+    "name": "Phone Sling 056",
+    "category": "accessories",
+    "price": 1825,
+    "compareAtPrice": 2025,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #56.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.9,
+    "reviewCount": 253,
+    "customizable": false,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-11-08",
+    "sku": "WYD-ACC-0056",
+    "stockQuantity": 120,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-057",
+    "slug": "beanie-057",
+    "name": "Beanie 057",
+    "category": "accessories",
+    "price": 2142,
+    "compareAtPrice": 2642,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #57.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.0,
+    "reviewCount": 215,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Beanie",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-03-05",
+    "sku": "WYD-ACC-0057",
+    "stockQuantity": 78,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-058",
+    "slug": "passport-cover-058",
+    "name": "Passport Cover 058",
+    "category": "accessories",
+    "price": 2459,
+    "compareAtPrice": 2659,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #58.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.8,
+    "reviewCount": 92,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-07-27",
+    "sku": "WYD-ACC-0058",
+    "stockQuantity": 68,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-059",
+    "slug": "hair-clip-set-059",
+    "name": "Hair Clip Set 059",
+    "category": "accessories",
+    "price": 2776,
+    "compareAtPrice": 3126,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #59.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 3.8,
+    "reviewCount": 106,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-02-23",
+    "sku": "WYD-ACC-0059",
+    "stockQuantity": 37,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-060",
+    "slug": "canvas-backpack-060",
+    "name": "Canvas Backpack 060",
+    "category": "accessories",
+    "price": 3093,
+    "compareAtPrice": 3293,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #60.",
+    "material": "Cotton-linen blend",
+    "badge": null,
+    "rating": 4.8,
+    "reviewCount": 48,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Canvas Backpack",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2025-01-05",
+    "sku": "WYD-ACC-0060",
+    "stockQuantity": 44,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-061",
+    "slug": "structured-tote-bag-061",
+    "name": "Structured Tote Bag 061",
+    "category": "accessories",
+    "price": 3410,
+    "compareAtPrice": 3410,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #61.",
+    "material": "Full-grain leather",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 57,
+    "customizable": false,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2026-08-01",
+    "sku": "WYD-ACC-0061",
+    "stockQuantity": 115,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-062",
+    "slug": "everyday-crossbody-bag-062",
+    "name": "Everyday Crossbody Bag 062",
+    "category": "accessories",
+    "price": 3727,
+    "compareAtPrice": 4227,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #62.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 3.9,
+    "reviewCount": 21,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-10",
+    "sku": "WYD-ACC-0062",
+    "stockQuantity": 14,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-063",
+    "slug": "leather-wallet-063",
+    "name": "Leather Wallet 063",
+    "category": "accessories",
+    "price": 4044,
+    "compareAtPrice": 4394,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #63.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 4.5,
+    "reviewCount": 176,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Leather Wallet",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-11-14",
+    "sku": "WYD-ACC-0063",
+    "stockQuantity": 30,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-064",
+    "slug": "classic-belt-064",
+    "name": "Classic Belt 064",
+    "category": "accessories",
+    "price": 4361,
+    "compareAtPrice": 4711,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #64.",
+    "material": "Recycled brass",
+    "badge": "bestseller",
+    "rating": 3.7,
+    "reviewCount": 61,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2026-11-08",
+    "sku": "WYD-ACC-0064",
+    "stockQuantity": 59,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-065",
+    "slug": "canvas-cap-065",
+    "name": "Canvas Cap 065",
+    "category": "accessories",
+    "price": 4678,
+    "compareAtPrice": 5178,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #65.",
+    "material": "Stainless steel",
+    "badge": "limited",
+    "rating": 4.5,
+    "reviewCount": 230,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-05-22",
+    "sku": "WYD-ACC-0065",
+    "stockQuantity": 34,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-066",
+    "slug": "silk-scarf-066",
+    "name": "Silk Scarf 066",
+    "category": "accessories",
+    "price": 895,
+    "compareAtPrice": 1245,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #66.",
+    "material": "Silk blend",
+    "badge": "bestseller",
+    "rating": 4.2,
+    "reviewCount": 178,
+    "customizable": false,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Silk Scarf",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-08-05",
+    "sku": "WYD-ACC-0066",
+    "stockQuantity": 73,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-067",
+    "slug": "uv400-sunglasses-067",
+    "name": "UV400 Sunglasses 067",
+    "category": "accessories",
+    "price": 1212,
+    "compareAtPrice": 1562,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #67.",
+    "material": "Organic cotton",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 275,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2026-08-13",
+    "sku": "WYD-ACC-0067",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-068",
+    "slug": "minimal-wristwatch-068",
+    "name": "Minimal Wristwatch 068",
+    "category": "accessories",
+    "price": 1529,
+    "compareAtPrice": 1879,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #68.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.6,
+    "reviewCount": 158,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-02-06",
+    "sku": "WYD-ACC-0068",
+    "stockQuantity": 112,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-069",
+    "slug": "travel-pouch-069",
+    "name": "Travel Pouch 069",
+    "category": "accessories",
+    "price": 1846,
+    "compareAtPrice": 2346,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #69.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 4.0,
+    "reviewCount": 99,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Travel Pouch",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-03-02",
+    "sku": "WYD-ACC-0069",
+    "stockQuantity": 80,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-070",
+    "slug": "laptop-sleeve-070",
+    "name": "Laptop Sleeve 070",
+    "category": "accessories",
+    "price": 2163,
+    "compareAtPrice": 2363,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #70.",
+    "material": "Cotton-linen blend",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 220,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-02-24",
+    "sku": "WYD-ACC-0070",
+    "stockQuantity": 4,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-071",
+    "slug": "keychain-071",
+    "name": "Keychain 071",
+    "category": "accessories",
+    "price": 2480,
+    "compareAtPrice": 2480,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #71.",
+    "material": "Full-grain leather",
+    "badge": "customizable",
+    "rating": 4.1,
+    "reviewCount": 269,
+    "customizable": false,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-08-16",
+    "sku": "WYD-ACC-0071",
+    "stockQuantity": 71,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-072",
+    "slug": "bucket-hat-072",
+    "name": "Bucket Hat 072",
+    "category": "accessories",
+    "price": 2797,
+    "compareAtPrice": 3147,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #72.",
+    "material": "Vegan leather",
+    "badge": null,
+    "rating": 4.5,
+    "reviewCount": 104,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Bucket Hat",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-07-09",
+    "sku": "WYD-ACC-0072",
+    "stockQuantity": 27,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-073",
+    "slug": "card-holder-073",
+    "name": "Card Holder 073",
+    "category": "accessories",
+    "price": 3114,
+    "compareAtPrice": 3114,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #73.",
+    "material": "Sterling silver",
+    "badge": "bestseller",
+    "rating": 3.9,
+    "reviewCount": 94,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2026-11-09",
+    "sku": "WYD-ACC-0073",
+    "stockQuantity": 82,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-074",
+    "slug": "leather-sling-bag-074",
+    "name": "Leather Sling Bag 074",
+    "category": "accessories",
+    "price": 3431,
+    "compareAtPrice": 3631,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #74.",
+    "material": "Recycled brass",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 11,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-25",
+    "sku": "WYD-ACC-0074",
+    "stockQuantity": 52,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-075",
+    "slug": "duffel-bag-075",
+    "name": "Duffel Bag 075",
+    "category": "accessories",
+    "price": 3748,
+    "compareAtPrice": 4098,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #75.",
+    "material": "Stainless steel",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 105,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Duffel Bag",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-05-24",
+    "sku": "WYD-ACC-0075",
+    "stockQuantity": 102,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-076",
+    "slug": "phone-sling-076",
+    "name": "Phone Sling 076",
+    "category": "accessories",
+    "price": 4065,
+    "compareAtPrice": 4265,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #76.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 245,
+    "customizable": false,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2026-05-06",
+    "sku": "WYD-ACC-0076",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-077",
+    "slug": "beanie-077",
+    "name": "Beanie 077",
+    "category": "accessories",
+    "price": 4382,
+    "compareAtPrice": 4382,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #77.",
+    "material": "Organic cotton",
+    "badge": "limited",
+    "rating": 4.8,
+    "reviewCount": 23,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-06-08",
+    "sku": "WYD-ACC-0077",
+    "stockQuantity": 26,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-078",
+    "slug": "passport-cover-078",
+    "name": "Passport Cover 078",
+    "category": "accessories",
+    "price": 4699,
+    "compareAtPrice": 4899,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #78.",
+    "material": "Combed cotton",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 8,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Passport Cover",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2025-02-01",
+    "sku": "WYD-ACC-0078",
+    "stockQuantity": 93,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-079",
+    "slug": "hair-clip-set-079",
+    "name": "Hair Clip Set 079",
+    "category": "accessories",
+    "price": 916,
+    "compareAtPrice": 1266,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #79.",
+    "material": "Recycled polyester",
+    "badge": "bestseller",
+    "rating": 3.8,
+    "reviewCount": 48,
+    "customizable": true,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2025-09-19",
+    "sku": "WYD-ACC-0079",
+    "stockQuantity": 49,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-080",
+    "slug": "canvas-backpack-080",
+    "name": "Canvas Backpack 080",
+    "category": "accessories",
+    "price": 1233,
+    "compareAtPrice": 1233,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #80.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 262,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-06",
+    "sku": "WYD-ACC-0080",
+    "stockQuantity": 25,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-081",
+    "slug": "structured-tote-bag-081",
+    "name": "Structured Tote Bag 081",
+    "category": "accessories",
+    "price": 1550,
+    "compareAtPrice": 2050,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #81.",
+    "material": "Full-grain leather",
+    "badge": "customizable",
+    "rating": 4.3,
+    "reviewCount": 35,
+    "customizable": false,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Structured Tote Bag",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2025-10-08",
+    "sku": "WYD-ACC-0081",
+    "stockQuantity": 108,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-082",
+    "slug": "everyday-crossbody-bag-082",
+    "name": "Everyday Crossbody Bag 082",
+    "category": "accessories",
+    "price": 1867,
+    "compareAtPrice": 2367,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #82.",
+    "material": "Vegan leather",
+    "badge": "new",
+    "rating": 4.4,
+    "reviewCount": 191,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2025-01-05",
+    "sku": "WYD-ACC-0082",
+    "stockQuantity": 48,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-083",
+    "slug": "leather-wallet-083",
+    "name": "Leather Wallet 083",
+    "category": "accessories",
+    "price": 2184,
+    "compareAtPrice": 2384,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #83.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 3.7,
+    "reviewCount": 66,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2026-09-15",
+    "sku": "WYD-ACC-0083",
+    "stockQuantity": 85,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-084",
+    "slug": "classic-belt-084",
+    "name": "Classic Belt 084",
+    "category": "accessories",
+    "price": 2501,
+    "compareAtPrice": 2501,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #84.",
+    "material": "Recycled brass",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 208,
+    "customizable": true,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Classic Belt",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-04-01",
+    "sku": "WYD-ACC-0084",
+    "stockQuantity": 77,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-085",
+    "slug": "canvas-cap-085",
+    "name": "Canvas Cap 085",
+    "category": "accessories",
+    "price": 2818,
+    "compareAtPrice": 3168,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #85.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 4.8,
+    "reviewCount": 143,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2026-06-06",
+    "sku": "WYD-ACC-0085",
+    "stockQuantity": 87,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-086",
+    "slug": "silk-scarf-086",
+    "name": "Silk Scarf 086",
+    "category": "accessories",
+    "price": 3135,
+    "compareAtPrice": 3485,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #86.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 4,
+    "customizable": false,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-05-03",
+    "sku": "WYD-ACC-0086",
+    "stockQuantity": 3,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-087",
+    "slug": "uv400-sunglasses-087",
+    "name": "UV400 Sunglasses 087",
+    "category": "accessories",
+    "price": 3452,
+    "compareAtPrice": 3802,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #87.",
+    "material": "Organic cotton",
+    "badge": "new",
+    "rating": 5.0,
+    "reviewCount": 42,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "UV400 Sunglasses",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2025-05-22",
+    "sku": "WYD-ACC-0087",
+    "stockQuantity": 32,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-088",
+    "slug": "minimal-wristwatch-088",
+    "name": "Minimal Wristwatch 088",
+    "category": "accessories",
+    "price": 3769,
+    "compareAtPrice": 4269,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #88.",
+    "material": "Combed cotton",
+    "badge": "bestseller",
+    "rating": 5.0,
+    "reviewCount": 273,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2026-01-29",
+    "sku": "WYD-ACC-0088",
+    "stockQuantity": 65,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-089",
+    "slug": "travel-pouch-089",
+    "name": "Travel Pouch 089",
+    "category": "accessories",
+    "price": 4086,
+    "compareAtPrice": 4586,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #89.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 4.7,
+    "reviewCount": 220,
+    "customizable": true,
+    "colors": [
+      "Olive",
+      "Navy",
+      "Burgundy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-08-12",
+    "sku": "WYD-ACC-0089",
+    "stockQuantity": 16,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-090",
+    "slug": "laptop-sleeve-090",
+    "name": "Laptop Sleeve 090",
+    "category": "accessories",
+    "price": 4403,
+    "compareAtPrice": 4403,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #90.",
+    "material": "Cotton-linen blend",
+    "badge": "new",
+    "rating": 4.7,
+    "reviewCount": 200,
+    "customizable": true,
+    "colors": [
+      "Sage",
+      "Charcoal",
+      "Cobalt"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Laptop Sleeve",
+      "tone": "from-[#d8c3a5] to-[#a98a63]"
+    },
+    "createdAt": "2026-09-17",
+    "sku": "WYD-ACC-0090",
+    "stockQuantity": 94,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-091",
+    "slug": "keychain-091",
+    "name": "Keychain 091",
+    "category": "accessories",
+    "price": 4720,
+    "compareAtPrice": 4720,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #91.",
+    "material": "Full-grain leather",
+    "badge": "new",
+    "rating": 4.2,
+    "reviewCount": 124,
+    "customizable": false,
+    "colors": [
+      "Terracotta",
+      "Dusty Rose",
+      "Ivory"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/cap.svg"
+    },
+    "createdAt": "2026-04-01",
+    "sku": "WYD-ACC-0091",
+    "stockQuantity": 112,
+    "isActive": true,
+    "isFeatured": true
+  },
+  {
+    "id": "wyd-acc-092",
+    "slug": "bucket-hat-092",
+    "name": "Bucket Hat 092",
+    "category": "accessories",
+    "price": 937,
+    "compareAtPrice": 937,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #92.",
+    "material": "Vegan leather",
+    "badge": "limited",
+    "rating": 4.2,
+    "reviewCount": 136,
+    "customizable": true,
+    "colors": [
+      "Navy",
+      "Burgundy",
+      "Black"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-10-20",
+    "sku": "WYD-ACC-0092",
+    "stockQuantity": 64,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-093",
+    "slug": "card-holder-093",
+    "name": "Card Holder 093",
+    "category": "accessories",
+    "price": 1254,
+    "compareAtPrice": 1604,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #93.",
+    "material": "Sterling silver",
+    "badge": "new",
+    "rating": 4.9,
+    "reviewCount": 43,
+    "customizable": true,
+    "colors": [
+      "Charcoal",
+      "Cobalt",
+      "Espresso"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Card Holder",
+      "tone": "from-[#e9dfd0] to-[#c8b397]"
+    },
+    "createdAt": "2026-05-06",
+    "sku": "WYD-ACC-0093",
+    "stockQuantity": 33,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-094",
+    "slug": "leather-sling-bag-094",
+    "name": "Leather Sling Bag 094",
+    "category": "accessories",
+    "price": 1571,
+    "compareAtPrice": 1921,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #94.",
+    "material": "Recycled brass",
+    "badge": "limited",
+    "rating": 5.0,
+    "reviewCount": 11,
+    "customizable": true,
+    "colors": [
+      "Dusty Rose",
+      "Ivory",
+      "Sand"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/belt.svg"
+    },
+    "createdAt": "2026-07-18",
+    "sku": "WYD-ACC-0094",
+    "stockQuantity": 53,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-095",
+    "slug": "duffel-bag-095",
+    "name": "Duffel Bag 095",
+    "category": "accessories",
+    "price": 1888,
+    "compareAtPrice": 1888,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #95.",
+    "material": "Stainless steel",
+    "badge": null,
+    "rating": 4.1,
+    "reviewCount": 278,
+    "customizable": true,
+    "colors": [
+      "Burgundy",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-12-10",
+    "sku": "WYD-ACC-0095",
+    "stockQuantity": 92,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-096",
+    "slug": "phone-sling-096",
+    "name": "Phone Sling 096",
+    "category": "accessories",
+    "price": 2205,
+    "compareAtPrice": 2705,
+    "description": "A versatile everyday essential with considered detailing. Accessories collection piece #96.",
+    "material": "Silk blend",
+    "badge": "new",
+    "rating": 4.6,
+    "reviewCount": 277,
+    "customizable": false,
+    "colors": [
+      "Cobalt",
+      "Espresso",
+      "Sage"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Phone Sling",
+      "tone": "from-[#cbb89e] to-[#8f7a5c]"
+    },
+    "createdAt": "2026-08-30",
+    "sku": "WYD-ACC-0096",
+    "stockQuantity": 28,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-097",
+    "slug": "beanie-097",
+    "name": "Beanie 097",
+    "category": "accessories",
+    "price": 2522,
+    "compareAtPrice": 2872,
+    "description": "Designed for comfort, durability and personal expression. Accessories collection piece #97.",
+    "material": "Organic cotton",
+    "badge": "bestseller",
+    "rating": 4.7,
+    "reviewCount": 187,
+    "customizable": true,
+    "colors": [
+      "Ivory",
+      "Sand",
+      "Terracotta"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/handbag.svg"
+    },
+    "createdAt": "2025-11-14",
+    "sku": "WYD-ACC-0097",
+    "stockQuantity": 8,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-098",
+    "slug": "passport-cover-098",
+    "name": "Passport Cover 098",
+    "category": "accessories",
+    "price": 2839,
+    "compareAtPrice": 3039,
+    "description": "A clean silhouette made for everyday styling and creative customization. Accessories collection piece #98.",
+    "material": "Combed cotton",
+    "badge": "customizable",
+    "rating": 4.9,
+    "reviewCount": 97,
+    "customizable": true,
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "remote_demo",
+      "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    },
+    "createdAt": "2025-11-02",
+    "sku": "WYD-ACC-0098",
+    "stockQuantity": 113,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-099",
+    "slug": "hair-clip-set-099",
+    "name": "Hair Clip Set 099",
+    "category": "accessories",
+    "price": 3156,
+    "compareAtPrice": 3656,
+    "description": "Crafted with a focus on material quality and lasting wear. Accessories collection piece #99.",
+    "material": "Recycled polyester",
+    "badge": "customizable",
+    "rating": 3.9,
+    "reviewCount": 192,
+    "customizable": true,
+    "colors": [
+      "Espresso",
+      "Sage",
+      "Charcoal"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "placeholder",
+      "label": "Hair Clip Set",
+      "tone": "from-[#e0d4bd] to-[#b58b62]"
+    },
+    "createdAt": "2026-06-30",
+    "sku": "WYD-ACC-0099",
+    "stockQuantity": 117,
+    "isActive": true,
+    "isFeatured": false
+  },
+  {
+    "id": "wyd-acc-100",
+    "slug": "canvas-backpack-100",
+    "name": "Canvas Backpack 100",
+    "category": "accessories",
+    "price": 3473,
+    "compareAtPrice": 3973,
+    "description": "A modern staple that works across seasons and personal styles. Accessories collection piece #100.",
+    "material": "Cotton-linen blend",
+    "badge": "bestseller",
+    "rating": 4.8,
+    "reviewCount": 45,
+    "customizable": true,
+    "colors": [
+      "Sand",
+      "Terracotta",
+      "Dusty Rose"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "image": {
+      "mode": "local_asset",
+      "src": "/images/products/accessories/wallet.svg"
+    },
+    "createdAt": "2026-10-31",
+    "sku": "WYD-ACC-0100",
+    "stockQuantity": 109,
+    "isActive": true,
+    "isFeatured": false
+  }
+]
