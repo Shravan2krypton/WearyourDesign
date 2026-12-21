@@ -2,16 +2,12 @@
   "name": "wearyourdesign",
   "version": "0.1.0",
   "private": true,
-  "description": "WearYourDesign (WYD) — premium fashion-tech platform. Next.js website + Expo mobile app (iOS, Android, web).",
+  "description": "WearYourDesign (WYD) — premium fashion-tech platform. Unified Next.js frontend.",
   "scripts": {
     "dev": "npm run dev --prefix wearyourdesign",
-    "dev:web": "npm run dev --prefix wearyourdesign",
-    "dev:mobile": "npm run dev --prefix expo",
-    "build": "npm run build --prefix wearyourdesign && npm run build --prefix expo",
-    "build:web": "npm run build --prefix wearyourdesign",
-    "build:mobile": "npm run build --prefix expo",
+    "build": "npm run build --prefix wearyourdesign",
     "start": "npm run start --prefix wearyourdesign",
-    "lint": "npm run lint --prefix wearyourdesign && npm run lint --prefix expo",
-    "typecheck": "npm run typecheck --prefix wearyourdesign && npm run typecheck --prefix expo"
+    "lint": "npm run lint --prefix wearyourdesign",
+    "typecheck": "npm run typecheck --prefix wearyourdesign"
   }
 }
