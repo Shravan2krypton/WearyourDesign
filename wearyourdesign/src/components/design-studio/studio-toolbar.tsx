@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 
+import { LogoMark } from "@/components/layout/logo";
 import { cn, formatPriceINR } from "@/lib/utils";
 
 interface StudioToolbarProps {
@@ -62,8 +63,9 @@ export function StudioToolbar(props: StudioToolbarProps) {
         </Link>
         <div className="min-w-0">
           <div className="flex items-center gap-2">
+            <LogoMark className="hidden h-6 w-6 md:block" />
             <span className="hidden font-serif text-base font-semibold tracking-tight text-espresso md:inline">
-              WYD Studio
+              Studio
             </span>
             <span className="hidden h-3.5 w-px bg-border md:inline-block" aria-hidden="true" />
             <input

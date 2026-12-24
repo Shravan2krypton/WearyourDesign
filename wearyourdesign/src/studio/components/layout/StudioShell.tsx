@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { Sliders, Wrench, X } from "lucide-react";
 import { Suspense, useEffect, useState } from "react";
 
+import { LogoMark } from "@/components/layout/logo";
 import { Editor2DBoundary } from "@/studio/components/artwork/Editor2DBoundary";
 import { LeftSidebar } from "@/studio/components/layout/LeftSidebar";
 import { RightSidebar } from "@/studio/components/layout/RightSidebar";
@@ -294,9 +295,12 @@ export function StudioShell() {
             <div className="relative flex flex-1 items-center justify-center">
               <div className="h-56 w-44 animate-pulse rounded-t-full bg-white/[0.04]" />
               <div className="absolute bottom-16 h-2 w-56 animate-pulse rounded-full bg-white/[0.06]" />
-              <p className="absolute bottom-4 text-xs tracking-wide text-[#9B948B]">
-                Loading WYD Studio…
-              </p>
+              <div className="absolute inset-x-0 bottom-16 flex flex-col items-center gap-3">
+                <LogoMark tone="light" className="h-10 w-10 animate-pulse" />
+                <p className="text-xs tracking-wide text-[#9B948B]">
+                  Loading WYD Studio…
+                </p>
+              </div>
             </div>
             {/* Right panel skeleton */}
             <div className="hidden w-72 flex-col gap-3 border-l border-white/10 p-4 lg:flex">

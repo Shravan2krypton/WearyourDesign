@@ -55,6 +55,7 @@ import {
   renderGraphicSvg,
   STUDIO_GRAPHICS,
 } from "@/lib/studio-graphics";
+import { LogoMark } from "@/components/layout/logo";
 import { cn } from "@/lib/utils";
 import type {
   SavedCustomDesign,
@@ -1650,8 +1651,9 @@ export function DesignStudioApp() {
   return (
     <Suspense
       fallback={
-        <div className="flex min-h-[70vh] items-center justify-center bg-ivory text-sm text-warm-grey">
-          Loading WYD Design Studio…
+        <div className="flex min-h-[70vh] flex-col items-center justify-center gap-4 bg-ivory text-sm text-warm-grey">
+          <LogoMark className="h-12 w-12 animate-pulse" />
+          <span>Loading WYD Design Studio…</span>
         </div>
       }
     >

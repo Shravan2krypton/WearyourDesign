@@ -7,6 +7,7 @@ import { CheckCircle2, ShieldAlert } from "lucide-react";
 
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
+import { LogoMark } from "@/components/layout/logo";
 import { useAuth } from "@/features/auth/auth-context";
 
 type State = "loading" | "signin" | "accepting" | "success" | "error";
@@ -59,6 +60,9 @@ export function InviteClient({ token }: { token: string }) {
   return (
     <section className="flex min-h-[60vh] items-center py-16">
       <Container className="max-w-lg text-center">
+        <div className="mb-6 flex justify-center">
+          <LogoMark className="h-12 w-12" />
+        </div>
         {state === "loading" || state === "accepting" ? (
           <p className="text-sm text-warm-grey">
             {state === "accepting" ? "Activating your access…" : "Loading…"}

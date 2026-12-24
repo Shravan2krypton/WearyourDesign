@@ -17,6 +17,7 @@ import {
   User,
 } from "lucide-react";
 
+import { LogoMark } from "@/components/layout/logo";
 import { useToast } from "@/components/ui/toast";
 import { useAuth } from "@/features/auth/auth-context";
 import { useCart } from "@/features/cart/cart-context";
@@ -161,10 +162,8 @@ export function StudioHeader({ onOpenPreview }: { onOpenPreview: () => void }) {
           <PanelLeft className="h-4 w-4" aria-hidden="true" />
         </button>
 
-        <div className="hidden items-baseline gap-1.5 sm:flex">
-          <span className="font-serif text-base font-semibold tracking-tight text-[#F6F1E9]">
-            WYD
-          </span>
+        <div className="hidden items-center gap-2 sm:flex">
+          <LogoMark tone="light" className="h-6 w-6" />
           <span className="text-[10px] uppercase tracking-[0.2em] text-[#B58B62]">
             Studio 3D
           </span>

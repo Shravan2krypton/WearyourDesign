@@ -7,6 +7,7 @@ import { Suspense, useState } from "react";
 
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
+import { LogoMark } from "@/components/layout/logo";
 import { siteConfig } from "@/config/site";
 import { PRIVACY_VERSION, TERMS_VERSION } from "@/lib/legal";
 
@@ -73,6 +74,9 @@ function AuthForm({ mode }: { mode: "login" | "register" }) {
     <section className="flex flex-1 items-center py-16 sm:py-24">
       <Container size="narrow">
         <div className="mx-auto max-w-md">
+          <div className="mb-6 flex justify-center">
+            <LogoMark className="h-12 w-12" />
+          </div>
           <p className="wyd-eyebrow text-center">{siteConfig.shortName} Account</p>
           <h1 className="mt-3 text-center font-serif text-4xl font-medium tracking-tight text-espresso sm:text-5xl">
             {isLogin ? "Welcome back" : "Join WYD"}
