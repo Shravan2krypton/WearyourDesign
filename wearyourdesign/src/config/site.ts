@@ -18,9 +18,9 @@ export const siteConfig = {
     { label: "Community", href: "/community" },
   ] satisfies NavItem[],
   announcement: {
-    text: "Festive Edit is live — complimentary shipping over ₹2,499",
-    href: "/#categories",
-    linkLabel: "Shop the edit",
+    text: "✨ Preview Mode: Products currently displayed are sample listings. Our live store is coming soon!",
+    href: "",
+    linkLabel: "",
   },
   primaryNav: [
     { label: "Home", href: "/" },
