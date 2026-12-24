@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
-import { DesignStudioApp } from "@/components/design-studio/design-studio-app";
+import { StudioShell } from "@/studio/components/layout/StudioShell";
 
 export const metadata: Metadata = {
-  title: "Design Studio",
+  title: "3D Design Studio",
   description:
-    "Interactive WearYourDesign customization studio — design clothing, accessories, and jewellery with live mockups, curved text, uploads, templates, layers, export, and shopping bag integration.",
+    "WearYourDesign professional 3D & 2D product customization workstation — customize garments, fabrics, colors, layers, UV placements, and artwork.",
 };
 
 export default function DesignStudioPage() {
-  return <DesignStudioApp />;
+  return <StudioShell />;
 }
