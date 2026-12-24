@@ -15,6 +15,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { useCart } from "@/features/cart/cart-context";
 import { useWishlist } from "@/features/wishlist/wishlist-context";
 import { useAuth } from "@/features/auth/auth-context";
+import { Logo } from "@/components/layout/logo";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
@@ -116,15 +117,10 @@ export function SiteHeader() {
         {/* Wordmark */}
         <Link
           href="/"
-          className="flex items-baseline gap-1.5 whitespace-nowrap"
+          className="flex items-center whitespace-nowrap"
           aria-label={`${siteConfig.name} — home`}
         >
-          <span className="font-serif text-2xl font-semibold tracking-tight text-espresso">
-            {siteConfig.shortName}
-          </span>
-          <span className="hidden text-[10px] font-medium uppercase tracking-[0.22em] text-warm-grey sm:inline">
-            {siteConfig.name.replace("WearYourDesign", "Wear Your Design")}
-          </span>
+          <Logo tone="dark" />
         </Link>
 
         {/* Desktop navigation */}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { NewsletterForm } from "@/components/layout/newsletter-form";
+import { Logo } from "@/components/layout/logo";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 
@@ -57,10 +58,8 @@ export function Footer() {
       {/* Link columns */}
       <Container className="grid grid-cols-2 gap-10 py-14 sm:grid-cols-3 lg:grid-cols-5">
         <div className="col-span-2 sm:col-span-3 lg:col-span-2">
-          <Link href="/" className="inline-flex items-baseline gap-1.5" aria-label={`${siteConfig.name} — home`}>
-            <span className="font-serif text-3xl font-semibold tracking-tight text-ivory">
-              {siteConfig.shortName}
-            </span>
+          <Link href="/" className="inline-flex" aria-label={`${siteConfig.name} — home`}>
+            <Logo tone="light" />
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-ivory/60">
             {siteConfig.description}
