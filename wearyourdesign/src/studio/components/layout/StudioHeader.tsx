@@ -163,7 +163,7 @@ export function StudioHeader({ onOpenPreview }: { onOpenPreview: () => void }) {
         </button>
 
         <div className="hidden items-center gap-2 sm:flex">
-          <LogoMark tone="light" className="h-6 w-6" />
+          <LogoMark tone="light" className="h-6" />
           <span className="text-[10px] uppercase tracking-[0.2em] text-[#B58B62]">
             Studio 3D
           </span>

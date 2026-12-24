@@ -10,7 +10,7 @@ export default function NotFound() {
     <section className="flex flex-1 items-center py-24 sm:py-32">
       <Container size="narrow" className="text-center">
         <div className="mb-5 flex justify-center">
-          <LogoMark className="h-12 w-12" />
+          <LogoMark className="h-14" />
         </div>
         <p className="wyd-eyebrow mb-4">{siteConfig.shortName} · 404</p>
         <h1 className="font-serif text-5xl font-medium leading-[1.08] tracking-tight text-espresso sm:text-6xl md:text-7xl">

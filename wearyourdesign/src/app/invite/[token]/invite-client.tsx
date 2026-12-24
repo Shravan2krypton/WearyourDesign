@@ -61,7 +61,7 @@ export function InviteClient({ token }: { token: string }) {
     <section className="flex min-h-[60vh] items-center py-16">
       <Container className="max-w-lg text-center">
         <div className="mb-6 flex justify-center">
-          <LogoMark className="h-12 w-12" />
+          <LogoMark className="h-14" />
         </div>
         {state === "loading" || state === "accepting" ? (
           <p className="text-sm text-warm-grey">
@@ -87,7 +87,7 @@ export function InviteClient({ token }: { token: string }) {
 
         {state === "success" ? (
           <>
-            <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-600" aria-hidden="true" />
+            <CheckCircle2 className="mx-auto h-14 text-emerald-600" aria-hidden="true" />
             <h1 className="mt-6 font-serif text-3xl font-medium text-espresso">
               Access activated
             </h1>

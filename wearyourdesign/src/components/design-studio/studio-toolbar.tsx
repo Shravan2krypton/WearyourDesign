@@ -63,7 +63,7 @@ export function StudioToolbar(props: StudioToolbarProps) {
         </Link>
         <div className="min-w-0">
           <div className="flex items-center gap-2">
-            <LogoMark className="hidden h-6 w-6 md:block" />
+            <LogoMark className="hidden h-7 md:block" />
             <span className="hidden font-serif text-base font-semibold tracking-tight text-espresso md:inline">
               Studio
             </span>

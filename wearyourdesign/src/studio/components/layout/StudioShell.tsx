@@ -296,7 +296,7 @@ export function StudioShell() {
               <div className="h-56 w-44 animate-pulse rounded-t-full bg-white/[0.04]" />
               <div className="absolute bottom-16 h-2 w-56 animate-pulse rounded-full bg-white/[0.06]" />
               <div className="absolute inset-x-0 bottom-16 flex flex-col items-center gap-3">
-                <LogoMark tone="light" className="h-10 w-10 animate-pulse" />
+                <LogoMark tone="light" className="h-9 animate-pulse" />
                 <p className="text-xs tracking-wide text-[#9B948B]">
                   Loading WYD Studio…
                 </p>

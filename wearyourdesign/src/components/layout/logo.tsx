@@ -1,11 +1,31 @@
+import Image from "next/image";
+
 import { cn } from "@/lib/utils";
-import { siteConfig } from "@/config/site";
 
 /**
- * WYD brand mark — a single thread stitched into a "W", with a dashed
- * thread tail and warm-sand accent. `tone` adapts the stitch to light
- * (espresso) or dark (ivory) surfaces; the sand accent stays constant.
+ * Official WearYourDesign brand lockup (mark + wordmark), served from
+ * /images/branding/. The artwork already contains the ivory background,
+ * so it blends seamlessly on light surfaces; `tone="light"` wraps it in
+ * an ivory chip for dark surfaces like the studio header and footer.
  */
+const LOGO_SRC = "/images/branding/wear-your-design-logo.png";
+const LOGO_WIDTH = 1000;
+const LOGO_HEIGHT = 600;
+
+function LockupImage({ className }: { className?: string }) {
+  return (
+    <Image
+      src={LOGO_SRC}
+      width={LOGO_WIDTH}
+      height={LOGO_HEIGHT}
+      alt="WearYourDesign"
+      className={cn("h-10 w-auto", className)}
+      priority={false}
+    />
+  );
+}
+
+/** Brand mark/lockup for compact contexts (auth screens, studio chrome, loaders). */
 export function LogoMark({
   className,
   tone = "dark",
@@ -13,73 +33,30 @@ export function LogoMark({
   className?: string;
   tone?: "dark" | "light";
 }) {
-  const stitch = tone === "light" ? "#F6F1E9" : "#22201E";
-  return (
-    <svg
-      viewBox="0 0 48 48"
-      className={cn("h-9 w-9 shrink-0", className)}
-      aria-hidden="true"
-      focusable="false"
-    >
-      {/* Stitch-W: one continuous thread */}
-      <path
-        d="M10 13 L16.5 35 L24 21 L31.5 35 L38 13"
-        fill="none"
-        stroke={stitch}
-        strokeWidth="3.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      {/* Thread tail — dashed stitch trailing off the final point */}
-      <path
-        d="M38 13 C 43 9, 46 10, 46.5 13.5"
-        fill="none"
-        stroke="#B58B62"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-        strokeDasharray="1.5 4"
-      />
-      {/* Accent dot — the thread's needle-stop / button */}
-      <circle cx="44.5" cy="15.5" r="2.6" fill="#B58B62" />
-    </svg>
-  );
+  if (tone === "light") {
+    return (
+      <span className="inline-flex items-center rounded-md bg-ivory px-2 py-1">
+        <LockupImage className={cn("h-7", className)} />
+      </span>
+    );
+  }
+  return <LockupImage className={className} />;
 }
 
 interface LogoProps {
   /** "dark" for light backgrounds, "light" for dark backgrounds. */
   tone?: "dark" | "light";
-  /** Show the "Wear Your Design" caption beside the wordmark. */
-  showCaption?: boolean;
   className?: string;
 }
 
-/** Full horizontal lockup: mark + WYD wordmark (+ optional caption). */
-export function Logo({ tone = "dark", showCaption = true, className }: LogoProps) {
-  const text = tone === "light" ? "text-ivory" : "text-espresso";
-  const caption = tone === "light" ? "text-ivory/60" : "text-warm-grey";
-  return (
-    <span className={cn("inline-flex items-center gap-2.5", className)}>
-      <LogoMark tone={tone} className="h-8 w-8" />
-      <span className="flex flex-col leading-none">
-        <span
-          className={cn(
-            "font-serif text-[1.65rem] font-semibold tracking-tight",
-            text,
-          )}
-        >
-          {siteConfig.shortName}
-        </span>
-        {showCaption ? (
-          <span
-            className={cn(
-              "mt-1 hidden text-[9px] font-medium uppercase tracking-[0.24em] sm:block",
-              caption,
-            )}
-          >
-            {siteConfig.name.replace("WearYourDesign", "Wear Your Design")}
-          </span>
-        ) : null}
+/** Full brand lockup for primary chrome (header, footer). */
+export function Logo({ tone = "dark", className }: LogoProps) {
+  if (tone === "light") {
+    return (
+      <span className="inline-flex items-center rounded-md bg-ivory px-3 py-1.5">
+        <LockupImage className={cn("h-9", className)} />
       </span>
-    </span>
-  );
+    );
+  }
+  return <LockupImage className={cn("h-11", className)} />;
 }

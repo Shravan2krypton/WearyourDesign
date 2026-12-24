@@ -1652,7 +1652,7 @@ export function DesignStudioApp() {
     <Suspense
       fallback={
         <div className="flex min-h-[70vh] flex-col items-center justify-center gap-4 bg-ivory text-sm text-warm-grey">
-          <LogoMark className="h-12 w-12 animate-pulse" />
+          <LogoMark className="h-14 animate-pulse" />
           <span>Loading WYD Design Studio…</span>
         </div>
       }

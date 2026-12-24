@@ -75,7 +75,7 @@ function AuthForm({ mode }: { mode: "login" | "register" }) {
       <Container size="narrow">
         <div className="mx-auto max-w-md">
           <div className="mb-6 flex justify-center">
-            <LogoMark className="h-12 w-12" />
+            <LogoMark className="h-14" />
           </div>
           <p className="wyd-eyebrow text-center">{siteConfig.shortName} Account</p>
           <h1 className="mt-3 text-center font-serif text-4xl font-medium tracking-tight text-espresso sm:text-5xl">
