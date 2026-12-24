@@ -441,6 +441,14 @@ function DesignStudioInner() {
     };
   }, [panMode]);
 
+  /* Re-render when the host studio switches back to 2D mode — the editor
+     now stays mounted (hidden) between switches, so Fabric needs a nudge. */
+  useEffect(() => {
+    const onActivate = () => fabricRef.current?.renderAll();
+    window.addEventListener("wyd:studio-2d-activate", onActivate);
+    return () => window.removeEventListener("wyd:studio-2d-activate", onActivate);
+  }, []);
+
   /* ---------------- LOAD SAVED DESIGN BY URL ?designId=... ---------------- */
   const loadJsonIntoCanvas = useCallback(
     async (json: string | undefined) => {
@@ -602,17 +610,13 @@ function DesignStudioInner() {
     return () => window.removeEventListener("keydown", onKey);
   }, [handleRedo, handleUndo, pushHistory, syncLayersAndSelection]);
 
-  /* ---------------- ZOOM CONTROLS ---------------- */
+  /* ---------------- ZOOM CONTROLS ----------------
+   * Zoom is a pure CSS transform on the shared canvas+mockup wrapper (see
+   * JSX below) so artwork and product image always scale together around
+   * the centre. Fabric's viewportTransform is deliberately left at identity —
+   * setZoom() would scale around the top-left origin and desync the two. */
   const applyZoom = useCallback((next: number) => {
-    const clamped = Math.max(0.6, Math.min(2.2, Number(next.toFixed(2))));
-    const canvas = fabricRef.current;
-    if (!canvas) return;
-    canvas.setZoom(clamped);
-    if (clamped === 1) {
-      canvas.setViewportTransform([1, 0, 0, 1, 0, 0]);
-    }
-    canvas.renderAll();
-    setZoom(clamped);
+    setZoom(Math.max(0.6, Math.min(2.2, Number(next.toFixed(2)))));
   }, []);
 
   /* ---------------- ADD ELEMENTS ---------------- */
@@ -1405,6 +1409,15 @@ function DesignStudioInner() {
                 aspectRatio: "4 / 5",
               }}
             >
+              {/* Shared zoom layer — mockup, guides and Fabric canvas scale
+                  together around the centre so they never desync. */}
+              <div
+                className="absolute inset-0"
+                style={{
+                  transform: `scale(${zoom})`,
+                  transformOrigin: "center center",
+                }}
+              >
               {/* Dynamic color-tinted product mockup backdrop — runtime data URL,
                   next/image cannot optimize data URLs so a plain img is correct. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -1413,10 +1426,6 @@ function DesignStudioInner() {
                 alt={`${product.name} ${activeView.label} view`}
                 draggable={false}
                 className="pointer-events-none absolute inset-0 h-full w-full select-none object-contain"
-                style={{
-                  transform: `scale(${zoom})`,
-                  transformOrigin: "center center",
-                }}
               />
 
               {/* Toggleable grid overlay */}
@@ -1466,6 +1475,7 @@ function DesignStudioInner() {
               {/* Live Fabric Canvas */}
               <div className="relative z-10 h-full w-full">
                 <canvas ref={canvasElRef} />
+              </div>
               </div>
             </div>
           </div>

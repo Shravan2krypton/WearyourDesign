@@ -1,8 +1,9 @@
 "use client";
 
-import { ContactShadows, Environment, Grid, OrbitControls } from "@react-three/drei";
+import { ContactShadows, Environment, Grid, Lightformer, OrbitControls } from "@react-three/drei";
 import { Canvas, useThree } from "@react-three/fiber";
 import { useEffect, useRef } from "react";
+import { PCFShadowMap } from "three";
 import type { OrbitControls as OrbitControlsImpl } from "three-stdlib";
 
 import { ModelLoader } from "@/studio/components/viewport/ModelLoader";
@@ -59,17 +60,23 @@ function CameraRig({
 export function SceneCanvas({
   modelUrl,
   onRegisterScreenshot,
+  active = true,
 }: {
   modelUrl?: string;
   onRegisterScreenshot: (fn: () => string) => void;
+  /** When false the render loop pauses — used while the 2D editor is shown. */
+  active?: boolean;
 }) {
   const selectedCategory = useStudioStore((s) => s.selectedCategory);
   const showGrid = useStudioStore((s) => s.camera.showGrid);
 
   return (
     <Canvas
-      shadows
-      dpr={[1, 2]}
+      // PCFShadowMap: three r188 removed PCFSoftShadowMap — passing the enum
+      // object avoids R3F's boolean default hitting the removed path.
+      shadows={{ type: PCFShadowMap }}
+      frameloop={active ? "always" : "never"}
+      dpr={[1, 1.75]}
       gl={{ preserveDrawingBuffer: true, antialias: true }}
       camera={{ position: CAMERA_POSITIONS.perspective, fov: 38 }}
       className="h-full w-full"
@@ -85,7 +92,14 @@ export function SceneCanvas({
       />
       <directionalLight position={[-3, 2, -3]} intensity={0.45} color="#E9DFD0" />
 
-      <Environment preset="studio" />
+      {/* Procedural studio environment — rendered locally by drei, no external
+          HDR download, so first paint is faster and works offline. */}
+      <Environment resolution={256}>
+        <Lightformer intensity={2.2} position={[0, 4, 0]} rotation-x={Math.PI / 2} scale={[9, 9, 1]} color="#FFF6E8" />
+        <Lightformer intensity={1.1} position={[-4, 1.5, 2]} rotation-y={Math.PI / 2.4} scale={[5, 2.2, 1]} color="#E9DFD0" />
+        <Lightformer intensity={0.9} position={[4, 1.2, 1.5]} rotation-y={-Math.PI / 2.6} scale={[4, 1.8, 1]} color="#D5BFA1" />
+        <Lightformer intensity={0.5} position={[0, 1, -5]} scale={[8, 3, 1]} color="#B58B62" />
+      </Environment>
 
       <ModelLoader category={selectedCategory} modelUrl={modelUrl} />
 

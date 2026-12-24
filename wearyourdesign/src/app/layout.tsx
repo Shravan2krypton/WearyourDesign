@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { AnnouncementBar } from "@/components/layout/announcement-bar";
 import { Footer } from "@/components/layout/footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { ChunkErrorHandler } from "@/components/shared/chunk-error-handler";
 import { MotionProvider } from "@/components/shared/motion-provider";
 import { ToastProvider } from "@/components/ui/toast";
 import { NextAuthProvider } from "@/components/providers/session-provider";
@@ -87,6 +88,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           Skip to main content
         </a>
 
+        <ChunkErrorHandler />
         <MotionProvider>
           <ToastProvider>
             <NextAuthProvider>

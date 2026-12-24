@@ -57,16 +57,23 @@ export function OrdersProvider({ children }: { children: ReactNode }) {
       setHydrated(true);
       return;
     }
-    try {
+    // Neon free-tier cold starts can reset the first connection — retry once
+    // after a short delay before giving up (keeps previous list on failure).
+    const fetchOrders = async () => {
       const res = await fetch(`/api/orders${isStaff ? "?scope=all" : ""}`, {
         cache: "no-store",
       });
-      if (res.ok) {
-        const data = (await res.json()) as { orders?: Order[] };
-        setOrders(data.orders ?? []);
+      if (!res.ok) return null;
+      const data = (await res.json()) as { orders?: Order[] };
+      return data.orders ?? [];
+    };
+    try {
+      let list = await fetchOrders().catch(() => null);
+      if (list === null) {
+        await new Promise((r) => setTimeout(r, 1200));
+        list = await fetchOrders().catch(() => null);
       }
-    } catch {
-      /* offline — keep previous list */
+      if (list !== null) setOrders(list);
     } finally {
       setHydrated(true);
     }

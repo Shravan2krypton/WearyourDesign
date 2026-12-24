@@ -36,6 +36,9 @@ function StudioShellInner() {
   const [mobileLeftOpen, setMobileLeftOpen] = useState(false);
   const [mobileRightOpen, setMobileRightOpen] = useState(false);
   const [previewOpen, setPreviewOpen] = useState(false);
+  // Keep-alive: once an editor has been opened it stays mounted (hidden)
+  // so switching 2D ⇄ 3D never destroys canvas/WebGL state.
+  const [mounted2d, setMounted2d] = useState(false);
 
   // If ?designId= is present, default to 2D editor so existing Fabric.js saved designs reopen cleanly.
   useEffect(() => {
@@ -43,6 +46,15 @@ function StudioShellInner() {
       setWorkspaceMode("2d");
     }
   }, [designIdParam, setWorkspaceMode]);
+
+  useEffect(() => {
+    if (workspaceMode === "2d") {
+      setMounted2d(true);
+      // Let the (still-mounted) Fabric editor know it is visible again so it
+      // can re-render and re-measure after being hidden.
+      window.dispatchEvent(new CustomEvent("wyd:studio-2d-activate"));
+    }
+  }, [workspaceMode]);
 
   // Load real catalog from /api/products
   useEffect(() => {
@@ -76,12 +88,29 @@ function StudioShellInner() {
     <div className="flex h-[calc(100vh-var(--announcement-height))] min-h-[640px] flex-col overflow-hidden bg-[#181716] text-[#F6F1E9]">
       <StudioHeader onOpenPreview={() => setPreviewOpen(true)} />
 
-      {workspaceMode === "2d" ? (
-        <div className="min-h-0 flex-1 overflow-hidden">
+      {/* 2D editor — lazily mounted on first use, then kept alive hidden so
+          artwork/layers survive mode switches without re-initialization. */}
+      {mounted2d ? (
+        <div
+          className={
+            workspaceMode === "2d"
+              ? "min-h-0 flex-1 overflow-hidden"
+              : "hidden"
+          }
+        >
           <Editor2DBoundary />
         </div>
-      ) : (
-        <div className="relative flex min-h-0 flex-1 overflow-hidden">
+      ) : null}
+
+      {/* 3D workstation — always mounted after first paint; the render loop
+          pauses (frameloop="never") while the 2D editor is in front. */}
+      <div
+        className={
+          workspaceMode === "3d"
+            ? "relative flex min-h-0 flex-1 overflow-hidden"
+            : "hidden"
+        }
+      >
           {/* Desktop Left Sidebar */}
           {!leftCollapsed ? (
             <div className="hidden h-full lg:flex">
@@ -91,7 +120,7 @@ function StudioShellInner() {
 
           {/* Center 3D Viewport */}
           <main className="relative flex min-w-0 flex-1 flex-col overflow-hidden">
-            <StudioViewport3D />
+            <StudioViewport3D active={workspaceMode === "3d"} />
 
             {/* Mobile/Tablet Drawer Bar */}
             <div className="flex items-center gap-2 border-t border-white/10 bg-[#21201E] p-2 lg:hidden">
@@ -164,8 +193,7 @@ function StudioShellInner() {
               </div>
             </div>
           ) : null}
-        </div>
-      )}
+      </div>
 
       {/* Configuration Summary Preview Modal */}
       {previewOpen ? (
@@ -244,8 +272,40 @@ export function StudioShell() {
   return (
     <Suspense
       fallback={
-        <div className="flex min-h-[70vh] items-center justify-center bg-[#181716] text-xs text-[#9B948B]">
-          Loading WYD 3D Studio…
+        <div className="flex h-[calc(100vh-var(--announcement-height))] min-h-[640px] flex-col overflow-hidden bg-[#181716]">
+          {/* Header skeleton */}
+          <div className="flex h-13 shrink-0 items-center gap-3 border-b border-white/10 px-4">
+            <div className="h-8 w-8 animate-pulse rounded-sm bg-white/10" />
+            <div className="h-4 w-32 animate-pulse rounded-sm bg-white/10" />
+            <div className="ml-auto h-8 w-40 animate-pulse rounded-sm bg-white/10" />
+          </div>
+          <div className="flex min-h-0 flex-1">
+            {/* Sidebar skeleton */}
+            <div className="hidden w-[296px] flex-col gap-3 border-r border-white/10 p-4 lg:flex">
+              <div className="h-4 w-28 animate-pulse rounded-sm bg-white/10" />
+              <div className="grid grid-cols-3 gap-2">
+                {Array.from({ length: 9 }).map((_, i) => (
+                  <div key={i} className="h-10 animate-pulse rounded-sm bg-white/5" />
+                ))}
+              </div>
+              <div className="h-24 animate-pulse rounded-sm bg-white/5" />
+            </div>
+            {/* Viewport skeleton */}
+            <div className="relative flex flex-1 items-center justify-center">
+              <div className="h-56 w-44 animate-pulse rounded-t-full bg-white/[0.04]" />
+              <div className="absolute bottom-16 h-2 w-56 animate-pulse rounded-full bg-white/[0.06]" />
+              <p className="absolute bottom-4 text-xs tracking-wide text-[#9B948B]">
+                Loading WYD Studio…
+              </p>
+            </div>
+            {/* Right panel skeleton */}
+            <div className="hidden w-72 flex-col gap-3 border-l border-white/10 p-4 lg:flex">
+              <div className="h-4 w-24 animate-pulse rounded-sm bg-white/10" />
+              {Array.from({ length: 5 }).map((_, i) => (
+                <div key={i} className="h-12 animate-pulse rounded-sm bg-white/5" />
+              ))}
+            </div>
+          </div>
         </div>
       }
     >

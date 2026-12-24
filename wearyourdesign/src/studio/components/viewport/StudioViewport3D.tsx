@@ -78,7 +78,7 @@ const VIEW_PRESETS: Array<{ id: CameraPreset; label: string }> = [
   { id: "right", label: "Right" },
 ];
 
-export function StudioViewport3D() {
+export function StudioViewport3D({ active = true }: { active?: boolean }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const screenshotFnRef = useRef<(() => string) | null>(null);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -167,6 +167,7 @@ export function StudioViewport3D() {
           <SceneCanvas
             modelUrl={cfg.modelUrl}
             onRegisterScreenshot={handleRegisterScreenshot}
+            active={active}
           />
         </ViewportErrorBoundary>
       </div>
